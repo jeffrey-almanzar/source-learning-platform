@@ -4,3 +4,4 @@ services/
 dist/
 coverage/
 apps/api/src/contracts/generated/
+**/contracts/generated/

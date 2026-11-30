@@ -8,10 +8,13 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "boto3>=1.44.9",
     "bullmq>=3.6.3",
+    "docling>=2.154",
     "fastapi>=0.165.0",
     "httpx>=0.28.1",
     "langgraph>=1.2.24",
     "numpy>=2",
+    "ocrmac>=1.0.1 ; sys_platform == 'darwin'",
+    "onnxruntime>=1.20",
     "opentelemetry-exporter-otlp-proto-http>=1.45.2",
     "opentelemetry-instrumentation-fastapi>=0.66b2",
     "opentelemetry-sdk>=1.45.2",
@@ -19,6 +22,8 @@ dependencies = [
     "psycopg[binary]>=3.3.9",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.3",
+    "pypdfium2>=4.30",
+    "rapidocr>=3.10",
     "redis>=8.1.0",
     "structlog>=26.1.0",
     "uvicorn[standard]>=0.54.0",
@@ -57,7 +62,9 @@ ignore = ["E501"]
 
 [tool.ruff.lint.per-file-ignores]
 "scripts/**" = ["S", "T20", "E501", "ASYNC240"] # one-off spike scripts
-"tests/**" = ["S101", "S105", "S106", "S603", "S607", "PT018", "ASYNC240"] # asserts, fake credentials, ffmpeg fixtures
+# Book text uses typographic quotes and dashes on purpose.
+"src/lp_ai/parsing/**" = ["RUF001", "RUF002", "RUF003"]
+"tests/**" = ["RUF001", "RUF002", "RUF003", "S101", "S105", "S106", "S603", "S607", "PT018", "ASYNC240"] # asserts, fake credentials, ffmpeg fixtures
 
 [tool.mypy]
 python_version = "3.12"
@@ -66,7 +73,7 @@ packages = ["lp_ai"]
 mypy_path = "src"
 
 [[tool.mypy.overrides]]
-module = ["bullmq.*", "boto3.*", "botocore.*"]
+module = ["bullmq.*", "boto3.*", "botocore.*", "pypdfium2.*", "rapidocr.*", "ocrmac.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

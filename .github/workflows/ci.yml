@@ -117,6 +117,13 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: uv sync --frozen
         working-directory: services/ai
+      # Docling and RapidOCR download their layout and OCR models on first use.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            services/ai/.venv/lib/python3.12/site-packages/rapidocr/models
+          key: parse-models-${{ hashFiles('services/ai/uv.lock') }}
       - run: pnpm --filter @lp/contracts check
       - uses: ./.github/actions/storage
       - run: pnpm --filter @lp/api build && pnpm --filter @lp/api db:migrate

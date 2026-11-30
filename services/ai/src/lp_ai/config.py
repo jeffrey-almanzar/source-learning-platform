@@ -86,6 +86,12 @@ class Settings(BaseSettings):
     #: ML-class queues run one job at a time locally: models load one after another (ADR-008).
     ml_worker_concurrency: int = Field(1, ge=1, le=8)
     stage_heartbeat_interval_s: float = Field(10.0, gt=0)
+    #: Books longer than this are refused (SOURCE_TOO_LARGE); scans of 1,200 pages are ~1 GB.
+    max_pages: int = Field(1200, ge=1)
+    #: Pages per Docling call; each batch is checkpointed, so a crash loses at most one batch.
+    parse_batch_pages: int = Field(25, ge=1, le=200)
+    retrieval_chunk_tokens: int = Field(350, ge=100, le=2000)
+    analysis_unit_tokens: int = Field(2500, ge=500, le=6000)
 
     # --- inference (ADR-007, ADR-008)
     #: replay = serve recorded responses from LLM_REPLAY_FIXTURE (tests, CI, stubbed demos).
