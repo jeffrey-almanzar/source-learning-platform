@@ -1,0 +1,80 @@
+[project]
+name = "lp-ai"
+version = "0.1.0"
+description = "Source Learning Platform: document parsing, knowledge and curriculum pipeline workers + internal API"
+readme = "README.md"
+# Pinned to 3.12: ML wheels (MLX, ctranslate2, torch) lag new Python releases (ADR-019).
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "boto3>=1.44.9",
+    "bullmq>=3.6.3",
+    "fastapi>=0.165.0",
+    "httpx>=0.28.1",
+    "langgraph>=1.2.24",
+    "numpy>=2",
+    "opentelemetry-exporter-otlp-proto-http>=1.45.2",
+    "opentelemetry-instrumentation-fastapi>=0.66b2",
+    "opentelemetry-sdk>=1.45.2",
+    "psycopg-pool>=3.3.3",
+    "psycopg[binary]>=3.3.9",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "redis>=8.1.0",
+    "structlog>=26.1.0",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+ai-api = "lp_ai.api.main:run"
+ai-worker = "lp_ai.worker.main:run"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "datamodel-code-generator>=0.100.0",
+    "hypothesis>=6.170.17",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+]
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+# Generated from packages/contracts (checked for staleness in CI instead).
+extend-exclude = ["src/lp_ai/contracts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ASYNC", "S", "RUF", "SIM", "PT"]
+# E501: the formatter wraps code; long SQL string literals stay readable on one line.
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/**" = ["S", "T20", "E501", "ASYNC240"] # one-off spike scripts
+"tests/**" = ["S101", "S105", "S106", "S603", "S607", "PT018", "ASYNC240"] # asserts, fake credentials, ffmpeg fixtures
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["lp_ai"]
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = ["bullmq.*", "boto3.*", "botocore.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "integration: requires Postgres, Redis and S3 storage (make infra && make migrate)",
+    "ollama: also requires a running Ollama server (local only; CI has no inference server)",
+]
+addopts = "-m 'not integration'"

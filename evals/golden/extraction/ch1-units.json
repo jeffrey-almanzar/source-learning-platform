@@ -1,0 +1,2738 @@
+[
+ {
+  "unit_id": "ch1-u00",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.1 Marketing and the Marketing Process"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "heading",
+    "text": "Learning Outcomes",
+    "page": 25
+   },
+   {
+    "id": "B1",
+    "kind": "body",
+    "text": "By the end of this section, you will be able to:",
+    "page": 25
+   },
+   {
+    "id": "B2",
+    "kind": "list_item",
+    "text": "1 Define and describe marketing. LO",
+    "page": 25
+   },
+   {
+    "id": "B3",
+    "kind": "list_item",
+    "text": "2 Describe the benefits of marketing to the organization, its interested parties, and society.",
+    "page": 25
+   },
+   {
+    "id": "B4",
+    "kind": "list_item",
+    "text": "3 Explain the marketing process.",
+    "page": 25
+   },
+   {
+    "id": "B5",
+    "kind": "heading",
+    "text": "Marketing Defined",
+    "page": 25
+   },
+   {
+    "id": "B6",
+    "kind": "body",
+    "text": "When you ask a group of people, \"What's marketing?\" most people will answer \"advertising\" or \"selling.\" It's true that both of these functions are part of marketing, but marketing is also so much more. The American Marketing Association (AMA) defines marketing as \"the activity, set of institutions, and processes for creating, communicating, delivering, and exchanging offerings that have value for customers, clients, partners, and society at large.\" 6 That's kind of a mouthful, so let's see if we can simplify it a bit.",
+    "page": 25
+   },
+   {
+    "id": "B7",
+    "kind": "body",
+    "text": "At its most basic level, marketing is made up of every process involved in moving a product or service from the organization to the consumer. It includes discerning the needs of customers, developing products or services to meet those needs, identifying who is likely to purchase the products or services, promoting them, and moving them through the appropriate distribution channels to reach those customers. Marketing, quite simply, is about understanding what your customers want and using that understanding to drive the business.",
+    "page": 25
+   },
+   {
+    "id": "B8",
+    "kind": "body",
+    "text": "Marketing can also be defined as the set of activities involved in identifying and anticipating customer needs and then attempting to satisfy those needs profitably. 7 But what does that really mean? Let's break down that definition:",
+    "page": 25
+   },
+   {
+    "id": "B9",
+    "kind": "list_item",
+    "text": "Identifying customer needs. This is typically where marketing research comes in. Methods of marketing research will be covered in a later chapter, but market research helps a company develop a detailed picture of its customers, including a clear understanding of their wants and needs.",
+    "page": 25
+   },
+   {
+    "id": "B10",
+    "kind": "list_item",
+    "text": "Anticipating customer needs. After analyzing the data collected, marketers can predict how products might be changed, adapted, or updated.",
+    "page": 25
+   },
+   {
+    "id": "B11",
+    "kind": "list_item",
+    "text": "Satisfying customer needs. If marketers have done their homework correctly and clearly understand their customers' needs, consumers will be pleased with their product purchase and will be more likely to make",
+    "page": 25
+   },
+   {
+    "id": "B12",
+    "kind": "body",
+    "text": "additional purchases.",
+    "page": 26
+   },
+   {
+    "id": "B13",
+    "kind": "list_item",
+    "text": "Profitably. Profitability is a relatively simple term; it's when a company's revenue is greater than its expenses. In terms of marketing, the road to profitability means adding value to a product so that the price customers pay is greater than the cost of making the product. 8",
+    "page": 26
+   },
+   {
+    "id": "B14",
+    "kind": "heading",
+    "text": "MARKETING IN PRACTICE",
+    "page": 26
+   },
+   {
+    "id": "B15",
+    "kind": "heading",
+    "text": "Reconciling Segmentation and Diversity",
+    "page": 26
+   },
+   {
+    "id": "B16",
+    "kind": "body",
+    "text": "We live in a multicultural world where diversity, equity, inclusion, and belonging (DEIB) is no longer the \"right\" thing to do; rather, it's imperative. This is particularly true in marketing, because as the consumer population diversifies, brands have to authentically reflect a wide range of backgrounds and life experiences in order to effectively connect with consumers. Therefore, marketers must increasingly respect individual preferences, celebrate differences, and promote customization of products and services to meet customers' needs, wants, and preferences.",
+    "page": 26
+   },
+   {
+    "id": "B17",
+    "kind": "body",
+    "text": "At the same time, to profitably produce and sell a viable product or service, marketers must identify potential customer groups and types with certain characteristics in common-i.e., market segmentation. Segmentation requires assigning individuals to predefined categories with predictable behaviors, based on standardized assumptions.",
+    "page": 26
+   },
+   {
+    "id": "B18",
+    "kind": "body",
+    "text": "How does segmentation differ from stereotyping? How can segmentation support diversity? Read the following articles to further explore these nuances:",
+    "page": 26
+   },
+   {
+    "id": "B19",
+    "kind": "list_item",
+    "text": "Chron: \"Difference Between Stereotyping & Market Segmentation (https://openstax.org/r/ stereotypingmarket)\"",
+    "page": 26
+   },
+   {
+    "id": "B20",
+    "kind": "list_item",
+    "text": "Retail Dive: \"Segmentation is dead (https://openstax.org/r/segmentationisdead)!\"",
+    "page": 26
+   },
+   {
+    "id": "B21",
+    "kind": "list_item",
+    "text": "Spectrem Group Blog: \"Why Segmentation Is OK in Market Research Not Life (https://openstax.org/r/ whysegmentationok)\"",
+    "page": 26
+   },
+   {
+    "id": "B22",
+    "kind": "body",
+    "text": "Keep these questions in mind as you explore Unit 2 of this book, where you will learn more about Market Segmentation, Targeting, and Positioning before exploring the considerations of Marketing in a Diverse Marketplace.",
+    "page": 26
+   },
+   {
+    "id": "B23",
+    "kind": "heading",
+    "text": "How Marketing Benefits the Organization, Its Interested Parties, and Society",
+    "page": 26
+   },
+   {
+    "id": "B24",
+    "kind": "body",
+    "text": "Before we go on, let's consider all the people and groups that an organization needs to consider and serve. Interested parties are those persons or entities that have an interest in the success or failure of a company. These parties can be categorized into two types: internal and external, as shown in Figure 1.2. You may see these people and groups referred to as \"stakeholders\" in business writing and other media.",
+    "page": 26
+   },
+   {
+    "id": "B25",
+    "kind": "caption",
+    "text": "Figure 1.2 Types of Interested Parties (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+    "page": 27
+   },
+   {
+    "id": "B26",
+    "kind": "body",
+    "text": "Internal interested parties are entities that reside within the organization and that affect-or are affected by-the actions of the company. These entities include employees, owners, managers, and investors (shareholders). When we think about marketing, marketers often tend to look outward. They build strategies to engage customers and show them what the company has to offer.",
+    "page": 27
+   },
+   {
+    "id": "B27",
+    "kind": "body",
+    "text": "You might think that marketing would be primarily directed toward those outside the company, like customers, but marketing is also directed toward internal groups. Internal marketing involves promoting the objectives, products, and services of a company to its internal constituents-particularly employees. 9",
+    "page": 27
+   },
+   {
+    "id": "B28",
+    "kind": "body",
+    "text": "Think about a recent interaction you have had with a business employee. It could be the server who took your order at lunch or the sales associate at a big box store who showed you the features of the new laptop you were looking to purchase. Which interactions left you with a positive experience? Chances are that your evaluation of the experience is based on the interaction you had with the server or sales associate. That's a function and benefit of good internal marketing, employees who are motivated and empowered to deliver a satisfying customer experience.",
+    "page": 27
+   },
+   {
+    "id": "B29",
+    "kind": "body",
+    "text": "External interested parties include those outside the company, such as customers, creditors, suppliers, distributors, and even society at large. External groups don't have a direct say in the company's decisionmaking process. However they are vital to the success of the company because companies can only succeed with the support of others.",
+    "page": 27
+   },
+   {
+    "id": "B30",
+    "kind": "body",
+    "text": "How does marketing benefit external parties? First, consider what marketing does for consumers. It draws out their needs, creates new demand, locates untapped opportunities, and determines the possibilities of selling new products. Second, marketing creates form, time, place, and possession utilities for the company's goods and services. Utility refers to a product's usefulness to customers so that they are convinced enough to make a purchase. In other words, when you hear \"utility\" in marketing, think \"usefulness to customers.\"",
+    "page": 27
+   },
+   {
+    "id": "B31",
+    "kind": "body",
+    "text": "Marketing creates several different types of utility:",
+    "page": 27
+   },
+   {
+    "id": "B32",
+    "kind": "list_item",
+    "text": "Form utility. Form utility refers to how well an organization can increase the value of its product in the customer's eyes by making changes and altering its physical appearance. 10 For example, when you want a donut or a pastry, you don't want to buy the ingredients to make it; you want a donut in its final form so you can eat it. That's where the bakery and form utility come into play. The bakery combines flour, sugar, eggs, and other ingredients to make the cakes, donuts, and pastries that you purchase.",
+    "page": 27
+   },
+   {
+    "id": "B33",
+    "kind": "list_item",
+    "text": "Time utility. Marketing creates time utility when it makes products and services available to customers so that they can buy it when it is most convenient for them. Consider how many stores are open evenings, weekends, or even 24/7 to make it convenient for customers to shop there!",
+    "page": 27
+   },
+   {
+    "id": "B34",
+    "kind": "list_item",
+    "text": "Place utility. Marketing creates place utility when it makes goods or services physically available, convenient, and accessible to customers. Consider the ease a company like Uber Eats adds to your life when you're craving tacos in the middle of the night and you don't feel like getting dressed and driving to go get them. You can have your food delivered to you!",
+    "page": 28
+   },
+   {
+    "id": "B35",
+    "kind": "list_item",
+    "text": "Possession utility. Marketers facilitate possession utility by ensuring that a product is relatively easy to acquire. For example, many automobile manufacturers offer low (or sometimes no) interest rates on car loans to make it easy for you to walk out the door with a new set of car keys. Possession utility also encompasses the pride or satisfaction you get from owning a new product, such as a great-fitting pair of running shoes or a smartphone with all of the features you've been wanting.",
+    "page": 28
+   },
+   {
+    "id": "B36",
+    "kind": "body",
+    "text": "Marketing's primary benefit to society is that it drives the consumer economy. Marketing leads to increased sales and revenue for a business which enables them to expand operations, create more internal jobs and external jobs for partners like suppliers. Marketing also contributes tax revenue to local, state, and federal governments, ultimately leading to overall economic growth.",
+    "page": 28
+   },
+   {
+    "id": "B37",
+    "kind": "heading",
+    "text": "The Marketing Process Defined",
+    "page": 28
+   },
+   {
+    "id": "B38",
+    "kind": "body",
+    "text": "The marketing process refers to the series of steps that assist businesses in planning, analyzing, implementing, and adjusting their marketing strategy. Do an internet search for \"steps in the marketing process,\" and you'll immediately see that some websites outline a 10-step process, whereas others propose a 4-step or 6-step process. For our purposes, we're going to use a 5-step process.",
+    "page": 28
+   },
+   {
+    "id": "B39",
+    "kind": "heading",
+    "text": "Steps in the Marketing Process",
+    "page": 28
+   },
+   {
+    "id": "B40",
+    "kind": "body",
+    "text": "The 5-step process (see Figure 1.3) involves understanding the marketplace and customers, developing a marketing strategy, delivering value, growing customer relations, and capturing value from customers. 11",
+    "page": 28
+   },
+   {
+    "id": "B41",
+    "kind": "caption",
+    "text": "Figure 1.3 Steps in the Marketing Process (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+    "page": 28
+   },
+   {
+    "id": "B42",
+    "kind": "heading",
+    "text": "Step 1: Understand Both the Marketplace and Customers",
+    "page": 28
+   },
+   {
+    "id": "B43",
+    "kind": "body",
+    "text": "Before you can start the marketing process, you need to have a good idea of what your marketplace looks like. This means answering some basic questions about your customers, like who they are, their income and purchasing power, and how much they're likely to spend (particularly on your products or services). If you decide to sell at lower prices in order to attain higher unit sales volume, your marketing strategy would look very different than if you decided to sell fewer products at a higher price.",
+    "page": 28
+   },
+   {
+    "id": "B44",
+    "kind": "body",
+    "text": "Another way to approach this is to create separate brands and compete in both arenas. Consider Volkswagen. You might immediately think of the VW Beetle or the Jetta, but the company's brand portfolio extends beyond VW passenger cars and SUVs. It's also the parent company for Audi, Bentley, Lamborghini, Porsche, and others, and these vehicles sell at very different price points than VW passenger cars. 12",
+    "page": 28
+   },
+   {
+    "id": "B45",
+    "kind": "heading",
+    "text": "Step 2: Develop a Customer-Driven Marketing Strategy",
+    "page": 29
+   },
+   {
+    "id": "B46",
+    "kind": "body",
+    "text": "Marketing strategy refers to a business's overall \"game plan\" to focus its limited resources in order to reach prospective customers and turn them into paying customers, hopefully for the long run.",
+    "page": 29
+   },
+   {
+    "id": "B47",
+    "kind": "body",
+    "text": "It's said that there are two basic types of marketing strategy: a product-driven, \"build-it-and-they-will-come\" strategy and a customer-driven strategy, in which you analyze prospective consumers and then-and only then-create something that they want or need. We're going to focus on the latter strategy. What happens in a customer-driven marketing strategy is that the company shifts the focus from the product or service itself to its users. Customers' needs are the central focus and the point of beginning, not an afterthought. Your primary goal in a customer-driven marketing strategy is to determine what users want and/or need and then satisfy those users. Instead of being product-centric, it's about being customer-centric and developing a mutually beneficial relationship with customers. 13",
+    "page": 29
+   }
+  ],
+  "tokens": 2424
+ },
+ {
+  "unit_id": "ch1-u01",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.1 Marketing and the Marketing Process"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "body",
+    "text": "In a nutshell, it's about establishing a connection and a relationship. It's about understanding who your customers are, what their needs and wants are, and how you can best meet those needs and wants. It's about knowing your target market better than your competitors do and creating a strong value proposition for those users-a promise of value that communicates the benefits of your company's products or services. In short, it's what makes your product or service desirable to potential customers, helps them understand why they should buy it, how your company's product or service differs from those of its competitors, and how your offerings are superior to similar offerings from your competitors. 14",
+    "page": 29
+   },
+   {
+    "id": "B1",
+    "kind": "heading",
+    "text": "Step 3: Deliver High Customer Value",
+    "page": 29
+   },
+   {
+    "id": "B2",
+    "kind": "body",
+    "text": "Customers have myriad buying options and alternatives today. Given that, how can a company attract and-even more importantly-retain its customers? The answer is relatively simple: you give them value for their money. By definition, customer value is the ratio between the perceived benefits and costs incurred by the customer in acquiring your products or services.",
+    "page": 29
+   },
+   {
+    "id": "B3",
+    "kind": "body",
+    "text": "The mathematical formula is simple:",
+    "page": 29
+   },
+   {
+    "id": "B4",
+    "kind": "body",
+    "text": "But \"value\" from the customer's perspective is a complex term, because we're really considering four different values types:",
+    "page": 29
+   },
+   {
+    "id": "B5",
+    "kind": "list_item",
+    "text": "Functional value: what the product \"does\" for the customer in terms of solving a particular want or need",
+    "page": 29
+   },
+   {
+    "id": "B6",
+    "kind": "list_item",
+    "text": "Monetary value: what the product actually costs relative to its perceived worth",
+    "page": 29
+   },
+   {
+    "id": "B7",
+    "kind": "list_item",
+    "text": "Social value: how much owning the product allows the customer to connect with others",
+    "page": 29
+   },
+   {
+    "id": "B8",
+    "kind": "list_item",
+    "text": "Psychological value: how much that product allows the customer to \"feel better\" 15",
+    "page": 29
+   },
+   {
+    "id": "B9",
+    "kind": "body",
+    "text": "Value is increased by boosting the benefits (in the form of product, place, or promotion) or minimizing the price.",
+    "page": 29
+   },
+   {
+    "id": "B10",
+    "kind": "heading",
+    "text": "Step 4: Grow Profitable Customer Relations",
+    "page": 29
+   },
+   {
+    "id": "B11",
+    "kind": "body",
+    "text": "The bottom line is that profitable customer relationships are the \"secret sauce\" of any business. This step in the marketing process is where marketers acquire, keep, and grow customer relationships. Successful marketers know that acquiring customers is one of the hardest (not to mention one of the most expensive) elements of marketing. However, when you know clearly who those potential customers are, you can more effectively determine how to reach them, thus maximizing your marketing dollars.",
+    "page": 29
+   },
+   {
+    "id": "B12",
+    "kind": "body",
+    "text": "It isn't enough to have a one-and-done sale. You want repeat buyers, so marketers need to remind customers about the company's products and/or services and how those products and services have met their needs and",
+    "page": 29
+   },
+   {
+    "id": "B13",
+    "kind": "body",
+    "text": "improved their lives so they make repeat purchases. Marketers need to consider how to reach customers about their offerings and make it easy and convenient for those customers to make continued purchases.",
+    "page": 30
+   },
+   {
+    "id": "B14",
+    "kind": "body",
+    "text": "When customers have a positive relationship with a company or its products or services, they're more likely to become repeat buyers. Satisfied customers are also more likely to be interested in buying additional products or services from your company, and they tend to recommend products to others, further reducing the company's costs of getting new customers. 16",
+    "page": 30
+   },
+   {
+    "id": "B15",
+    "kind": "heading",
+    "text": "Step 5: Capture Customer Value in the Form of Profits",
+    "page": 30
+   },
+   {
+    "id": "B16",
+    "kind": "body",
+    "text": "The goal of successful customer relationship management (CRM) is creating high customer equity-the potential profits a company earns from its current and potential customers. It's a relatively simple concept: increasing customer loyalty results in higher customer equity.",
+    "page": 30
+   },
+   {
+    "id": "B17",
+    "kind": "body",
+    "text": "Increasing customer equity is the goal of marketers because it's a bellwether for financial success. Think about it in simple terms: the higher a company's customer equity, the more profit the company generates, and the more valuable that company (and its products or services) becomes on the market. 17",
+    "page": 30
+   },
+   {
+    "id": "B18",
+    "kind": "heading",
+    "text": "CAREERS IN MARKETING",
+    "page": 30
+   },
+   {
+    "id": "B19",
+    "kind": "heading",
+    "text": "Marketing Jobs",
+    "page": 30
+   },
+   {
+    "id": "B20",
+    "kind": "body",
+    "text": "In every chapter of this book, you'll find this Careers in Marketing section. It's meant to outline various jobs so you can be well informed of all the things marketers do. These sections will outline various job roles, what you do day-to-day, qualifications needed, and sometimes even salary information.",
+    "page": 30
+   },
+   {
+    "id": "B21",
+    "kind": "body",
+    "text": "If you've decided you want a job in marketing, it's important to know what kinds of jobs exist and what's expected in each role. Google and YouTube searches will bring you all kinds of information. It's recommended that you check out the insights from people in these roles and maybe even connect with them to ask them questions. Please do your homework, and determine what you like to do with your day, what you're good at, and how to build a network to find the right job for you.",
+    "page": 30
+   },
+   {
+    "id": "B22",
+    "kind": "body",
+    "text": "Here are a handful of resources to get your thinking started:",
+    "page": 30
+   },
+   {
+    "id": "B23",
+    "kind": "list_item",
+    "text": "HubSpot: \"How to Start Your Marketing Career When You Know Nothing About Marketing (https://openstax.org/r/careersblogstartyour)\"",
+    "page": 30
+   },
+   {
+    "id": "B24",
+    "kind": "list_item",
+    "text": "Setup: \"The Marketing Career Path: From Entry-Level to Chief Marketing Officer (https://openstax.org/r/ themarketingcareerpath)\"",
+    "page": 30
+   },
+   {
+    "id": "B25",
+    "kind": "list_item",
+    "text": "Coursera: \"Your Guide to Landing an Entry-Level Marketing Job (https://openstax.org/r/ articlesentrylevel)\"",
+    "page": 30
+   },
+   {
+    "id": "B26",
+    "kind": "list_item",
+    "text": "Skillshare: \"12 Entry-Level Marketing Jobs You Can Pursue Right Now (https://openstax.org/r/ 12entrylevel)\"",
+    "page": 30
+   },
+   {
+    "id": "B27",
+    "kind": "list_item",
+    "text": "Indeed: \"Entry Level Marketing Salary in the United States (https://openstax.org/r/marketingsalaries)\"",
+    "page": 30
+   },
+   {
+    "id": "B28",
+    "kind": "body",
+    "text": "Whatever job role you choose, marketing is a creative, interesting, and at times exciting role where you can make a real impact on people's lives. Enjoy!",
+    "page": 30
+   },
+   {
+    "id": "B29",
+    "kind": "heading",
+    "text": "Knowledge Check",
+    "page": 30
+   },
+   {
+    "id": "B30",
+    "kind": "body",
+    "text": "It's time to check your knowledge on the concepts presented in this section. Refer to the Answer Key at the end of the book for feedback.",
+    "page": 30
+   },
+   {
+    "id": "B31",
+    "kind": "list_item",
+    "text": "1 . Coca-Cola's mission is to refresh the world, and to that end, it has ensured that you can buy a Coke product at numerous locations-vending machines, convenience stores, restaurant fountains, stadiums,",
+    "page": 30
+   },
+   {
+    "id": "B32",
+    "kind": "body",
+    "text": "etc. What type of utility has marketing created through this process?",
+    "page": 31
+   },
+   {
+    "id": "B33",
+    "kind": "list_item",
+    "text": "Form utility",
+    "page": 31
+   },
+   {
+    "id": "B34",
+    "kind": "list_item",
+    "text": "Time utility",
+    "page": 31
+   },
+   {
+    "id": "B35",
+    "kind": "list_item",
+    "text": "Place utility",
+    "page": 31
+   },
+   {
+    "id": "B36",
+    "kind": "list_item",
+    "text": "Possession utility",
+    "page": 31
+   },
+   {
+    "id": "B37",
+    "kind": "list_item",
+    "text": "2 . Which of the following provides the most complete definition of marketing?",
+    "page": 31
+   },
+   {
+    "id": "B38",
+    "kind": "list_item",
+    "text": "Marketing creates value.",
+    "page": 31
+   },
+   {
+    "id": "B39",
+    "kind": "list_item",
+    "text": "Marketing is made up of every process involved in moving a product or service from your organization to the consumer.",
+    "page": 31
+   },
+   {
+    "id": "B40",
+    "kind": "list_item",
+    "text": "Marketing includes distribution decisions.",
+    "page": 31
+   },
+   {
+    "id": "B41",
+    "kind": "list_item",
+    "text": "Marketing is about building relationships.",
+    "page": 31
+   },
+   {
+    "id": "B42",
+    "kind": "list_item",
+    "text": "3 . Which of the following is not an external interested party?",
+    "page": 31
+   },
+   {
+    "id": "B43",
+    "kind": "list_item",
+    "text": "Employees",
+    "page": 31
+   },
+   {
+    "id": "B44",
+    "kind": "list_item",
+    "text": "Customers",
+    "page": 31
+   },
+   {
+    "id": "B45",
+    "kind": "list_item",
+    "text": "Suppliers",
+    "page": 31
+   },
+   {
+    "id": "B46",
+    "kind": "list_item",
+    "text": "Society",
+    "page": 31
+   },
+   {
+    "id": "B47",
+    "kind": "list_item",
+    "text": "4 . The total potential profits a company earns from its current and potential customers is known as ________.",
+    "page": 31
+   },
+   {
+    "id": "B48",
+    "kind": "list_item",
+    "text": "customer equity",
+    "page": 31
+   },
+   {
+    "id": "B49",
+    "kind": "list_item",
+    "text": "the value proposition",
+    "page": 31
+   },
+   {
+    "id": "B50",
+    "kind": "list_item",
+    "text": "customer value",
+    "page": 31
+   },
+   {
+    "id": "B51",
+    "kind": "list_item",
+    "text": "the marketing process",
+    "page": 31
+   },
+   {
+    "id": "B52",
+    "kind": "list_item",
+    "text": "5 . At which step in the marketing process would the lifetime values to a company's customers be considered?",
+    "page": 31
+   },
+   {
+    "id": "B53",
+    "kind": "list_item",
+    "text": "Developing a customer-driven marketing strategy",
+    "page": 31
+   },
+   {
+    "id": "B54",
+    "kind": "list_item",
+    "text": "Delivering high customer value",
+    "page": 31
+   },
+   {
+    "id": "B55",
+    "kind": "list_item",
+    "text": "Growing profitable customer relations",
+    "page": 31
+   },
+   {
+    "id": "B56",
+    "kind": "list_item",
+    "text": "Capturing value from customers",
+    "page": 31
+   }
+  ],
+  "tokens": 1379
+ },
+ {
+  "unit_id": "ch1-u02",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.2 The Marketing Mix and the 4Ps of Marketing"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "heading",
+    "text": "Learning Outcomes",
+    "page": 31
+   },
+   {
+    "id": "B1",
+    "kind": "body",
+    "text": "By the end of this section, you will be able to:",
+    "page": 31
+   },
+   {
+    "id": "B2",
+    "kind": "list_item",
+    "text": "1 Define and describe the marketing mix. ILO",
+    "page": 31
+   },
+   {
+    "id": "B3",
+    "kind": "list_item",
+    "text": "2 List and explain the 4Ps of marketing.",
+    "page": 31
+   },
+   {
+    "id": "B4",
+    "kind": "heading",
+    "text": "Marketing Mix Defined",
+    "page": 31
+   },
+   {
+    "id": "B5",
+    "kind": "body",
+    "text": "Having a great product or service is just the first step in establishing a successful business or building a successful brand. The best product or service in the world won't translate to profits unless people know about it. How do you reach customers and help them connect with your product? That's the role of the marketing mix.",
+    "page": 31
+   },
+   {
+    "id": "B6",
+    "kind": "body",
+    "text": "The marketing mix is commonly referred to as the tactics a company can use to promote its products or services in the market in order to influence consumers to buy. The marketing mix is also known as the 4Ps: product, price, place, and promotion (see Figure 1.4). Let's look more closely.",
+    "page": 31
+   },
+   {
+    "id": "B7",
+    "kind": "list_item",
+    "text": "The product is the good or service that the company provides.",
+    "page": 31
+   },
+   {
+    "id": "B8",
+    "kind": "list_item",
+    "text": "The price is what the consumer pays in exchange for the product.",
+    "page": 31
+   },
+   {
+    "id": "B9",
+    "kind": "list_item",
+    "text": "The place is where the product is purchased.",
+    "page": 31
+   },
+   {
+    "id": "B10",
+    "kind": "list_item",
+    "text": "Promotion is comprised of advertising, sales, and other communication efforts the company utilizes to attract the customer.",
+    "page": 31
+   },
+   {
+    "id": "B11",
+    "kind": "caption",
+    "text": "Figure 1.4 The Marketing Mix and the 4Ps of Marketing (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+    "page": 32
+   },
+   {
+    "id": "B12",
+    "kind": "heading",
+    "text": "The 4Ps of Marketing",
+    "page": 32
+   },
+   {
+    "id": "B13",
+    "kind": "body",
+    "text": "To this point, we've been talking marketing in somewhat of an abstract manner. Instead of continuing with a theoretical discussion of the marketing mix and the 4Ps of marketing, we're going to approach these topics using an example of a product you probably already own-a backpack. Let's get started.",
+    "page": 32
+   },
+   {
+    "id": "B14",
+    "kind": "heading",
+    "text": "Product",
+    "page": 32
+   },
+   {
+    "id": "B15",
+    "kind": "body",
+    "text": "Remember: product refers to a good or service that a company offers to its customers. Let's consider a product that many of you likely own as a college student: a backpack (see Figure 1.5).",
+    "page": 32
+   },
+   {
+    "id": "B16",
+    "kind": "caption",
+    "text": "Figure 1.5 Marketing analyzes customer product needs to determine new product models or features that customers would value, such as a padded computer sleeve in a backpack for students. (credit: \"Incase Backpacks\" by albertoziveri/flickr, CC BY 2.0)",
+    "page": 32
+   },
+   {
+    "id": "B17",
+    "kind": "body",
+    "text": "In terms of the first of the 4Ps, marketing analyzes the needs of consumers who buy backpacks and decides if they want more and/or different bags. For example, marketing will analyze what features consumers want in the bag. Do they want a water bottle pocket, padded shoulder straps, reflective tape, a padded laptop sleeve,",
+    "page": 32
+   },
+   {
+    "id": "B18",
+    "kind": "body",
+    "text": "or organizer pockets? Think about your own bag for a moment: Why did you buy this particular product? What features did it have that made it appealing to you?",
+    "page": 33
+   },
+   {
+    "id": "B19",
+    "kind": "body",
+    "text": "Armed with market research knowledge, marketing then attempts to predict what types of backpacks different consumers will want and which of these consumers they will try to satisfy. For example, are you selling bags to adults for their children's use? Are you selling them to young adults who might want more (or different) graphics on the bag? Are you selling to adults who will use these bags for work or for school?",
+    "page": 33
+   },
+   {
+    "id": "B20",
+    "kind": "body",
+    "text": "Marketing will then estimate how many of these consumers will purchase backpacks over the next several years and how many bags they'll likely purchase. Marketing will also estimate how many competitors will be producing backpacks, how many they'll produce, and what types.",
+    "page": 33
+   },
+   {
+    "id": "B21",
+    "kind": "heading",
+    "text": "Price",
+    "page": 33
+   },
+   {
+    "id": "B22",
+    "kind": "body",
+    "text": "Price is the amount consumers pay for a product or service. There's a delicate balance here. On one hand, marketers must link the price to the product's real or perceived benefits while at the same time taking into consideration factors like production costs, seasonal and distributor discounts, and pricing product lines and different models within the line.",
+    "page": 33
+   },
+   {
+    "id": "B23",
+    "kind": "body",
+    "text": "Marketers attempt to estimate how much consumers are willing to pay for the backpack and-perhaps more importantly-if the company can make a profit selling at that price. Pricing products or services can be both an art and a science. In the case of our backpack example, the company wants to determine two things:",
+    "page": 33
+   },
+   {
+    "id": "B24",
+    "kind": "list_item",
+    "text": "What's the minimum price that the company can charge for the backpack and still make a profit?",
+    "page": 33
+   },
+   {
+    "id": "B25",
+    "kind": "list_item",
+    "text": "What's the maximum price that the company can charge for the backpack without losing customers?",
+    "page": 33
+   },
+   {
+    "id": "B26",
+    "kind": "body",
+    "text": "The \"correct\" answer usually lies somewhere in between those points on the price continuum.",
+    "page": 33
+   },
+   {
+    "id": "B27",
+    "kind": "heading",
+    "text": "Promotion",
+    "page": 33
+   },
+   {
+    "id": "B28",
+    "kind": "body",
+    "text": "Promotion includes advertising, public relations, and many other promotional strategies, including television and print advertisements, internet and social media advertising, and trade shows. A company's promotional efforts must increase awareness of the product and articulate the reasons why customers should purchase their product. Remember: the goal of any promotional activity is to reach the \"right\" consumers at the right time and the right place.",
+    "page": 33
+   },
+   {
+    "id": "B29",
+    "kind": "body",
+    "text": "In terms of our backpack example, marketing now needs to decide which kinds of promotional strategies should be used to tell potential customers about the company's backpacks. For instance, should you use TV advertisements to make customers aware of the backpack? If so, you'll want to run your commercials during programs that your target audience watches. For example, if you're selling backpacks to children (or trying to entice them to badger their parents to purchase them), children's cartoons may be the most cost-effective avenue to reach your target market. If your backpacks are designed for work or school, you'll likely decide to advertise on television programs that target younger adults.",
+    "page": 33
+   },
+   {
+    "id": "B30",
+    "kind": "heading",
+    "text": "LINK TO LEARNING",
+    "page": 33
+   },
+   {
+    "id": "B31",
+    "kind": "heading",
+    "text": "Netflix, JanSport, and Stranger Things",
+    "page": 33
+   },
+   {
+    "id": "B32",
+    "kind": "body",
+    "text": "A real-world promotional example is the recent brand partnership between Netflix and JanSport, the backpack company. These two companies collaborated on a Stranger Things-branded backpack with the launch of the fourth season of Stranger Things in 2022. This collaboration created five Hawkins-inspired backpacks centered on various Stranger Things themes. Read more about this promotion and see the backpacks here (https://openstax.org/r/jansportxstranger).",
+    "page": 33
+   },
+   {
+    "id": "B33",
+    "kind": "body",
+    "text": "Perhaps you'll decide to run magazine print ads. If so, you'll need to decide in which magazines you'll place the ads. Most magazines have a very specific readership demographic consisting of factors such as age, gender, and interests. If you're going to advertise those backpacks with print ads, you'll want to leverage readership demographics to ensure that your message is being seen by the right consumers-those who are most likely to buy your backpacks. 18",
+    "page": 34
+   },
+   {
+    "id": "B34",
+    "kind": "body",
+    "text": "What about internet advertising? Internet advertising (sometimes known as online advertising or digital advertising) is a promotional strategy in which the company utilizes the internet as a medium to deliver its marketing messages. If you're going to go the digital route, what types of internet advertising will you use? Search engine marketing? Email marketing? Social media ads? TikTok videos?",
+    "page": 34
+   },
+   {
+    "id": "B35",
+    "kind": "heading",
+    "text": "Place",
+    "page": 34
+   },
+   {
+    "id": "B36",
+    "kind": "body",
+    "text": "Place considerations focus on how and where to deliver the product to the consumer most likely to buy it. Where did you buy your backpack? Did you buy it in a big box store, online, in an office products store, or perhaps even the school bookstore? Once again, through market research, marketers determine where potential customers will be and how to get the company's backpacks to them.",
+    "page": 34
+   },
+   {
+    "id": "B37",
+    "kind": "body",
+    "text": "One important factor to note about the importance of place in the marketing mix is that it doesn't refer to the location of the company itself but rather to the location of the customers or potential customers. Place deals with strategies the marketer can employ to get those backpacks from their present location-a warehouse, for example-to the location of the customers.",
+    "page": 34
+   },
+   {
+    "id": "B38",
+    "kind": "heading",
+    "text": "Knowledge Check",
+    "page": 34
+   },
+   {
+    "id": "B39",
+    "kind": "body",
+    "text": "It's time to check your knowledge on the concepts presented in this section. Refer to the Answer Key at the end of the book for feedback.",
+    "page": 34
+   },
+   {
+    "id": "B40",
+    "kind": "list_item",
+    "text": "1 . Which of the following is NOT one of the 4Ps of marketing?",
+    "page": 34
+   },
+   {
+    "id": "B41",
+    "kind": "list_item",
+    "text": "Product",
+    "page": 34
+   },
+   {
+    "id": "B42",
+    "kind": "list_item",
+    "text": "Price",
+    "page": 34
+   },
+   {
+    "id": "B43",
+    "kind": "list_item",
+    "text": "Place",
+    "page": 34
+   },
+   {
+    "id": "B44",
+    "kind": "list_item",
+    "text": "Positioning",
+    "page": 34
+   },
+   {
+    "id": "B45",
+    "kind": "list_item",
+    "text": "2 . Which of the 4Ps focuses on determining how much consumers would be willing to pay for a product or service?",
+    "page": 34
+   },
+   {
+    "id": "B46",
+    "kind": "list_item",
+    "text": "Product",
+    "page": 34
+   },
+   {
+    "id": "B47",
+    "kind": "list_item",
+    "text": "Price",
+    "page": 34
+   },
+   {
+    "id": "B48",
+    "kind": "list_item",
+    "text": "Place",
+    "page": 34
+   },
+   {
+    "id": "B49",
+    "kind": "list_item",
+    "text": "Promotion",
+    "page": 34
+   },
+   {
+    "id": "B50",
+    "kind": "list_item",
+    "text": "3 . Which of the 4Ps of marketing focuses on how and where to deliver the product to the consumer most likely to buy it?",
+    "page": 34
+   },
+   {
+    "id": "B51",
+    "kind": "list_item",
+    "text": "Product",
+    "page": 34
+   },
+   {
+    "id": "B52",
+    "kind": "list_item",
+    "text": "Price",
+    "page": 34
+   },
+   {
+    "id": "B53",
+    "kind": "list_item",
+    "text": "Place",
+    "page": 34
+   },
+   {
+    "id": "B54",
+    "kind": "list_item",
+    "text": "Promotion",
+    "page": 34
+   },
+   {
+    "id": "B55",
+    "kind": "list_item",
+    "text": "4 . DiJuan, a marketer for a soft drink company, ensures that his company's products are available in numerous locations-vending machines, convenience stores, restaurants, and supermarkets. Which element of the 4Ps is DiJuan addressing?",
+    "page": 34
+   },
+   {
+    "id": "B56",
+    "kind": "list_item",
+    "text": "Product",
+    "page": 34
+   },
+   {
+    "id": "B57",
+    "kind": "list_item",
+    "text": "Price",
+    "page": 34
+   },
+   {
+    "id": "B58",
+    "kind": "list_item",
+    "text": "Promotion",
+    "page": 34
+   },
+   {
+    "id": "B59",
+    "kind": "list_item",
+    "text": "Place",
+    "page": 34
+   },
+   {
+    "id": "B60",
+    "kind": "list_item",
+    "text": "5 . You're a marketer trying to determine which trade shows you might want to include in your marketing mix. Which element of the marketing mix would address this concern?",
+    "page": 35
+   },
+   {
+    "id": "B61",
+    "kind": "list_item",
+    "text": "Product",
+    "page": 35
+   },
+   {
+    "id": "B62",
+    "kind": "list_item",
+    "text": "Price",
+    "page": 35
+   },
+   {
+    "id": "B63",
+    "kind": "list_item",
+    "text": "Place",
+    "page": 35
+   },
+   {
+    "id": "B64",
+    "kind": "list_item",
+    "text": "Promotion",
+    "page": 35
+   }
+  ],
+  "tokens": 1837
+ },
+ {
+  "unit_id": "ch1-u03",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.3 Factors Comprising and Affecting the Marketing Environment"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "heading",
+    "text": "Learning Outcomes",
+    "page": 35
+   },
+   {
+    "id": "B1",
+    "kind": "body",
+    "text": "By the end of this section, you will be able to:",
+    "page": 35
+   },
+   {
+    "id": "B2",
+    "kind": "list_item",
+    "text": "1 Define and describe the marketing environment. ILO",
+    "page": 35
+   },
+   {
+    "id": "B3",
+    "kind": "list_item",
+    "text": "2 Explain the components of the marketing environment. ILO",
+    "page": 35
+   },
+   {
+    "id": "B4",
+    "kind": "list_item",
+    "text": "3 Identify and describe the internal factors of the marketing environment. LO",
+    "page": 35
+   },
+   {
+    "id": "B5",
+    "kind": "list_item",
+    "text": "4 List and describe the components of the micro- and macroenvironments. ILO",
+    "page": 35
+   },
+   {
+    "id": "B6",
+    "kind": "heading",
+    "text": "The Marketing Environment Defined",
+    "page": 35
+   },
+   {
+    "id": "B7",
+    "kind": "body",
+    "text": "Organizations don't operate in a vacuum. They're not self-contained, self-sufficient machines; rather, they are complex systems that require interaction with facets of both their internal and external environments in order to survive and prosper. In this section, we're going to explore the internal and external factors that drive an organization's marketing activities.",
+    "page": 35
+   },
+   {
+    "id": "B8",
+    "kind": "body",
+    "text": "The marketing environment is comprised of both the external and internal factors and forces that influence an organization's decision regarding its marketing activities. Some of these factors-internal factors- are within the control of the organization. Other factors-external factors-are outside the control of the organization. We'll explore these in more depth below.",
+    "page": 35
+   },
+   {
+    "id": "B9",
+    "kind": "body",
+    "text": "To illustrate this concept of internal and external factors and forces, think about your body as an organization. Your body is composed of several internal organs and systems, like your heart, lungs, and digestive system. These organs and systems function both independently and yet interdependently to keep your body going. The same is true with a business. The systems of the business are the people and departments that make up the internal organization (such as marketing, accounting, human resources, etc.). And just like the human body, these systems function independently and interdependently.",
+    "page": 35
+   },
+   {
+    "id": "B10",
+    "kind": "body",
+    "text": "At the same time, your body is exposed to external influences, like expectations from your family and friends, cultural or gender stereotypes, and family responsibilities, that influence decision-making in either a positive or negative way. The same is true of the marketing activities of a business. They're influenced by factors both from the macroenvironment and the microenvironment. Let's take a closer look at these factors.",
+    "page": 35
+   },
+   {
+    "id": "B11",
+    "kind": "heading",
+    "text": "The Components of the Marketing Environment",
+    "page": 35
+   },
+   {
+    "id": "B12",
+    "kind": "body",
+    "text": "As we'll explore below, the internal environment is company-specific and includes the 5M framework and organizational culture. The external environment is subdivided into two components: the microenvironment (or task environment) and the macroenvironment (or broad environment), as illustrated in Figure 1.6",
+    "page": 35
+   },
+   {
+    "id": "B13",
+    "kind": "caption",
+    "text": "Figure 1.6 The Components of the Marketing Environment (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+    "page": 36
+   },
+   {
+    "id": "B14",
+    "kind": "heading",
+    "text": "Components of the Internal Environment",
+    "page": 36
+   },
+   {
+    "id": "B15",
+    "kind": "body",
+    "text": "The internal environment in marketing refers to those elements within the organization that define the atmosphere within the company's structure. These factors include what's known as the 5Ms of marketing and organizational culture.",
+    "page": 36
+   },
+   {
+    "id": "B16",
+    "kind": "body",
+    "text": "The 5Ms of marketing (sometimes also called the 5M framework) is a marketing/management model that defines the elements of a marketing strategy that must be addressed in order to be successful. The five elements (sometimes known as the organization's assets) include minds, minutes, machinery, materials, and money. 19 Let's take a closer look at each of these factors:",
+    "page": 36
+   },
+   {
+    "id": "B17",
+    "kind": "list_item",
+    "text": "Minds (Staffing): This \"M\" might well be considered the most important factor because it's people who make sure the rest of the 5Ms are utilized in a productive manner to achieve the goals of the organization. 20",
+    "page": 36
+   },
+   {
+    "id": "B18",
+    "kind": "list_item",
+    "text": "Minutes (Time): Time is another valuable asset. We've all heard the saying that time is money, and this is true within the marketing arena. For example, in formulating and implementing a new strategy, marketing needs to assess factors such as whether existing production processes are as efficient and effective as they can be, the length of time it takes the organization to introduce a new product to the market, and how responsive the organization is to competitive pressures. 21",
+    "page": 36
+   },
+   {
+    "id": "B19",
+    "kind": "list_item",
+    "text": "Machinery (Equipment): Machinery consists of the equipment and/or physical assets used to process materials into finished or semifinished products.",
+    "page": 36
+   },
+   {
+    "id": "B20",
+    "kind": "list_item",
+    "text": "Materials (Production): Materials consist of the inputs needed to produce goods and services.",
+    "page": 36
+   },
+   {
+    "id": "B21",
+    "kind": "list_item",
+    "text": "Money (Finance): Perhaps second only to staffing, money is a very critical resource because it's used to acquire and/or hire other resources.",
+    "page": 36
+   },
+   {
+    "id": "B22",
+    "kind": "body",
+    "text": "Organizational culture is comprised of the shared values, attitudes, expectations, norms, and practices that guide the actions of all within the company. Think about organizational culture as \"the way we do things around here,\" and the culture can help or hinder an organization. For example, a good culture embodies positive traits that lead to improved performance and profit. On the other hand, a dysfunctional culture that's toxic and/or inefficient can hinder even the most successful organization. 22",
+    "page": 36
+   },
+   {
+    "id": "B23",
+    "kind": "body",
+    "text": "For an example of a positive organizational culture, consider Zappos, where happiness is at the core. Founder Tony Hsieh wrote a book on the topic and has said, \"We're willing to give up short-term profits or revenue growth to make sure we have the best culture.\" 23 Hsieh was not afraid to put his money where his mouth was, either. In support of maintaining an outstanding company culture and a productive workforce, he instituted a policy that would pay new, unhappy employees $2,000 to quit following their four-week training period. 24",
+    "page": 36
+   },
+   {
+    "id": "B24",
+    "kind": "body",
+    "text": "By contrast, consider what a dysfunctional culture can do to an organization. During the summer of 2020, The Ellen DeGeneres Show was called out for having a toxic work environment. Eleven employees spoke out",
+    "page": 36
+   },
+   {
+    "id": "B25",
+    "kind": "body",
+    "text": "publicly about the negative organizational culture. There were allegations of sexual misconduct, intimidation, and racism. 25 Ratings faltered as a result of the allegations, and DeGeneres ultimately decided to end her daytime talk show.",
+    "page": 37
+   },
+   {
+    "id": "B26",
+    "kind": "body",
+    "text": "But how does organizational culture impact marketing? Here are three very tangible ways that your company's culture can make a positive impact on marketing:",
+    "page": 37
+   },
+   {
+    "id": "B27",
+    "kind": "list_item",
+    "text": "Branding and marketing efforts emanate from the organization's core values and culture and guide the organization's marketing message. Therefore, if your marketing message doesn't match the reality of the business, it's akin to that old adage of \"putting lipstick on a pig.\" 26 You're talking the talk but not walking the walk.",
+    "page": 37
+   },
+   {
+    "id": "B28",
+    "kind": "list_item",
+    "text": "A strong culture strengthens your marketing message because it gives prospective customers a better idea of the values of your business, and customers who know what you believe and value are much more likely to do business with you. For example, research has demonstrated that 86 percent of buyers are willing to pay more for a positive customer service experience. 27 Once again, think about the culture at Zappos. One of the ways in which the company has developed a strong following of loyal customers is through its policy that call-center employees are empowered to do \"whatever it takes\" to make the customer happy. Call-center employees don't use scripts for calls, and there are literally no time limits on calls. 28",
+    "page": 37
+   },
+   {
+    "id": "B29",
+    "kind": "list_item",
+    "text": "A strong organizational culture is also key in attracting and retaining employees. In his quest for a happier, more positive work environment, Hsieh implemented several policies at Zappos that he felt contributed to this environment, including a relaxed dress code, discounted food and drink, relaxation areas, and more. 29 TOMS (featured in Companies with a Conscience later in this chapter) is another excellent example of this.",
+    "page": 37
+   },
+   {
+    "id": "B30",
+    "kind": "heading",
+    "text": "Components of the External Environment",
+    "page": 37
+   },
+   {
+    "id": "B31",
+    "kind": "body",
+    "text": "There are two elements within the external marketing environment: the microenvironment and the macroenvironment. Although the factors within these environments are not directly within the marketer's control, they still influence the decisions made by marketers. We'll first examine the factors in the microenvironment, as shown in Figure 1.7.",
+    "page": 37
+   },
+   {
+    "id": "B32",
+    "kind": "caption",
+    "text": "Figure 1.7 Components of the Microenvironment (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+    "page": 37
+   },
+   {
+    "id": "B33",
+    "kind": "body",
+    "text": "The microenvironment consists of five predominant factors.",
+    "page": 37
+   },
+   {
+    "id": "B34",
+    "kind": "list_item",
+    "text": "Suppliers. Suppliers (sometimes also called vendors) are those partners from whom we receive the parts and products necessary for our business. Let's assume that your company produces microwave ovens. Some of your suppliers may be providers of transformers, the turntable, control panels, magnetrons, etc. As long as you have options in terms of the component suppliers, the bargaining power of each supplier is relatively weak. However, if two suppliers merge and decide to raise the price of the component the new entity supplies, that vendor now wields increased power.",
+    "page": 38
+   },
+   {
+    "id": "B35",
+    "kind": "list_item",
+    "text": "Market Intermediaries. Often, products are distributed by third-party sellers such as retailers, wholesalers, and others in the distribution channel. The reputation of these market intermediaries plays an important role in the marketing of the product or service, both positive and negative, so companies need to select and monitor market intermediaries on an ongoing basis. We'll learn more about the roles of these intermediaries in Distribution: Delivering Customer Value, but let's provide a couple of definitions and examples to help you better understand some of the parties in the distribution channel. Retailers (like Walmart or Target) purchase large quantities of goods from producers and then sell smaller quantities to end customers for personal use or consumption. Wholesalers purchase large quantities of products from producers and then sell to smaller businesses such as retail stores. A good example of a wholesaler is Gexpro, which sells electrical supplies for the construction industry.",
+    "page": 38
+   },
+   {
+    "id": "B36",
+    "kind": "list_item",
+    "text": "Customers. Understanding who your customers are will enable you to effectively reach them, whether online, locally in retail stores, or internationally.",
+    "page": 38
+   },
+   {
+    "id": "B37",
+    "kind": "list_item",
+    "text": "Competitors. Successful marketing strategies must be implemented after consideration of your competition. Knowing who your competition is and what they are and are not offering allows you to find the gap in the market. You want to be where the competition is not, at least in the sense of offering something unique to a targeted market.",
+    "page": 38
+   },
+   {
+    "id": "B38",
+    "kind": "list_item",
+    "text": "General Public. Because companies provide their offerings in communities that support them, they have an obligation to satisfy those communities. There's an old saying that \"perception is reality,\" so marketers' actions must be evaluated through the perceptual lens of those communities, because the public's perception of you-your reputation-is essential to your success. 30",
+    "page": 38
+   },
+   {
+    "id": "B39",
+    "kind": "heading",
+    "text": "Components of the Macroenvironment",
+    "page": 38
+   },
+   {
+    "id": "B40",
+    "kind": "body",
+    "text": "Obviously, marketers can't ignore what's going on in the external environment. One of the tools used by companies to assess the environment in which they are operating is a PESTLE analysis. PESTLE is an acronym for political, economic, social, technological, legal, and environmental factors that provide marketers with a comprehensive view of the whole environment from multiple angles. 31 These macroenvironment factors can be used to understand current external influences so that marketers can more easily identify what might change in the future, mitigate the identified risks, and take advantage of competitive opportunities (see Figure 1.8).",
+    "page": 38
+   },
+   {
+    "id": "B41",
+    "kind": "table",
+    "text": "Political Factors Economic Factors Social Factors Technological Factors Legal Factors Environmental Factors · New taxes · Fiscal policy · Trade tariffs · Inflation rates · Interest rates · Foreign exchange rates · Economic growth patterns · Demographics · Cultural trends · Population analytics · Innovations in technology · Automation · Research and development · Technological awareness · Consumer laws · Labor laws · Safety standards · Climate · Geographical location · Stakeholder and consumer values",
+    "page": 38
+   },
+   {
+    "id": "B42",
+    "kind": "caption",
+    "text": "Figure 1.8 PESTLE Factors (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+    "page": 38
+   },
+   {
+    "id": "B43",
+    "kind": "body",
+    "text": "Let's look at these factors more closely:",
+    "page": 38
+   },
+   {
+    "id": "B44",
+    "kind": "list_item",
+    "text": "Political Factors. These factors include environmental and trade restrictions, political stability, and business policy. For example, Tesla announced in late 2021 that it is moving its headquarters out of",
+    "page": 38
+   }
+  ],
+  "tokens": 2457
+ },
+ {
+  "unit_id": "ch1-u04",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.3 Factors Comprising and Affecting the Marketing Environment"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "body",
+    "text": "California to Texas, following similar announcements by Hewlett Packard Enterprise (HPE) and Oracle, citing such things as lower housing costs and tax rates and fewer regulations, making it easier for companies to operate in Texas.",
+    "page": 39
+   },
+   {
+    "id": "B1",
+    "kind": "list_item",
+    "text": "Economic Factors. Economic factors play a huge role in terms of a company's prospects in a market. For example, economic factors affect pricing and can even influence the supply/demand curve for a product or service. For example, high inflation causes consumers to have less spending power, which translates into lower sales and revenue. In 2022, consumers experienced both product shortages and higher prices, blamed largely on COVID-19, Russia's war on Ukraine, and the availability of certain commodities, such as corn, sunflower oil, and wheat. 32",
+    "page": 39
+   },
+   {
+    "id": "B2",
+    "kind": "list_item",
+    "text": "Social Factors. Social factors take in a wide swath of elements, such as cultural norms and expectations, health consciousness, population growth/decline, the age distribution of a population, and even career attitudes. Let's take one of these factors-age distribution-and examine how it impacts marketing. Baby boomers (born between 1946 and 1964) comprise approximately a quarter of the US population. It's largely as a result of this group's aging and retirement that active adult communities such as Del Webb and others have sprung up across the nation. 33",
+    "page": 39
+   },
+   {
+    "id": "B3",
+    "kind": "list_item",
+    "text": "Technological Factors. These factors encompass the innovations and developments in technology that impact an organization's operations, as well as the rate of technological change. For example, look at one simple technological change with which we've all become comfortable in the public arena over the past decade or so: free WiFi. Starbucks was able to take advantage of this change and reposition its coffeehouses and differentiate itself from competitors by offering free WiFi. 34",
+    "page": 39
+   },
+   {
+    "id": "B4",
+    "kind": "list_item",
+    "text": "Legal Factors. These factors include changes to legislation impacting employment, industry regulation, licenses and permits, and intellectual property.",
+    "page": 39
+   },
+   {
+    "id": "B5",
+    "kind": "list_item",
+    "text": "Environmental Factors. In the context of a PESTLE analysis, environmental factors refer to variables affecting the physical environment, like climate change, pollution, the scarcity of raw materials, and the growing concern over companies' carbon footprints.",
+    "page": 39
+   },
+   {
+    "id": "B6",
+    "kind": "heading",
+    "text": "Knowledge Check",
+    "page": 39
+   },
+   {
+    "id": "B7",
+    "kind": "body",
+    "text": "It's time to check your knowledge on the concepts presented in this section. Refer to the Answer Key at the end of the book for feedback.",
+    "page": 39
+   },
+   {
+    "id": "B8",
+    "kind": "list_item",
+    "text": "1 . The extent to which the supply chain adds value to our marketing strategy is best addressed by our evaluation of which of the 5Ms?",
+    "page": 39
+   },
+   {
+    "id": "B9",
+    "kind": "list_item",
+    "text": "Materials",
+    "page": 39
+   },
+   {
+    "id": "B10",
+    "kind": "list_item",
+    "text": "Money",
+    "page": 39
+   },
+   {
+    "id": "B11",
+    "kind": "list_item",
+    "text": "Machinery",
+    "page": 39
+   },
+   {
+    "id": "B12",
+    "kind": "list_item",
+    "text": "Minutes",
+    "page": 39
+   },
+   {
+    "id": "B13",
+    "kind": "list_item",
+    "text": "2 . ________ consist of third-party sellers such as retailers, wholesalers, and other resellers in the distribution channel.",
+    "page": 39
+   },
+   {
+    "id": "B14",
+    "kind": "list_item",
+    "text": "Suppliers",
+    "page": 39
+   },
+   {
+    "id": "B15",
+    "kind": "list_item",
+    "text": "Market intermediaries",
+    "page": 39
+   },
+   {
+    "id": "B16",
+    "kind": "list_item",
+    "text": "Partners",
+    "page": 39
+   },
+   {
+    "id": "B17",
+    "kind": "list_item",
+    "text": "Customers",
+    "page": 39
+   },
+   {
+    "id": "B18",
+    "kind": "list_item",
+    "text": "3 . If you wanted to fill a gap in the marketplace, you would have to carefully consider ________ to see what is already available on the market.",
+    "page": 39
+   },
+   {
+    "id": "B19",
+    "kind": "list_item",
+    "text": "the competition",
+    "page": 39
+   },
+   {
+    "id": "B20",
+    "kind": "list_item",
+    "text": "the customers",
+    "page": 39
+   },
+   {
+    "id": "B21",
+    "kind": "list_item",
+    "text": "the public",
+    "page": 39
+   },
+   {
+    "id": "B22",
+    "kind": "list_item",
+    "text": "the resellers",
+    "page": 39
+   },
+   {
+    "id": "B23",
+    "kind": "list_item",
+    "text": "4 . Which of the domains of the macroenvironment are most likely to be responsible for cutting-edge",
+    "page": 39
+   },
+   {
+    "id": "B24",
+    "kind": "heading",
+    "text": "innovations?",
+    "page": 40
+   },
+   {
+    "id": "B25",
+    "kind": "list_item",
+    "text": "Economic",
+    "page": 40
+   },
+   {
+    "id": "B26",
+    "kind": "list_item",
+    "text": "Technological",
+    "page": 40
+   },
+   {
+    "id": "B27",
+    "kind": "list_item",
+    "text": "Political and legal",
+    "page": 40
+   },
+   {
+    "id": "B28",
+    "kind": "list_item",
+    "text": "Social and cultural",
+    "page": 40
+   },
+   {
+    "id": "B29",
+    "kind": "list_item",
+    "text": "5 . You want to target a market more narrowly than simply using demographic data. You are also considering segmenting on people's attitudes and interests. Which domain of the macroenvironment is most likely to be a relevant data source for your decision-making?",
+    "page": 40
+   },
+   {
+    "id": "B30",
+    "kind": "list_item",
+    "text": "Economic factors",
+    "page": 40
+   },
+   {
+    "id": "B31",
+    "kind": "list_item",
+    "text": "Natural factors",
+    "page": 40
+   },
+   {
+    "id": "B32",
+    "kind": "list_item",
+    "text": "Political and legal factors",
+    "page": 40
+   },
+   {
+    "id": "B33",
+    "kind": "list_item",
+    "text": "Social factors",
+    "page": 40
+   }
+  ],
+  "tokens": 710
+ },
+ {
+  "unit_id": "ch1-u05",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.4 Evolution of the Marketing Concept"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "heading",
+    "text": "Learning Outcomes",
+    "page": 40
+   },
+   {
+    "id": "B1",
+    "kind": "body",
+    "text": "By the end of this section, you will be able to:",
+    "page": 40
+   },
+   {
+    "id": "B2",
+    "kind": "list_item",
+    "text": "1 Describe the production concept. LO",
+    "page": 40
+   },
+   {
+    "id": "B3",
+    "kind": "list_item",
+    "text": "2 Define the product concept. LO",
+    "page": 40
+   },
+   {
+    "id": "B4",
+    "kind": "list_item",
+    "text": "3 Discuss the selling concept.",
+    "page": 40
+   },
+   {
+    "id": "B5",
+    "kind": "list_item",
+    "text": "4 Explain the marketing concept.",
+    "page": 40
+   },
+   {
+    "id": "B6",
+    "kind": "list_item",
+    "text": "5 Summarize the societal marketing concept and its features.",
+    "page": 40
+   },
+   {
+    "id": "B7",
+    "kind": "heading",
+    "text": "The Evolution of Marketing",
+    "page": 40
+   },
+   {
+    "id": "B8",
+    "kind": "body",
+    "text": "So now you've gotten the bird's-eye view of marketing as a practice, and you now know what marketing is. However, let's take a trip back through time to look at the evolution of marketing practices and how many of today's marketing strategies came to be. As you can see from Figure 1.9, and to use an old TV commercial tagline, you've come a long way, baby!",
+    "page": 40
+   },
+   {
+    "id": "B9",
+    "kind": "caption",
+    "text": "Figure 1.9 Evolution of Marketing (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+    "page": 40
+   },
+   {
+    "id": "B10",
+    "kind": "heading",
+    "text": "The Production Concept",
+    "page": 40
+   },
+   {
+    "id": "B11",
+    "kind": "body",
+    "text": "In order to understand the production concept, it's important first to understand the history of technology and",
+    "page": 40
+   },
+   {
+    "id": "B12",
+    "kind": "body",
+    "text": "mass production. Spurred on by the use of steam power, the Industrial Revolution began in the United States by the middle of the 19th century. Although much of the population was still employed in agriculture, the expansion of commerce and industry drew millions of factory workers into cities and towns. Suddenly, an abundance of manufactured goods was available to households at a rate never experienced before.",
+    "page": 41
+   },
+   {
+    "id": "B13",
+    "kind": "body",
+    "text": "The production concept assumed that consumers were mostly interested in product availability and price, not necessarily product features. As a result, companies concentrated on high production, low costs, and mass distribution. In other words, to use the oft-used line from the movie Field of Dreams, \"If you build it, they will come.\" People were so hungry for mass-produced goods that companies didn't have to do a lot of sales or marketing. The production concept is thought to have lasted from just after the Civil War (1861-1865) until the 1920s. 35 For example, inventor Samuel Colt's company began mass -producing revolvers in 1835. The Waltham Watch Company (founded in 1850 in Waltham, MA) was the first to use division of labor to mass produce watches and clocks.",
+    "page": 41
+   },
+   {
+    "id": "B14",
+    "kind": "heading",
+    "text": "The Product Concept",
+    "page": 41
+   },
+   {
+    "id": "B15",
+    "kind": "body",
+    "text": "From the 1920s until the 1950s, the product concept dominated. With product availability a thing of the past, consumers began to favor products that offered quality, performance, and/or innovative features. As a result, companies concentrated on making superior products and improving them over time. One of the problems with this type of thinking is that marketers may fall in love with a product (known as \"marketing myopia\") and may not realize what the market truly wants or needs. Consider the manner in which railroad marketers overlooked the growing competition from airlines, buses, and automobiles. In his book Marketing Myopia, author Theodore Levitt writes, \"The railroads did not stop growing because the need for passenger and freight transportation declined. That grew. The railroads are in trouble today not because that need was filled by others (cars, trucks, airplanes and even telephones) but because it was not filled by the railroads themselves. They let others take customers away from them because they assumed themselves to be in the railroad business rather than in the transportation business.\" 36",
+    "page": 41
+   },
+   {
+    "id": "B16",
+    "kind": "heading",
+    "text": "LINK TO LEARNING",
+    "page": 41
+   },
+   {
+    "id": "B17",
+    "kind": "heading",
+    "text": "The Reckoning",
+    "page": 41
+   },
+   {
+    "id": "B18",
+    "kind": "body",
+    "text": "When American cars developed a reputation for not being reliable or dependable, this opened an opportunity for Toyota and other Japanese exporters in the late 1960s and 1970s. Learn more about this issue from David Halberstam's 1986 book The Reckoning. Read the New York Times 1986 review of this book (https://openstax.org/r/booksofthetimes).",
+    "page": 41
+   },
+   {
+    "id": "B19",
+    "kind": "heading",
+    "text": "The Sales Concept",
+    "page": 41
+   },
+   {
+    "id": "B20",
+    "kind": "body",
+    "text": "By the 1950s, mass production had become the norm rather than the exception. Competition had increased over the years, and there was little unfulfilled demand in the marketplace. Marketing evolved from simply producing products that customers wanted to trying to persuade customers to buy through advertising and personal selling. The basic premise of the sales concept was that consumers and businesses need to be \"coaxed\" into buying, and the aim of companies was to sell what they made rather than make what consumers wanted.",
+    "page": 41
+   },
+   {
+    "id": "B21",
+    "kind": "heading",
+    "text": "The Marketing Concept",
+    "page": 41
+   },
+   {
+    "id": "B22",
+    "kind": "body",
+    "text": "The marketing concept was built on the premise that an organization will achieve its goals when it satisfies the needs and wants of the consumer. As a result, firms began to focus on customer needs before developing products, rather than developing products and then trying to \"sell\" them to consumers. The marketing concept was also the start of relationship marketing- fostering long-term relationships with customers in order to",
+    "page": 41
+   },
+   {
+    "id": "B23",
+    "kind": "body",
+    "text": "ensure repeat sales and achieve stable relationships and reduced costs.",
+    "page": 42
+   },
+   {
+    "id": "B24",
+    "kind": "heading",
+    "text": "The Societal Marketing Concept",
+    "page": 42
+   },
+   {
+    "id": "B25",
+    "kind": "body",
+    "text": "In a nutshell, the societal marketing concept is simple. Companies make good marketing decisions by considering not only consumers' wants and needs but additionally the balance between those wants and needs and the company's capabilities and society's long-term interests. The concept emphasizes the social responsibilities that companies bear. This means meeting consumers' and businesses' current needs while simultaneously being aware of the environmental impact of marketing decisions on future generations' ability to meet their needs. 37",
+    "page": 42
+   },
+   {
+    "id": "B26",
+    "kind": "heading",
+    "text": "Knowledge Check",
+    "page": 42
+   },
+   {
+    "id": "B27",
+    "kind": "body",
+    "text": "It's time to check your knowledge on the concepts presented in this section. Refer to the Answer Key at the end of the book for feedback.",
+    "page": 42
+   },
+   {
+    "id": "B28",
+    "kind": "list_item",
+    "text": "1 . The product concept focuses on ________.",
+    "page": 42
+   },
+   {
+    "id": "B29",
+    "kind": "list_item",
+    "text": "the quality of the product a company intends to sell",
+    "page": 42
+   },
+   {
+    "id": "B30",
+    "kind": "list_item",
+    "text": "the operations of manufacturing the product a company intends to sell",
+    "page": 42
+   },
+   {
+    "id": "B31",
+    "kind": "list_item",
+    "text": "the selling strategies a company will use to sell the product",
+    "page": 42
+   },
+   {
+    "id": "B32",
+    "kind": "list_item",
+    "text": "the needs of the customer",
+    "page": 42
+   },
+   {
+    "id": "B33",
+    "kind": "list_item",
+    "text": "2 . Which of the marketing eras or concepts is most closely related to sustainability and environmental consciousness?",
+    "page": 42
+   },
+   {
+    "id": "B34",
+    "kind": "list_item",
+    "text": "Production concept",
+    "page": 42
+   },
+   {
+    "id": "B35",
+    "kind": "list_item",
+    "text": "Marketing concept",
+    "page": 42
+   },
+   {
+    "id": "B36",
+    "kind": "list_item",
+    "text": "Societal marketing concept",
+    "page": 42
+   },
+   {
+    "id": "B37",
+    "kind": "list_item",
+    "text": "Sales concept",
+    "page": 42
+   },
+   {
+    "id": "B38",
+    "kind": "list_item",
+    "text": "3 . During which marketing era concept would companies not only produce products but also try to persuade customers through advertising and personal selling to purchase those products?",
+    "page": 42
+   },
+   {
+    "id": "B39",
+    "kind": "list_item",
+    "text": "Production concept",
+    "page": 42
+   },
+   {
+    "id": "B40",
+    "kind": "list_item",
+    "text": "Product concept",
+    "page": 42
+   },
+   {
+    "id": "B41",
+    "kind": "list_item",
+    "text": "Selling concept",
+    "page": 42
+   },
+   {
+    "id": "B42",
+    "kind": "list_item",
+    "text": "Marketing concept",
+    "page": 42
+   },
+   {
+    "id": "B43",
+    "kind": "list_item",
+    "text": "4 . Which of the following accurately represents the evolution of marketing?",
+    "page": 42
+   },
+   {
+    "id": "B44",
+    "kind": "list_item",
+    "text": "Production, product, sales, marketing, societal",
+    "page": 42
+   },
+   {
+    "id": "B45",
+    "kind": "list_item",
+    "text": "Product, sales, production, marketing, societal",
+    "page": 42
+   },
+   {
+    "id": "B46",
+    "kind": "list_item",
+    "text": "Marketing, production, sales, societal, product",
+    "page": 42
+   },
+   {
+    "id": "B47",
+    "kind": "list_item",
+    "text": "Societal, production, sales, marketing, product",
+    "page": 42
+   },
+   {
+    "id": "B48",
+    "kind": "list_item",
+    "text": "5 . During the societal marketing concept, ________.",
+    "page": 42
+   },
+   {
+    "id": "B49",
+    "kind": "list_item",
+    "text": "customers' wants and needs were first identified as essential",
+    "page": 42
+   },
+   {
+    "id": "B50",
+    "kind": "list_item",
+    "text": "trustfulness, honesty, and transparency became most important",
+    "page": 42
+   },
+   {
+    "id": "B51",
+    "kind": "list_item",
+    "text": "promotional efforts to move inventory were essential",
+    "page": 42
+   },
+   {
+    "id": "B52",
+    "kind": "list_item",
+    "text": "the customer was the focus",
+    "page": 42
+   }
+  ],
+  "tokens": 1392
+ },
+ {
+  "unit_id": "ch1-u06",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.5 Determining Consumer Needs and Wants"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "heading",
+    "text": "Learning Outcomes",
+    "page": 42
+   },
+   {
+    "id": "B1",
+    "kind": "body",
+    "text": "By the end of this section, you will be able to:",
+    "page": 42
+   },
+   {
+    "id": "B2",
+    "kind": "list_item",
+    "text": "1 Explain how an organization identifies consumer needs and wants.",
+    "page": 42
+   },
+   {
+    "id": "B3",
+    "kind": "list_item",
+    "text": "2 Describe the process through which an organization satisfies consumer needs and wants.",
+    "page": 42
+   },
+   {
+    "id": "B4",
+    "kind": "heading",
+    "text": "Identifying Consumer Needs and Wants",
+    "page": 43
+   },
+   {
+    "id": "B5",
+    "kind": "body",
+    "text": "We've repeatedly mentioned satisfying customer needs. But understanding those needs and/or wants isn't always as simple as it sounds. For example, some customers have needs of which they're not fully aware; others can't articulate their needs, or the words require some degree of interpretation. Consider this: what does it mean when a customer asks for a \"restful\" hotel, an \"attractive\" bathing suit, or a \"powerful\" lawn mower?",
+    "page": 43
+   },
+   {
+    "id": "B6",
+    "kind": "body",
+    "text": "Let's consider an example to illustrate this concept. A customer comes into your car dealership and indicates that she wants to purchase an inexpensive hybrid vehicle. That description is broad and subject to interpretation, so it's essential that the marketer probe further, because there are really five types of customers needs 38",
+    "page": 43
+   },
+   {
+    "id": "B7",
+    "kind": "list_item",
+    "text": "Stated Needs. Stated needs are those that are clearly specified by the customer. It's what the customer requests. For example, you go into a big box store such as Best Buy and tell the sales associate that you \"need a new phone.\"",
+    "page": 43
+   },
+   {
+    "id": "B8",
+    "kind": "list_item",
+    "text": "Real Needs. Real needs are one level above stated needs; they are more specific and define the parameters that are immediate to defining and fulfilling the need. In other words, real needs are what the stated needs actually mean. What are our phone buyer's real needs? Are they looking for a phone with long battery life, a high-resolution camera, or a lot of internal memory?",
+    "page": 43
+   },
+   {
+    "id": "B9",
+    "kind": "list_item",
+    "text": "Unstated Needs. Unstated needs are what the customer also expects but doesn't ask for. Once again, using our phone example, the consumer may expect but not express the desire for good service from the carrier and/or the big box store.",
+    "page": 43
+   },
+   {
+    "id": "B10",
+    "kind": "list_item",
+    "text": "Delight Needs. Delight needs are those that provide the \"wow\" factor. These needs, like unstated needs, can make some products more desirable than others if they meet those needs. Going back to our phone example, delight needs can be something like a phone case or other promotional gift.",
+    "page": 43
+   },
+   {
+    "id": "B11",
+    "kind": "list_item",
+    "text": "Secret Needs. Secret needs are those that a customer may not state or realize but can be one of the main reasons for choosing a particular product to fulfill the basic stated need. Do customers want a new cell phone as a status symbol but won't admit that status is important to them?",
+    "page": 43
+   },
+   {
+    "id": "B12",
+    "kind": "body",
+    "text": "The bottom line is that responding only to a customer's stated need may not satisfy the customer. The marketer needs to understand what the customer really wants.",
+    "page": 43
+   },
+   {
+    "id": "B13",
+    "kind": "heading",
+    "text": "Satisfying Consumer Needs and Wants",
+    "page": 43
+   },
+   {
+    "id": "B14",
+    "kind": "body",
+    "text": "You may be asking yourself at this point, \"Does marketing satisfy needs, or does it create needs?\" Some people feel that marketing creates needs and pressures consumers into buying unneeded products or services. However, marketing does not create needs; rather, it opens consumers' eyes to their wants, and it's up to marketers to understand those wants in order to guide consumers on the path to purchasing their products or services. 39 Marketing creates value, and value speaks to the satisfaction of customer needs and the benefits customers receive from the product. It's the customer, however, who ultimately determines how well the product fulfills their needs and how much value the product creates.",
+    "page": 43
+   },
+   {
+    "id": "B15",
+    "kind": "body",
+    "text": "The challenge for the marketing team is to succinctly and compellingly articulate a value proposition that speaks directly to the benefits your product or service delivers.",
+    "page": 43
+   },
+   {
+    "id": "B16",
+    "kind": "heading",
+    "text": "The Value Proposition",
+    "page": 43
+   },
+   {
+    "id": "B17",
+    "kind": "body",
+    "text": "A value proposition identifies the quantifiable benefits that customers can expect when they choose to purchase your company's product or service. A value proposition is, in effect, a promise from the company to the customer, and it can serve as a competitive differentiator to motivate customers to purchase your company's products or services. In other words, your value proposition should bring together in a brief, concise statement what your customer wants and/or needs and how your product or service will meet those wants and needs better than your competitors. 40",
+    "page": 43
+   },
+   {
+    "id": "B18",
+    "kind": "body",
+    "text": "That's a bit abstract, so we thought we'd include a few examples of some good value propositions:",
+    "page": 44
+   },
+   {
+    "id": "B19",
+    "kind": "list_item",
+    "text": "Bill Ragan Roofing: \"Let us take the stress of roof repairs or a roof replacement off your shoulders.\" 41",
+    "page": 44
+   },
+   {
+    "id": "B20",
+    "kind": "list_item",
+    "text": "Applied Educational Systems (AES): \"Spend your time connecting with students, not planning and grading\" 42",
+    "page": 44
+   },
+   {
+    "id": "B21",
+    "kind": "list_item",
+    "text": "DuckDuckGo: \"Tired of being tracked online? We can help.\" 43",
+    "page": 44
+   },
+   {
+    "id": "B22",
+    "kind": "list_item",
+    "text": "HelloFresh: \"Take the stress out of mealtime.\" 44",
+    "page": 44
+   },
+   {
+    "id": "B23",
+    "kind": "heading",
+    "text": "The Exchange Process",
+    "page": 44
+   },
+   {
+    "id": "B24",
+    "kind": "body",
+    "text": "Marketing facilitates what is known as the exchange process-the act of obtaining a desired product or service from an individual or business by providing in return something of value, as illustrated in Figure 1.10.",
+    "page": 44
+   },
+   {
+    "id": "B25",
+    "kind": "caption",
+    "text": "Figure 1.10 The Exchange Process (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+    "page": 44
+   },
+   {
+    "id": "B26",
+    "kind": "body",
+    "text": "The buyer (or customer) initiates the exchange process. The buyer (who has a want or need) is the individual or business who is willing to pay money or provide other personal resources to satisfy this need or want. Let's simplify that definition with an example. When lunchtime rolls around and you're on campus or at your job, you're hungry; you have a need for food and drink. You go to the dining hall or a nearby restaurant to order lunch, and you're willing to pay money in exchange for your meal. Simple, right?",
+    "page": 44
+   },
+   {
+    "id": "B27",
+    "kind": "body",
+    "text": "Keep in mind here, however, that there is a difference between a customer and a consumer. The customer is the individual or business that purchases the product or service. The consumer is the user of the product or service. To put this concept in simple terms, if a grandmother buys a toy for her grandson, she is the customer; her grandson (who will use the product) is the consumer. In the case of going out for lunch, you're both the customer and the consumer.",
+    "page": 44
+   },
+   {
+    "id": "B28",
+    "kind": "body",
+    "text": "The desired object is the product or service itself. It may be a physical good, service, or experience that consumers expect will satisfy their wants and/or needs. Let's go back to our lunch example. The desired object is the meal. The seller is the individual or organization that supplies the need-satisfying product, service, or experience. Once again, in the lunch example, the seller would be the dining hall or the restaurant.",
+    "page": 44
+   },
+   {
+    "id": "B29",
+    "kind": "body",
+    "text": "Inherent in the exchange process is what's known as value-the benefit to the customer or consumer relative to the cost in the exchange. In other words, value is the monetary worth of the benefits the customer receives in exchange for the product or service. Let's go back to our backpack example a few sections ago. You may really want that backpack because it keeps your \"stuff\" organized and it's lightweight (the benefits), but if the cost is too high, either in terms of the monetary cost or the time you'd have to spend going to the store to buy it, that backpack won't have value for you. No sale!",
+    "page": 44
+   },
+   {
+    "id": "B30",
+    "kind": "heading",
+    "text": "Knowledge Check",
+    "page": 45
+   },
+   {
+    "id": "B31",
+    "kind": "body",
+    "text": "It's time to check your knowledge on the concepts presented in this section. Refer to the Answer Key at the end of the book for feedback.",
+    "page": 45
+   },
+   {
+    "id": "B32",
+    "kind": "list_item",
+    "text": "1 . ________ needs are those that provide the \"wow\" factor in a customer's purchase.",
+    "page": 45
+   },
+   {
+    "id": "B33",
+    "kind": "list_item",
+    "text": "Stated",
+    "page": 45
+   },
+   {
+    "id": "B34",
+    "kind": "list_item",
+    "text": "Real",
+    "page": 45
+   },
+   {
+    "id": "B35",
+    "kind": "list_item",
+    "text": "Unstated",
+    "page": 45
+   },
+   {
+    "id": "B36",
+    "kind": "list_item",
+    "text": "Delight",
+    "page": 45
+   },
+   {
+    "id": "B37",
+    "kind": "list_item",
+    "text": "2 . In the exchange process, the ________ is the individual who purchases the product or service, and the ________ is the individual who actually uses the product or service.",
+    "page": 45
+   },
+   {
+    "id": "B38",
+    "kind": "list_item",
+    "text": "buyer; seller",
+    "page": 45
+   },
+   {
+    "id": "B39",
+    "kind": "list_item",
+    "text": "buyer; customer",
+    "page": 45
+   },
+   {
+    "id": "B40",
+    "kind": "list_item",
+    "text": "customer; consumer",
+    "page": 45
+   },
+   {
+    "id": "B41",
+    "kind": "list_item",
+    "text": "consumer, customer",
+    "page": 45
+   },
+   {
+    "id": "B42",
+    "kind": "list_item",
+    "text": "3 . Which of the following terms refers to the promised value of a product or service?",
+    "page": 45
+   },
+   {
+    "id": "B43",
+    "kind": "list_item",
+    "text": "Valuation",
+    "page": 45
+   },
+   {
+    "id": "B44",
+    "kind": "list_item",
+    "text": "Value proposal",
+    "page": 45
+   },
+   {
+    "id": "B45",
+    "kind": "list_item",
+    "text": "Value assessment",
+    "page": 45
+   },
+   {
+    "id": "B46",
+    "kind": "list_item",
+    "text": "Value proposition",
+    "page": 45
+   },
+   {
+    "id": "B47",
+    "kind": "list_item",
+    "text": "4 . ________ is/are the benefit(s) to the customer or consumer relative to the cost of the product or service.",
+    "page": 45
+   },
+   {
+    "id": "B48",
+    "kind": "list_item",
+    "text": "Value",
+    "page": 45
+   },
+   {
+    "id": "B49",
+    "kind": "list_item",
+    "text": "The exchange process",
+    "page": 45
+   },
+   {
+    "id": "B50",
+    "kind": "list_item",
+    "text": "Stated needs",
+    "page": 45
+   },
+   {
+    "id": "B51",
+    "kind": "list_item",
+    "text": "Expectations",
+    "page": 45
+   },
+   {
+    "id": "B52",
+    "kind": "list_item",
+    "text": "5 . Which of the following best describes a satisfactory exchange process?",
+    "page": 45
+   },
+   {
+    "id": "B53",
+    "kind": "list_item",
+    "text": "One that allows the seller to incur the highest profit possible",
+    "page": 45
+   },
+   {
+    "id": "B54",
+    "kind": "list_item",
+    "text": "One that allows the buyer to pay the lowest price possible",
+    "page": 45
+   },
+   {
+    "id": "B55",
+    "kind": "list_item",
+    "text": "One that fairly addresses the needs of both the seller and buyer",
+    "page": 45
+   },
+   {
+    "id": "B56",
+    "kind": "list_item",
+    "text": "One that is most convenient without regard for either the seller or buyer",
+    "page": 45
+   }
+  ],
+  "tokens": 1819
+ },
+ {
+  "unit_id": "ch1-u07",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.6 Customer Relationship Management (CRM)"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "heading",
+    "text": "Learning Outcomes",
+    "page": 45
+   },
+   {
+    "id": "B1",
+    "kind": "body",
+    "text": "By the end of this section, you will be able to:",
+    "page": 45
+   },
+   {
+    "id": "B2",
+    "kind": "list_item",
+    "text": "1 Define customer relationship management (CRM).",
+    "page": 45
+   },
+   {
+    "id": "B3",
+    "kind": "list_item",
+    "text": "2 Describe the impact of CRM on customer loyalty and retention.",
+    "page": 45
+   },
+   {
+    "id": "B4",
+    "kind": "list_item",
+    "text": "3 Explain how CRM builds customer equity.",
+    "page": 45
+   },
+   {
+    "id": "B5",
+    "kind": "heading",
+    "text": "The Impact of CRM on Customer Loyalty and Retention",
+    "page": 45
+   },
+   {
+    "id": "B6",
+    "kind": "body",
+    "text": "In the final analysis, companies want to accomplish two things: improve customer service relationships and improve customer retention. It is typically easier and less expensive to retain a loyal customer than acquire a new one. One way to accomplish that is through customer relationship management (CRM)-the means through which companies track, manage, and analyze customer interactions. 45",
+    "page": 45
+   },
+   {
+    "id": "B7",
+    "kind": "body",
+    "text": "There are a number of CRM software systems available in the marketplace, and most accomplish the same thing. They basically track and work with data about customers. For example, they link and analyze customer contact information. They store and track contact with company representatives, such as phone calls, emails,",
+    "page": 45
+   },
+   {
+    "id": "B8",
+    "kind": "body",
+    "text": "live chat conversations, service requests, purchases, and returns. One good example of CRM software is Salesforce, which is the market leader for CRM software in North America, Western Europe, Latin America, and the Asia-Pacific region. 46",
+    "page": 46
+   },
+   {
+    "id": "B9",
+    "kind": "body",
+    "text": "There are many types of CRM software; however, most CRM software focuses primarily on one of the following major categories:",
+    "page": 46
+   },
+   {
+    "id": "B10",
+    "kind": "list_item",
+    "text": "Operational. Operational CRM software deals with three types of operations: marketing, sales, and service automation. Operational CRM software is intended to assist businesses in automating how they approach leads and potential customers in order to convert those potential customers into actual customers. 47",
+    "page": 46
+   },
+   {
+    "id": "B11",
+    "kind": "list_item",
+    "text": "Analytical. Analytical CRM software is all about data management and analysis. The software is designed to collect, organize, and analyze the inputted data, providing management with insights needed to better understand market trends, understand customer needs and wants, and make data-driven strategic decisions. 48",
+    "page": 46
+   },
+   {
+    "id": "B12",
+    "kind": "list_item",
+    "text": "Collaborative. No business functions on an island. When businesses share customer data with one another, they gain insights and additional perspectives on customer behavior that is mutually beneficial. This collaboration allows each business to obtain information that it would not otherwise have access to. 49",
+    "page": 46
+   },
+   {
+    "id": "B13",
+    "kind": "body",
+    "text": "Before we can explore how CRM impacts customer loyalty and retention, it's probably a good time for a few definitions. Customer loyalty is an ongoing positive relationship between a customer and a business. Customer loyalty is at the crux of repeat purchases of your product versus those of your competitors. One common way to accomplish this is to offer reward/loyalty cards. For example, you may have a frequent flyer card from an airline or a loyalty card from Starbucks or a retailer like Designer Shoe Warehouse (DSW), which rewards VIP customers with points for each purchase.",
+    "page": 46
+   },
+   {
+    "id": "B14",
+    "kind": "body",
+    "text": "Customer retention is a closely related concept; it refers to a company's ability to transform new customers into returning customers. In its simplest terms, it's how you keep your customers coming back for more. The goal of customer retention is to reduce the number of customer defections, or those who buy your product at least once and then not again.",
+    "page": 46
+   },
+   {
+    "id": "B15",
+    "kind": "body",
+    "text": "How does CRM impact customer loyalty and retention? Let's take a look at some of the ways CRM accomplishes this:",
+    "page": 46
+   },
+   {
+    "id": "B16",
+    "kind": "list_item",
+    "text": "Leveraging Customer Data. With CRM, a business can gather data on your existing customers and prospective customers so that their experience is a more positive one. For example, you can keep track of important dates such as customer birthdays or purchase anniversaries, and CRM software can send automatic emails to them with coupons or other incentives. 50",
+    "page": 46
+   },
+   {
+    "id": "B17",
+    "kind": "list_item",
+    "text": "Enhanced Customer Communications. CRM software can be programmed to automatically send thank you notes to customers, send newsletters regarding new products, and send customer satisfaction surveys or polls so that you can glean more insight into your customers' levels of satisfaction with your product or service. 51",
+    "page": 46
+   },
+   {
+    "id": "B18",
+    "kind": "list_item",
+    "text": "Ascertaining Customer Needs. Fostering customer loyalty begins with understanding what your customers want and need. An effective CRM program can track customers' purchase history, habits and preferences, and even web and email interaction. From this information, you can gain valuable insights that will aid you in developing targeted marketing strategies. 52",
+    "page": 46
+   },
+   {
+    "id": "B19",
+    "kind": "list_item",
+    "text": "Gathering Feedback. We'd previously mentioned distributing customer surveys through use of your CRM software. This will provide you with valuable feedback not only about customers' perceptions of your product or service but also about their customer experiences. Have you ever received a message from Amazon after an online purchase, asking if you'd review the item you purchased? That's likely the result of an effective CRM system. 53",
+    "page": 46
+   },
+   {
+    "id": "B20",
+    "kind": "list_item",
+    "text": "Managing Customer Loyalty Programs. CRM software can assist you in identifying prospective loyalty",
+    "page": 46
+   },
+   {
+    "id": "B21",
+    "kind": "body",
+    "text": "program members and track member rewards. Loyalty programs reward members for purchases and have been shown to increase customer retention. For example, according to research, approximately 84 percent of customers indicate that loyalty programs are an incentive to remain with a brand, and 66 percent report that their spending behavior is actually altered by the ability to earn rewards. 54",
+    "page": 47
+   },
+   {
+    "id": "B22",
+    "kind": "heading",
+    "text": "The Role of CRM in Building Customer Equity",
+    "page": 47
+   },
+   {
+    "id": "B23",
+    "kind": "body",
+    "text": "We have already talked about customer equity-the potential profit a company earns from all of its customers, both current and potential-and customer equity is a core CRM benchmark. CRM isn't a one-way communication street to customers. It's a two-way street that allows customers to define and consequently shape offerings in terms of their requirements. This paves the way for open, honest dialogue that can ultimately lead to benefits to customers, thus resulting in higher customer equity.",
+    "page": 47
+   },
+   {
+    "id": "B24",
+    "kind": "heading",
+    "text": "Knowledge Check",
+    "page": 47
+   },
+   {
+    "id": "B25",
+    "kind": "body",
+    "text": "It's time to check your knowledge on the concepts presented in this section. Refer to the Answer Key at the end of the book for feedback.",
+    "page": 47
+   },
+   {
+    "id": "B26",
+    "kind": "list_item",
+    "text": "1 . Customer relationship management is accomplished by all of the following EXCEPT ________.",
+    "page": 47
+   },
+   {
+    "id": "B27",
+    "kind": "list_item",
+    "text": "establishing and tracking customer interactions",
+    "page": 47
+   },
+   {
+    "id": "B28",
+    "kind": "list_item",
+    "text": "finding ways of improving customer satisfaction from prior customer experiences",
+    "page": 47
+   },
+   {
+    "id": "B29",
+    "kind": "list_item",
+    "text": "communicating with customers in a personalized way",
+    "page": 47
+   },
+   {
+    "id": "B30",
+    "kind": "list_item",
+    "text": "offering the lowest price of all the companies on the market",
+    "page": 47
+   },
+   {
+    "id": "B31",
+    "kind": "list_item",
+    "text": "2 . What do you call the process of managing customer information in order to maximize brand loyalty?",
+    "page": 47
+   },
+   {
+    "id": "B32",
+    "kind": "list_item",
+    "text": "Marketing",
+    "page": 47
+   },
+   {
+    "id": "B33",
+    "kind": "list_item",
+    "text": "Customer relationship management",
+    "page": 47
+   },
+   {
+    "id": "B34",
+    "kind": "list_item",
+    "text": "Consumer retention management",
+    "page": 47
+   },
+   {
+    "id": "B35",
+    "kind": "list_item",
+    "text": "Branding",
+    "page": 47
+   },
+   {
+    "id": "B36",
+    "kind": "list_item",
+    "text": "3 . An ongoing positive relationship between a customer and a business is known as ________.",
+    "page": 47
+   },
+   {
+    "id": "B37",
+    "kind": "list_item",
+    "text": "customer equity",
+    "page": 47
+   },
+   {
+    "id": "B38",
+    "kind": "list_item",
+    "text": "customer loyalty",
+    "page": 47
+   },
+   {
+    "id": "B39",
+    "kind": "list_item",
+    "text": "customer retention",
+    "page": 47
+   },
+   {
+    "id": "B40",
+    "kind": "list_item",
+    "text": "customer lifetime value (CLV)",
+    "page": 47
+   },
+   {
+    "id": "B41",
+    "kind": "list_item",
+    "text": "4 . Which type of customer relationship management (CRM) system would pool data from outside companies and organizations in order to create even better experiences for their customers?",
+    "page": 47
+   },
+   {
+    "id": "B42",
+    "kind": "list_item",
+    "text": "Customer loyalty programs",
+    "page": 47
+   },
+   {
+    "id": "B43",
+    "kind": "list_item",
+    "text": "Operational CRM",
+    "page": 47
+   },
+   {
+    "id": "B44",
+    "kind": "list_item",
+    "text": "Analytical CRM",
+    "page": 47
+   },
+   {
+    "id": "B45",
+    "kind": "list_item",
+    "text": "Collaborative CRM",
+    "page": 47
+   },
+   {
+    "id": "B46",
+    "kind": "list_item",
+    "text": "5 . A program that offers discounts and special incentives designed to attract and retain customers is called a ________.",
+    "page": 47
+   },
+   {
+    "id": "B47",
+    "kind": "list_item",
+    "text": "customer loyalty program",
+    "page": 47
+   },
+   {
+    "id": "B48",
+    "kind": "list_item",
+    "text": "sweepstakes",
+    "page": 47
+   },
+   {
+    "id": "B49",
+    "kind": "list_item",
+    "text": "discount plan",
+    "page": 47
+   },
+   {
+    "id": "B50",
+    "kind": "list_item",
+    "text": "CRM software",
+    "page": 47
+   }
+  ],
+  "tokens": 1470
+ },
+ {
+  "unit_id": "ch1-u08",
+  "section_path": [
+   "1 Marketing and Customer Value",
+   "1.7 Ethical Marketing"
+  ],
+  "blocks": [
+   {
+    "id": "B0",
+    "kind": "heading",
+    "text": "Learning Outcomes",
+    "page": 48
+   },
+   {
+    "id": "B1",
+    "kind": "body",
+    "text": "By the end of this section, you will be able to:",
+    "page": 48
+   },
+   {
+    "id": "B2",
+    "kind": "list_item",
+    "text": "1 Define ethical marketing.",
+    "page": 48
+   },
+   {
+    "id": "B3",
+    "kind": "list_item",
+    "text": "2 Describe the importance of ethical marketing.",
+    "page": 48
+   },
+   {
+    "id": "B4",
+    "kind": "list_item",
+    "text": "3 Explain the dos and don'ts of ethical marketing.",
+    "page": 48
+   },
+   {
+    "id": "B5",
+    "kind": "heading",
+    "text": "Ethical Marketing Defined",
+    "page": 48
+   },
+   {
+    "id": "B6",
+    "kind": "body",
+    "text": "As the term suggests, ethical marketing involves companies not only trying to market their products and services but considering how society will benefit from the introduction of those offerings. It's not so much a practice as it is a philosophy that tries to promote fairness, honesty, and a sense of responsibility in all of the marketing done by the company.",
+    "page": 48
+   },
+   {
+    "id": "B7",
+    "kind": "body",
+    "text": "What are the principles of ethical marketing? According to Lapaas Digital, a digital marketing agency based in Delhi, India, some of those principles include the following:",
+    "page": 48
+   },
+   {
+    "id": "B8",
+    "kind": "list_item",
+    "text": "All marketing should be true.",
+    "page": 48
+   },
+   {
+    "id": "B9",
+    "kind": "list_item",
+    "text": "The privacy of the end user is most important.",
+    "page": 48
+   },
+   {
+    "id": "B10",
+    "kind": "list_item",
+    "text": "Marketing campaigns must adhere to the norms, standards, rules, and regulations set forth by the government and other lawmaking authorities.",
+    "page": 48
+   },
+   {
+    "id": "B11",
+    "kind": "list_item",
+    "text": "Marketing professionals must be transparent about what they are trying to convey and whom they are approaching to convey the same. 55",
+    "page": 48
+   },
+   {
+    "id": "B12",
+    "kind": "heading",
+    "text": "The Importance of Ethical Marketing",
+    "page": 48
+   },
+   {
+    "id": "B13",
+    "kind": "body",
+    "text": "Ethics are critical to a company's reputation, particularly when public opinion-particularly negative public opinion-can go viral in an instant, thanks to social media.",
+    "page": 48
+   },
+   {
+    "id": "B14",
+    "kind": "body",
+    "text": "Ask yourself a question: how important are a company's ethics to you when you decide to purchase a product or service? According to new research by Mintel, 56 percent of US consumers stop buying from companies they believe are unethical. Perhaps even more importantly, approximately one-third of consumers are inclined to tell others when they perceive a brand to be taking actions that they perceive to be honest, fair, and responsible. Taking this one step further, 29 percent of them will share their support of ethical companies via social media. 56",
+    "page": 48
+   },
+   {
+    "id": "B15",
+    "kind": "heading",
+    "text": "The Dos and Don'ts of Ethical Marketing",
+    "page": 48
+   },
+   {
+    "id": "B16",
+    "kind": "body",
+    "text": "The data cited above presents a somewhat dire picture for companies that do not practice ethical marketing, so let's take a look at some of the dos and don'ts of ethical marketing.",
+    "page": 48
+   },
+   {
+    "id": "B17",
+    "kind": "body",
+    "text": "First, the dos:",
+    "page": 48
+   },
+   {
+    "id": "B18",
+    "kind": "list_item",
+    "text": "Ensure transparency. Transparency is key, and marketers should attempt to provide the maximum amount of information to the consumer regarding the product, its usage, and safety concerns. For example, Southwest Airlines ran a clever marketing campaign entitled \"Transfarency,\" promoting its philosophy that customers should be treated honestly and fares should actually stay low. The result? The campaign garnered nearly 5 million likes on Facebook alone. 57 How's that for earning the trust of potential customers?",
+    "page": 48
+   },
+   {
+    "id": "B19",
+    "kind": "list_item",
+    "text": "Respect data privacy. As we noted in our discussion of CRM above, marketers have the ability to collect vast amounts of data about consumers. Data privacy is the biggest concern for consumers in this datadriven world, so marketers must always respect data privacy. Consider the fallout experienced by Vizio (the TV manufacturer) when it was learned that its devices did not ask customers for permission to track and report viewing information. The amount of data being gathered and the fact that Vizio did not request",
+    "page": 48
+   },
+   {
+    "id": "B20",
+    "kind": "body",
+    "text": "permission from customers meant the company was potentially in violation of the Video Privacy Protection Act. The company was sued in a class action lawsuit. 58",
+    "page": 49
+   },
+   {
+    "id": "B21",
+    "kind": "list_item",
+    "text": "Prioritize the concerns of the consumer. No matter how small the concern of your consumer is, a marketer's top priority should be to respond to those concerns in a prompt, meaningful way. How long do you expect to wait for a response to an email to a company regarding its product or service-a day, two days, a week? You might be surprised to learn that, according to research, 42 percent of consumers expect a response within 60 minutes and 32 percent expect a response within 30 minutes. That illustrates the importance of responding promptly in order to increase the chances of a positive customer experience. 59",
+    "page": 49
+   },
+   {
+    "id": "B22",
+    "kind": "body",
+    "text": "Now, the don'ts:",
+    "page": 49
+   },
+   {
+    "id": "B23",
+    "kind": "list_item",
+    "text": "Don't overemphasize or exaggerate. In marketing, this is sometimes referred to as \"puffery.\" Of course, you want to convey the features and benefits of the product or service to the customer, but these need to be stated clearly and accurately. Don't promise something you can't deliver- doing so is unethical and not beneficial in the long run.",
+    "page": 49
+   },
+   {
+    "id": "B24",
+    "kind": "list_item",
+    "text": "Don't make false or unverified claims. One case illustrates the importance of honesty in advertising: Living Essentials, LLC, the makers of 5-Hour Energy shots, advertised its product as \"doctor-recommended\" and superior to traditional caffeine. Those claims were found to be misleading, and Living Essentials, LLC was ordered to pay $4.3 million in damages. 60",
+    "page": 49
+   },
+   {
+    "id": "B25",
+    "kind": "list_item",
+    "text": "Don't make false comparisons. Not only shouldn't you make false or unverified claims about your own products or services, but you shouldn't do it to competitors' products either. As a matter of fact, companies can sue competitors for false advertising claims under the federal Lanham Act, alleging that they suffered lost sales or damage to their reputation as a result of the false statements by the competitor. 61",
+    "page": 49
+   },
+   {
+    "id": "B26",
+    "kind": "heading",
+    "text": "COMPANIES WITH A CONSCIENCE",
+    "page": 49
+   },
+   {
+    "id": "B27",
+    "kind": "body",
+    "text": "TOMS Shoes",
+    "page": 49
+   },
+   {
+    "id": "B28",
+    "kind": "caption",
+    "text": "Figure 1.11 TOMS developed a marketing strategy with charitable giving in mind, in which the company shares products (such as shoes) or profits with those in need. (credit: \"New Shoes Much :D\" by Rob Ellis/flickr, CC BY 2.0)",
+    "page": 49
+   },
+   {
+    "id": "B29",
+    "kind": "body",
+    "text": "TOMS (see Figure 1.11) was founded by Blake Mycoskie in 2006 after a trip to Argentina, where he saw how people were living in impoverished areas. Mycoskie decided to establish his company with giving in mind. He introduced what he calls the \"One for One\" concept: for every pair of TOMS shoes sold, the company donates another pair to a child in need. In a recent Impact Report, TOMS reported it had provided more than 95 million pairs of shoes to children in 82 countries. 62",
+    "page": 49
+   },
+   {
+    "id": "B30",
+    "kind": "body",
+    "text": "Emboldened by the success of the \"One for One\" concept, Mycoskie later expanded the model. For example, in 2011, the company introduced a line of eyewear and decided to use the same philanthropic principle but this time with a bit of a twist. Instead of donating glasses, TOMS donated a portion of the profits from each sale to save or restore the eyesight of those living in developing countries. To give you an idea of the success of this program, the company's website indicates that TOMS Eyewear has helped restore sight to more than 780,000 people. 63",
+    "page": 50
+   }
+  ],
+  "tokens": 1403
+ }
+]

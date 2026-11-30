@@ -1,0 +1,127 @@
+{
+ "doc": "principles-of-marketing",
+ "pdf": "../../../fixtures/golden/principles-of-marketing.pdf",
+ "page_index": 135,
+ "page_types": [
+  "table",
+  "list",
+  "running_header",
+  "running_footer"
+ ],
+ "regions": [
+  {
+   "label": "furniture",
+   "lines": [
+    "L38"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L0"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L1-L6"
+   ]
+  },
+  {
+   "label": "table",
+   "lines": [
+    "L7-L17"
+   ],
+   "rows": [
+    [
+     "Attributes Considered",
+     "Importance of Attribute"
+    ],
+    [
+     "Storage",
+     ""
+    ],
+    [
+     "Battery Life",
+     ""
+    ],
+    [
+     "Processing",
+     ""
+    ],
+    [
+     "Price",
+     ""
+    ],
+    [
+     "Ease of Use",
+     ""
+    ],
+    [
+     "Durability",
+     ""
+    ],
+    [
+     "Camera Quality",
+     ""
+    ]
+   ]
+  },
+  {
+   "label": "caption",
+   "lines": [
+    "L18"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L19-L20"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L21"
+   ],
+   "level": 2
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L22-L23"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L24-L29"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L30-L33"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L34"
+   ],
+   "level": 2
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L35-L37"
+   ]
+  },
+  {
+   "label": "furniture",
+   "lines": [
+    "L39"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "doc": "principles-of-marketing",
+ "pdf": "../../../fixtures/golden/principles-of-marketing.pdf",
+ "page_index": 24,
+ "page_types": [
+  "chapter_opener",
+  "figure_caption",
+  "list",
+  "heading"
+ ],
+ "regions": [
+  {
+   "label": "heading",
+   "lines": [
+    "L28",
+    "L27"
+   ],
+   "level": 1
+  },
+  {
+   "label": "caption",
+   "lines": [
+    "L0-L1"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L2"
+   ],
+   "level": 2
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L3"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L4"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L5"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L6"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L7"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L8"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L9"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L10"
+   ],
+   "level": 2
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L11-L16"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L17-L24"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L25-L26"
+   ]
+  }
+ ]
+}

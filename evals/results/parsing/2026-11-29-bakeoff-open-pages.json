@@ -1,0 +1,956 @@
+{
+ "pages": [
+  {
+   "parser": "docling",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.997,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.981,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.994,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan (original)",
+   "text_accuracy": 0.991,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan (original)",
+   "text_accuracy": 0.981,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan (original)",
+   "text_accuracy": 0.988,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-marketing",
+   "page": 24,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.941,
+   "order_tau": 1.0,
+   "furniture_leak": null,
+   "heading_f1": 0.8,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-marketing",
+   "page": 40,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.956,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.889,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-marketing",
+   "page": 66,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 0.333,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-marketing",
+   "page": 92,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.951,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 1.2,
+   "table_cell_f1": 1.0,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-marketing",
+   "page": 135,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.888,
+   "order_tau": 0.889,
+   "furniture_leak": 0,
+   "heading_f1": 1.0,
+   "table_cell_f1": 1.0,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-marketing",
+   "page": 217,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.991,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 1.0,
+   "table_cell_f1": 1.0,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-marketing",
+   "page": 336,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "docling",
+   "doc": "principles-of-marketing",
+   "page": 700,
+   "group": "index page",
+   "text_accuracy": 0.035,
+   "order_tau": null,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.994,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan (image-only)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan (image-only)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan (original)",
+   "text_accuracy": 0.994,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan (original)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan (original)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-marketing",
+   "page": 24,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.989,
+   "order_tau": 1.0,
+   "furniture_leak": null,
+   "heading_f1": 1.0,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-marketing",
+   "page": 40,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.891,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.857,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-marketing",
+   "page": 66,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 0.333,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-marketing",
+   "page": 92,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.947,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 0.0,
+   "table_cell_f1": 0.889,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-marketing",
+   "page": 135,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.995,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 1.0,
+   "table_cell_f1": 0.667,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-marketing",
+   "page": 217,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 1.0,
+   "table_cell_f1": 1.0,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-marketing",
+   "page": 336,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.958,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "marker",
+   "doc": "principles-of-marketing",
+   "page": 700,
+   "group": "index page",
+   "text_accuracy": 0.121,
+   "order_tau": null,
+   "furniture_leak": 0,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.772,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.811,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.626,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan (original)",
+   "text_accuracy": 0.811,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan (original)",
+   "text_accuracy": 0.802,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan (original)",
+   "text_accuracy": 0.672,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-marketing",
+   "page": 24,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.954,
+   "order_tau": 1.0,
+   "furniture_leak": null,
+   "heading_f1": 0.5,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-marketing",
+   "page": 40,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.898,
+   "order_tau": 0.905,
+   "furniture_leak": 1,
+   "heading_f1": 1.0,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-marketing",
+   "page": 66,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.978,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.333,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-marketing",
+   "page": 92,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.973,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 1.0,
+   "table_cell_f1": 1.0,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-marketing",
+   "page": 135,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.949,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 1.0,
+   "table_cell_f1": 0.0,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-marketing",
+   "page": 217,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.97,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 1.0,
+   "table_cell_f1": 1.0,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-marketing",
+   "page": 336,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.97,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "pymupdf4llm",
+   "doc": "principles-of-marketing",
+   "page": 700,
+   "group": "index page",
+   "text_accuracy": 0.621,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 0.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.941,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.972,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan (image-only)",
+   "text_accuracy": 0.912,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan (original)",
+   "text_accuracy": 0.874,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan (original)",
+   "text_accuracy": 0.917,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan (original)",
+   "text_accuracy": 0.877,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": null,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-marketing",
+   "page": 24,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.932,
+   "order_tau": 0.778,
+   "furniture_leak": null,
+   "heading_f1": 1.0,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-marketing",
+   "page": 40,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.996,
+   "order_tau": 1.0,
+   "furniture_leak": 1,
+   "heading_f1": 1.0,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-marketing",
+   "page": 66,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 1.0,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 0.5,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-marketing",
+   "page": 92,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.938,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 1.2,
+   "table_cell_f1": 0.429,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-marketing",
+   "page": 135,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.981,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": 0.8,
+   "table_cell_f1": 0.667,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-marketing",
+   "page": 217,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.989,
+   "order_tau": 1.0,
+   "furniture_leak": 0.5,
+   "heading_f1": 1.0,
+   "table_cell_f1": 0.857,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-marketing",
+   "page": 336,
+   "group": "textbook (born-digital)",
+   "text_accuracy": 0.945,
+   "order_tau": 1.0,
+   "furniture_leak": 0,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  },
+  {
+   "parser": "unstructured",
+   "doc": "principles-of-marketing",
+   "page": 700,
+   "group": "index page",
+   "text_accuracy": 0.484,
+   "order_tau": 0.333,
+   "furniture_leak": 0,
+   "heading_f1": 0.0,
+   "table_cell_f1": null,
+   "provenance": 1.0
+  }
+ ],
+ "summary": {
+  "docling": {
+   "scan (image-only)": {
+    "text_accuracy": 0.991,
+    "order_tau": 1.0,
+    "furniture_leak": 0.167,
+    "heading_f1": null,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "ALL": {
+    "text_accuracy": 0.907,
+    "order_tau": 0.991,
+    "furniture_leak": 0.154,
+    "heading_f1": 0.746,
+    "table_cell_f1": 1.0,
+    "provenance": 1.0,
+    "pages": 14
+   },
+   "scan (original)": {
+    "text_accuracy": 0.987,
+    "order_tau": 1.0,
+    "furniture_leak": 0.167,
+    "heading_f1": null,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "textbook (born-digital)": {
+    "text_accuracy": 0.961,
+    "order_tau": 0.984,
+    "furniture_leak": 0.167,
+    "heading_f1": 0.746,
+    "table_cell_f1": 1.0,
+    "provenance": 1.0,
+    "pages": 7
+   },
+   "index page": {
+    "text_accuracy": 0.035,
+    "order_tau": null,
+    "furniture_leak": 0,
+    "heading_f1": null,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 1
+   }
+  },
+  "marker": {
+   "scan (image-only)": {
+    "text_accuracy": 0.998,
+    "order_tau": 1.0,
+    "furniture_leak": 0.167,
+    "heading_f1": null,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "ALL": {
+    "text_accuracy": 0.921,
+    "order_tau": 1.0,
+    "furniture_leak": 0.154,
+    "heading_f1": 0.698,
+    "table_cell_f1": 0.852,
+    "provenance": 1.0,
+    "pages": 14
+   },
+   "scan (original)": {
+    "text_accuracy": 0.998,
+    "order_tau": 1.0,
+    "furniture_leak": 0.167,
+    "heading_f1": null,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "textbook (born-digital)": {
+    "text_accuracy": 0.969,
+    "order_tau": 1.0,
+    "furniture_leak": 0.167,
+    "heading_f1": 0.698,
+    "table_cell_f1": 0.852,
+    "provenance": 1.0,
+    "pages": 7
+   },
+   "index page": {
+    "text_accuracy": 0.121,
+    "order_tau": null,
+    "furniture_leak": 0,
+    "heading_f1": null,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 1
+   }
+  },
+  "pymupdf4llm": {
+   "scan (image-only)": {
+    "text_accuracy": 0.736,
+    "order_tau": 1.0,
+    "furniture_leak": 0.667,
+    "heading_f1": null,
+    "table_cell_f1": null,
+    "provenance": 0.0,
+    "pages": 3
+   },
+   "ALL": {
+    "text_accuracy": 0.843,
+    "order_tau": 0.993,
+    "furniture_leak": 0.923,
+    "heading_f1": 0.439,
+    "table_cell_f1": 0.667,
+    "provenance": 0.0,
+    "pages": 14
+   },
+   "scan (original)": {
+    "text_accuracy": 0.762,
+    "order_tau": 1.0,
+    "furniture_leak": 1,
+    "heading_f1": 0.0,
+    "table_cell_f1": null,
+    "provenance": 0.0,
+    "pages": 3
+   },
+   "textbook (born-digital)": {
+    "text_accuracy": 0.956,
+    "order_tau": 0.986,
+    "furniture_leak": 1,
+    "heading_f1": 0.69,
+    "table_cell_f1": 0.667,
+    "provenance": 0.0,
+    "pages": 7
+   },
+   "index page": {
+    "text_accuracy": 0.621,
+    "order_tau": 1.0,
+    "furniture_leak": 1,
+    "heading_f1": 0.0,
+    "table_cell_f1": null,
+    "provenance": 0.0,
+    "pages": 1
+   }
+  },
+  "unstructured": {
+   "scan (image-only)": {
+    "text_accuracy": 0.942,
+    "order_tau": 1.0,
+    "furniture_leak": 1,
+    "heading_f1": 0.0,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "ALL": {
+    "text_accuracy": 0.911,
+    "order_tau": 0.936,
+    "furniture_leak": 0.577,
+    "heading_f1": 0.55,
+    "table_cell_f1": 0.651,
+    "provenance": 1.0,
+    "pages": 14
+   },
+   "scan (original)": {
+    "text_accuracy": 0.889,
+    "order_tau": 1.0,
+    "furniture_leak": 0.833,
+    "heading_f1": null,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "textbook (born-digital)": {
+    "text_accuracy": 0.969,
+    "order_tau": 0.968,
+    "furniture_leak": 0.333,
+    "heading_f1": 0.786,
+    "table_cell_f1": 0.651,
+    "provenance": 1.0,
+    "pages": 7
+   },
+   "index page": {
+    "text_accuracy": 0.484,
+    "order_tau": 0.333,
+    "furniture_leak": 0,
+    "heading_f1": 0.0,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 1
+   }
+  }
+ },
+ "speed": {
+  "docling": [
+   [
+    "principles-of-advertising-1920.image-only",
+    0.75,
+    1473
+   ],
+   [
+    "principles-of-advertising-1920.original",
+    0.81,
+    1473
+   ],
+   [
+    "principles-of-marketing.original",
+    0.21,
+    1473
+   ],
+   [
+    "private-book-1.original",
+    0.21,
+    1569
+   ]
+  ],
+  "marker": [
+   [
+    "principles-of-advertising-1920.image-only",
+    0.44,
+    1511
+   ],
+   [
+    "principles-of-advertising-1920.original",
+    0.6,
+    1511
+   ],
+   [
+    "principles-of-marketing.original",
+    0.43,
+    1511
+   ],
+   [
+    "private-book-1.original",
+    0.43,
+    1511
+   ]
+  ],
+  "pymupdf4llm": [
+   [
+    "principles-of-advertising-1920.image-only",
+    1.17,
+    1126
+   ],
+   [
+    "principles-of-advertising-1920.original",
+    0.5,
+    910
+   ],
+   [
+    "principles-of-marketing.original",
+    0.4,
+    1586
+   ],
+   [
+    "private-book-1.original",
+    0.33,
+    1586
+   ]
+  ],
+  "unstructured": [
+   [
+    "principles-of-advertising-1920.image-only",
+    2.56,
+    1681
+   ],
+   [
+    "principles-of-advertising-1920.original",
+    2.57,
+    1668
+   ],
+   [
+    "principles-of-marketing.original",
+    2.82,
+    2087
+   ],
+   [
+    "private-book-1.original",
+    2.54,
+    2087
+   ]
+  ]
+ }
+}

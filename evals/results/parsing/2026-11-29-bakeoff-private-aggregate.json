@@ -1,0 +1,115 @@
+{
+ "note": "Aggregates only for pages from the user's own book (ADR-024): no text, no page-level rows.",
+ "summary": {
+  "docling": {
+   "your book (born-digital)": {
+    "text_accuracy": 0.983,
+    "order_tau": 1.0,
+    "furniture_leak": 1,
+    "heading_f1": 0.667,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "handwriting": {
+    "text_accuracy": 0.0,
+    "order_tau": null,
+    "furniture_leak": null,
+    "heading_f1": 0.0,
+    "table_cell_f1": null,
+    "provenance": null,
+    "pages": 1
+   }
+  },
+  "marker": {
+   "your book (born-digital)": {
+    "text_accuracy": 0.988,
+    "order_tau": 1.0,
+    "furniture_leak": 0,
+    "heading_f1": 0.334,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "handwriting": {
+    "text_accuracy": 0.732,
+    "order_tau": null,
+    "furniture_leak": null,
+    "heading_f1": 0.667,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 1
+   }
+  },
+  "pymupdf4llm": {
+   "your book (born-digital)": {
+    "text_accuracy": 0.98,
+    "order_tau": 1.0,
+    "furniture_leak": 1,
+    "heading_f1": 0.5,
+    "table_cell_f1": null,
+    "provenance": 0.0,
+    "pages": 3
+   },
+   "handwriting": {
+    "text_accuracy": 0.079,
+    "order_tau": null,
+    "furniture_leak": null,
+    "heading_f1": 0.0,
+    "table_cell_f1": null,
+    "provenance": 0.0,
+    "pages": 1
+   }
+  },
+  "unstructured": {
+   "your book (born-digital)": {
+    "text_accuracy": 0.999,
+    "order_tau": 1.0,
+    "furniture_leak": 0,
+    "heading_f1": 1.0,
+    "table_cell_f1": null,
+    "provenance": 1.0,
+    "pages": 3
+   },
+   "handwriting": {
+    "text_accuracy": 0.0,
+    "order_tau": null,
+    "furniture_leak": null,
+    "heading_f1": 0.0,
+    "table_cell_f1": null,
+    "provenance": null,
+    "pages": 1
+   }
+  }
+ },
+ "speed": {
+  "docling": [
+   [
+    "private-book-1.original",
+    0.21,
+    1569
+   ]
+  ],
+  "marker": [
+   [
+    "private-book-1.original",
+    0.43,
+    1511
+   ]
+  ],
+  "pymupdf4llm": [
+   [
+    "private-book-1.original",
+    0.33,
+    1586
+   ]
+  ],
+  "unstructured": [
+   [
+    "private-book-1.original",
+    2.54,
+    2087
+   ]
+  ]
+ }
+}

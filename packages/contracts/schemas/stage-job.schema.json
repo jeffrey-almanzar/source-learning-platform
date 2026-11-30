@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lp.local/contracts/stage-job.schema.json",
+  "title": "StageJobPayload",
+  "description": "BullMQ job data for one pipeline stage run. Produced by NestJS (first stage, retries, reconciler) and by Python workers (next stage). The subject is a source (source jobs), a space (curriculum jobs) or a lesson in a space (lesson jobs).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "processingJobId", "jobType", "stage", "run"],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "processingJobId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "jobType": {
+      "$ref": "#/$defs/JobType"
+    },
+    "sourceId": {
+      "description": "Set for source jobs.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "spaceId": {
+      "description": "Set for curriculum and lesson jobs.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "lessonId": {
+      "description": "Set for lesson jobs.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "stage": {
+      "$ref": "#/$defs/StageName"
+    },
+    "run": {
+      "description": "Stage run number: 1 initially, incremented by a manual retry. Part of the BullMQ jobId.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "traceparent": {
+      "description": "W3C trace context, so one trace spans API -> queue -> every stage.",
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "JobType": {
+      "type": "string",
+      "enum": ["source", "curriculum", "lesson"]
+    },
+    "StageName": {
+      "type": "string",
+      "enum": [
+        "probe",
+        "parse",
+        "segment",
+        "embed",
+        "extract",
+        "merge_in_book",
+        "finalize_source",
+        "align",
+        "relate",
+        "plan",
+        "synthesize_selected",
+        "write_first_module",
+        "publish",
+        "write_lesson",
+        "generate_practice"
+      ]
+    }
+  }
+}

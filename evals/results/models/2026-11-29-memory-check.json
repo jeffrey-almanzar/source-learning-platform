@@ -1,0 +1,32 @@
+{
+ "baseline": {
+  "free_pct": 64.0,
+  "swap_used_gb": 10.0
+ },
+ "qwen3_8b_loaded": {
+  "load_seconds": 3.6,
+  "ollama_size_gb": 5.63,
+  "min_free_pct": 12.0,
+  "max_swap_used_gb": 10.17,
+  "samples": 7
+ },
+ "docling_20_pages": {
+  "seconds": 3.8,
+  "peak_rss_gb": 1.71,
+  "min_free_pct": 40.0,
+  "max_swap_used_gb": 10.15,
+  "samples": 21
+ },
+ "both_at_once": {
+  "docling_seconds": 8.6,
+  "ollama_size_gb": 5.63,
+  "peak_rss_gb": 1.71,
+  "min_free_pct": 5.0,
+  "max_swap_used_gb": 11.94,
+  "samples": 12
+ },
+ "after": {
+  "free_pct": 20.0,
+  "swap_used_gb": 11.84
+ }
+}

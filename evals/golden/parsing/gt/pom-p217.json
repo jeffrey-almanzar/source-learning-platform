@@ -1,0 +1,74 @@
+{
+  "doc": "principles-of-marketing",
+  "page_index": 217,
+  "page_types": [
+    "table",
+    "multi_column_table",
+    "running_header",
+    "running_footer"
+  ],
+  "regions": [
+    {
+      "label": "furniture",
+      "text": "204     6 • Marketing Research and Market Intelligence"
+    },
+    {
+      "label": "body",
+      "text": "Many times, researchers define a research question or objectives in this first step. Objectives of this research study could include: identify a new business that would be successful in the community in question, determine the size and composition of a target market for the business venture, and collect any relevant primary and secondary data that would support such a venture. At this point, the definition of the problem may be “Why are cat owners not buying our new cat toy subscription service?”"
+    },
+    {
+      "label": "body",
+      "text": "Additionally, during this first step we would want to investigate our target population for research. This is similar to a target market, as it is the group that comprises the population of interest for the study. In order to have a successful research outcome, the researcher should start with an understanding of the problem in the current situational environment."
+    },
+    {
+      "label": "heading",
+      "text": "Develop the Research Plan",
+      "level": 3
+    },
+    {
+      "label": "body",
+      "text": "Step two is to develop the research plan. What type of research is necessary to meet the established objectives of the first step? How will this data be collected? Additionally, what is the time frame of the research and budget to consider? If you must have information in the next week, a different plan would be implemented than in a situation where several months were allowed. These are issues that a researcher should address in order to meet the needs identified."
+    },
+    {
+      "label": "body",
+      "text": "Research is often classified as coming from one of two types of data: primary and secondary. Primary data is unique information that is collected by the specific researcher with the current project in mind. This type of research doesn’t currently exist until it is pulled together for the project. Examples of primary data collection include survey, observation, experiment, or focus group data that is gathered for the current project."
+    },
+    {
+      "label": "body",
+      "text": "Secondary data is any research that was completed for another purpose but can be used to help inform the research process. Secondary data comes in many forms and includes census data, journal articles, previously collected survey or focus group data of related topics, and compiled company data. Secondary data may be internal, such as the company’s sales records for a previous quarter, or external, such as an industry report of all related product sales. Syndicated data, a type of external secondary data, is available through subscription services and is utilized by many marketers. As you can see in Table 6.1, primary and secondary data features are often opposite—the positive aspects of primary data are the negative side of secondary data."
+    },
+    {
+      "label": "table",
+      "text": "Strengths Weaknesses Primary Data • Can be structured to be exactly what is needed • Under complete control of researchers • Timely, current data • Expensive to implement • Takes time to compile • May not be generalizable beyond specific research question Secondary Data • Generally inexpensive or free • Can be accessed quickly • Available through a variety of sources • May not match required parameters • Can be outdated • Same data accessible by competitors",
+      "rows": [
+        [
+          "",
+          "Strengths",
+          "Weaknesses"
+        ],
+        [
+          "Primary Data",
+          "• Can be structured to be exactly what is needed • Under complete control of researchers • Timely, current data",
+          "• Expensive to implement • Takes time to compile • May not be generalizable beyond specific research question"
+        ],
+        [
+          "Secondary Data",
+          "• Generally inexpensive or free • Can be accessed quickly • Available through a variety of sources",
+          "• May not match required parameters • Can be outdated • Same data accessible by competitors"
+        ]
+      ]
+    },
+    {
+      "label": "caption",
+      "text": "Table 6.1 The Strengths and Weaknesses of Primary and Secondary Data"
+    },
+    {
+      "label": "body",
+      "text": "There are four research types that can be used: exploratory, descriptive, experimental, and ethnographic research designs (see Figure 6.4). Each type has specific formats of data that can be collected. Qualitative research can be shared through words, descriptions, and open-ended comments. Qualitative data gives context but cannot be reduced to a statistic. Qualitative data examples are categorical and include case"
+    },
+    {
+      "label": "furniture",
+      "text": "Access for free at openstax.org"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$comment": "Single source of truth for stage order and queue routing per job type (ADR-005, ADR-019; docs/ARCHITECTURE.md §6). Run `pnpm --filter @lp/contracts generate` after editing. Queues are resource classes: lp-io (deterministic, can run in parallel) and lp-ml (layout/OCR/embedding/LLM models; concurrency 1 locally so models load one at a time, ADR-008).",
+  "version": "2026.11.1",
+  "jobTypes": {
+    "source": [
+      { "name": "probe", "queue": "lp-io", "attempts": 3, "backoffMs": 2000 },
+      { "name": "parse", "queue": "lp-ml", "attempts": 3, "backoffMs": 15000 },
+      { "name": "segment", "queue": "lp-io", "attempts": 3, "backoffMs": 2000 },
+      { "name": "embed", "queue": "lp-ml", "attempts": 3, "backoffMs": 15000 },
+      { "name": "extract", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 },
+      { "name": "merge_in_book", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 },
+      { "name": "finalize_source", "queue": "lp-io", "attempts": 5, "backoffMs": 2000 }
+    ],
+    "curriculum": [
+      { "name": "align", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 },
+      { "name": "relate", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 },
+      { "name": "plan", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 },
+      { "name": "synthesize_selected", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 },
+      { "name": "write_first_module", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 },
+      { "name": "publish", "queue": "lp-io", "attempts": 5, "backoffMs": 2000 }
+    ],
+    "lesson": [
+      { "name": "write_lesson", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 },
+      { "name": "generate_practice", "queue": "lp-ml", "attempts": 3, "backoffMs": 30000 }
+    ]
+  }
+}

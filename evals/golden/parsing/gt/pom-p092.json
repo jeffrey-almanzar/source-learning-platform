@@ -1,0 +1,114 @@
+{
+  "doc": "principles-of-marketing",
+  "page_index": 92,
+  "page_types": [
+    "table",
+    "equation_image",
+    "running_header"
+  ],
+  "regions": [
+    {
+      "label": "furniture",
+      "text": "2.4 • Marketing Plan Progress Using Metrics     79"
+    },
+    {
+      "label": "body",
+      "text": "organization invests in attracting a new customer. We want our customer lifetime value to exceed the customer acquisition cost to ensure that we are not spending more money to attract a customer than they are worth. However, we also know that customers have additional costs, such as our cost of goods sold or cost to serve. These costs must be calculated along with customer lifetime value to determine whether our customers are profitable. We also know that retaining current customers is important so that we are not continually investing in customer acquisition. To invest in existing customers, companies may introduce loyalty programs, increase customer experience, design positive user experiences, and/or connect with customers on social media."
+    },
+    {
+      "label": "body",
+      "text": "A simple formula for customer lifetime value is:"
+    },
+    {
+      "label": "body",
+      "text": "The annual profit per customer considers the cost of goods sold and customer acquisition cost."
+    },
+    {
+      "label": "body",
+      "text": "Give the customer lifetime value calculation a try for yourself. What is the customer lifetime value for each of the four segments in the example shown in Table 2.1?"
+    },
+    {
+      "label": "table",
+      "text": "Person Annual Profit Per Customer Average Number of Years Retained Customer Acquisition Cost Millennial parents $10,000 12 $750 Millennial singles $18,000 12 $750 Working moms $22,000 8 $1,200 Gen Z emerging professionals $34,000 2 $1,600",
+      "rows": [
+        [
+          "Person",
+          "Annual Profit Per Customer",
+          "Average Number of Years Retained",
+          "Customer Acquisition Cost"
+        ],
+        [
+          "Millennial parents",
+          "$10,000",
+          "12",
+          "$750"
+        ],
+        [
+          "Millennial singles",
+          "$18,000",
+          "12",
+          "$750"
+        ],
+        [
+          "Working moms",
+          "$22,000",
+          "8",
+          "$1,200"
+        ],
+        [
+          "Gen Z emerging professionals",
+          "$34,000",
+          "2",
+          "$1,600"
+        ]
+      ]
+    },
+    {
+      "label": "caption",
+      "text": "Table 2.1"
+    },
+    {
+      "label": "heading",
+      "text": "Solution",
+      "level": 4
+    },
+    {
+      "label": "body",
+      "text": "Millennial parents: $119,250"
+    },
+    {
+      "label": "body",
+      "text": "Millennial singles: $215,250"
+    },
+    {
+      "label": "body",
+      "text": "Working moms: $174,800"
+    },
+    {
+      "label": "body",
+      "text": "Gen Z emerging professionals: $66,400"
+    },
+    {
+      "label": "body",
+      "text": "Which segment would you choose if you were tasked with starting a new campaign that maximized CLV?"
+    },
+    {
+      "label": "heading",
+      "text": "Solution",
+      "level": 4
+    },
+    {
+      "label": "body",
+      "text": "Millennial singles have the highest CLV."
+    },
+    {
+      "label": "body",
+      "text": "Let’s suppose the customer experience team could increase the average number of years that the Gen Z segment retains from two to eight. Which segment would then have the highest CLV?"
+    },
+    {
+      "label": "heading",
+      "text": "Solution",
+      "level": 4
+    }
+  ]
+}

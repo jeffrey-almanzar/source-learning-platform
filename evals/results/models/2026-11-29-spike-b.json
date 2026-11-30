@@ -1,0 +1,4066 @@
+{
+ "prompt_version": "spike-b-1",
+ "extraction": {
+  "qwen3:4b": {
+   "units": 9,
+   "valid_outputs": 9,
+   "repaired": 0,
+   "citation_validity": 1.0,
+   "claims": 74,
+   "claims_per_unit": 8.2,
+   "claim_support_rate": 0.959,
+   "concepts": 47,
+   "key_term_recall": 0.635,
+   "key_term_recall_lexical": 0.635,
+   "key_terms_missed": [
+    "buyer",
+    "customer value",
+    "desired object",
+    "external interested parties",
+    "form utility",
+    "interested parties",
+    "internal interested parties",
+    "internal marketing",
+    "internet advertising",
+    "marketing strategy",
+    "place utility",
+    "possession utility",
+    "retailers",
+    "sales concept",
+    "seller",
+    "suppliers",
+    "time utility",
+    "utility",
+    "wholesalers"
+   ],
+   "seconds_per_unit": 32.3,
+   "output_tokens_per_second": 29.6,
+   "memory_after": {
+    "ollama": [
+     {
+      "model": "qwen3:4b",
+      "size_gb": 3.23
+     }
+    ],
+    "swap_used": "9046.12M",
+    "system_free_pct": 20
+   }
+  },
+  "qwen3:8b": {
+   "units": 9,
+   "valid_outputs": 9,
+   "repaired": 0,
+   "citation_validity": 1.0,
+   "claims": 100,
+   "claims_per_unit": 11.1,
+   "claim_support_rate": 0.81,
+   "concepts": 88,
+   "key_term_recall": 0.827,
+   "key_term_recall_lexical": 0.827,
+   "key_terms_missed": [
+    "buyer",
+    "desired object",
+    "internal marketing",
+    "internet advertising",
+    "marketing strategy",
+    "retailers",
+    "seller",
+    "suppliers",
+    "wholesalers"
+   ],
+   "seconds_per_unit": 79.0,
+   "output_tokens_per_second": 18.0,
+   "memory_after": {
+    "ollama": [
+     {
+      "model": "qwen3:8b",
+      "size_gb": 5.12
+     }
+    ],
+    "swap_used": "10427.25M",
+    "system_free_pct": 13
+   }
+  }
+ },
+ "lessons": {
+  "qwen3:4b": {
+   "lessons": 3,
+   "valid": 3,
+   "citation_validity": 1.0,
+   "stated_parts_with_citation": 0.571,
+   "stated_part_support_rate": 1.0,
+   "seconds_per_lesson": 11.9,
+   "output_tokens_per_lesson": 402
+  },
+  "qwen3:8b": {
+   "lessons": 3,
+   "valid": 3,
+   "citation_validity": 1.0,
+   "stated_parts_with_citation": 0.75,
+   "stated_part_support_rate": 1.0,
+   "seconds_per_lesson": 24.3,
+   "output_tokens_per_lesson": 488
+  }
+ },
+ "raw": {
+  "qwen3:4b": {
+   "extraction": {
+    "units": [
+     {
+      "unit": "ch1-u00",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 39.3,
+      "input_tokens": 2658,
+      "output_tokens": 1034,
+      "concepts": [
+       {
+        "name": "Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The activity, set of institutions, and processes for creating, communicating, delivering, and exchanging offerings that have value for customers, clients, partners, and society at large (American Marketing Association definition).",
+        "definition_block_ids": [
+         "B6"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Process",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The series of steps that assist businesses in planning, analyzing, implementing, and adjusting their marketing strategy.",
+        "definition_block_ids": [
+         "B37"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Process Steps",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A 5-step process: 1) Understand Both the Marketplace and Customers, 2) Develop a Customer-Driven Marketing Strategy, 3) Deliver Value, 4) Grow Customer Relations, 5) Capture Value from Customers.",
+        "definition_block_ids": [
+         "B40"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer-Driven Marketing Strategy",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A marketing strategy that focuses on analyzing prospective consumers and creating products/services that meet their needs, rather than being product-centric.",
+        "definition_block_ids": [
+         "B47"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Market Segmentation",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The process of assigning individuals to predefined categories with predictable behaviors, based on standardized assumptions.",
+        "definition_block_ids": [
+         "B17"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Utilities",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The usefulness of products/services to customers, including: form utility (physical form), time utility (availability), place utility (accessibility), and possession utility (ease of acquisition and satisfaction).",
+        "definition_block_ids": [
+         "B31"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Marketing is defined by the American Marketing Association as the activity, set of institutions, and processes for creating, communicating, delivering, and exchanging offerings that have value for customers, clients, partners, and society at large.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing involves understanding customer needs and using that understanding to drive business decisions.",
+        "blocks": [
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing creates form utility by transforming raw materials into finished products that customers can use directly.",
+        "blocks": [
+         "B32"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing creates time utility by making products and services available to customers at convenient times.",
+        "blocks": [
+         "B33"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing creates place utility by ensuring products and services are physically accessible to customers.",
+        "blocks": [
+         "B34"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing creates possession utility by facilitating easy acquisition and providing satisfaction from ownership.",
+        "blocks": [
+         "B35"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The marketing process consists of five steps: understanding the marketplace and customers, developing a customer-driven marketing strategy, delivering value, growing customer relations, and capturing value from customers.",
+        "blocks": [
+         "B40"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "A customer-driven marketing strategy focuses on analyzing prospective consumers to create products/services that meet their needs, rather than being product-centric.",
+        "blocks": [
+         "B47"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 8,
+      "valid_citations": 8
+     },
+     {
+      "unit": "ch1-u01",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 31.4,
+      "input_tokens": 1743,
+      "output_tokens": 993,
+      "concepts": [
+       {
+        "name": "Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Establishing a connection and relationship by understanding customers' needs, wants, and how to meet them better than competitors, creating a strong value proposition",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Process",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A sequence of steps to create and maintain customer relationships through value delivery",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Process Steps",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Five steps: 1) Develop customer-driven marketing strategy, 2) Market segmentation, 3) Deliver high customer value, 4) Grow profitable customer relations, 5) Capture customer value in profits",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer-Driven Marketing Strategy",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Strategy focused on understanding customer needs and wants to create superior value propositions",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Market Segmentation",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Dividing customers into distinct groups with similar needs or characteristics",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Utilities",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Benefits that make products accessible to customers: functional, monetary, social, psychological",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Customer value is the ratio between perceived benefits and costs incurred by the customer in acquiring products or services",
+        "blocks": [
+         "B2"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer value consists of four types: functional, monetary, social, and psychological",
+        "blocks": [
+         "B4",
+         "B5",
+         "B6",
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Functional value refers to how a product solves a customer's need or want",
+        "blocks": [
+         "B5"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Monetary value represents the cost of a product relative to its perceived worth",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Social value is the connection a product enables with others",
+        "blocks": [
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Psychological value relates to how a product improves a customer's emotional state",
+        "blocks": [
+         "B8"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Increasing customer value can be achieved by boosting benefits or reducing costs",
+        "blocks": [
+         "B9"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Profitable customer relationships are critical for business success",
+        "blocks": [
+         "B11"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketers must remind customers about products and services to encourage repeat purchases",
+        "blocks": [
+         "B12"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Positive customer relationships lead to repeat purchases and referrals",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer equity represents the potential profits from current and potential customers",
+        "blocks": [
+         "B16"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Higher customer equity correlates with greater financial success",
+        "blocks": [
+         "B17"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 15,
+      "valid_citations": 15
+     },
+     {
+      "unit": "ch1-u02",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 25.9,
+      "input_tokens": 2172,
+      "output_tokens": 737,
+      "concepts": [
+       {
+        "name": "Marketing Mix",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The tactics a company can use to promote its products or services in the market in order to influence consumers to buy",
+        "definition_block_ids": [
+         "B6"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "4Ps of Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Product, price, place, and promotion",
+        "definition_block_ids": [
+         "B6"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Product",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The good or service that the company provides",
+        "definition_block_ids": [
+         "B7"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Price",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The amount consumers pay for a product or service",
+        "definition_block_ids": [
+         "B22"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Place",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The location where the product is purchased",
+        "definition_block_ids": [
+         "B9"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Promotion",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Advertising, sales, and other communication efforts the company utilizes to attract the customer",
+        "definition_block_ids": [
+         "B10"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "The marketing mix refers to the tactics a company uses to promote products or services to influence consumer purchases.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The 4Ps of marketing are product, price, place, and promotion.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Product is defined as the good or service that a company provides to customers.",
+        "blocks": [
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Price is the amount consumers pay for a product or service.",
+        "blocks": [
+         "B22"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Place refers to the location where the product is purchased.",
+        "blocks": [
+         "B9"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Promotion includes advertising, sales, and other communication efforts to attract customers.",
+        "blocks": [
+         "B10"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 6,
+      "valid_citations": 6
+     },
+     {
+      "unit": "ch1-u03",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 36.9,
+      "input_tokens": 2716,
+      "output_tokens": 1014,
+      "concepts": [
+       {
+        "name": "Marketing Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The marketing environment is comprised of both the external and internal factors and forces that influence an organization's decision regarding its marketing activities. Some of these factors (internal factors) are within the control of the organization. Other factors (external factors) are outside the control of the organization.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Internal Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The internal environment in marketing refers to those elements within the organization that define the atmosphere within the company's structure. These factors include the 5Ms of marketing and organizational culture.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "5Ms of Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The 5Ms of marketing (sometimes also called the 5M framework) is a marketing/management model that defines the elements of a marketing strategy that must be addressed in order to be successful. The five elements include minds (staffing), minutes (time), machinery (equipment), materials (production), and money (finance).",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Organizational Culture",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Organizational culture is comprised of the shared values, attitudes, expectations, norms, and practices that guide the actions of all within the company. It can help or hinder an organization's performance and is often described as 'the way we do things around here.'",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Microenvironment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The microenvironment consists of five predominant factors: suppliers, market intermediaries, customers, competitors, and the general public.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Macroenvironment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The macroenvironment consists of broader external factors that influence marketing activities, including political, economic, social, technological, legal, and environmental factors (PESTLE analysis).",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "PESTLE Analysis",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "PESTLE is an acronym for political, economic, social, technological, legal, and environmental factors that provide marketers with a comprehensive view of the whole environment from multiple angles.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "The marketing environment includes both internal and external factors that influence an organization's marketing decisions.",
+        "blocks": [
+         "B7",
+         "B8"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Internal factors of the marketing environment are within the organization's control, while external factors are outside the organization's control.",
+        "blocks": [
+         "B8"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The internal environment consists of the 5Ms of marketing and organizational culture.",
+        "blocks": [
+         "B15"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The 5Ms of marketing are minds (staffing), minutes (time), machinery (equipment), materials (production), and money (finance).",
+        "blocks": [
+         "B16"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Organizational culture is the shared values, attitudes, expectations, norms, and practices that guide actions within a company.",
+        "blocks": [
+         "B22"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The microenvironment includes suppliers, market intermediaries, customers, competitors, and the general public.",
+        "blocks": [
+         "B33",
+         "B34",
+         "B35",
+         "B36"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The macroenvironment can be analyzed using PESTLE factors: political, economic, social, technological, legal, and environmental factors.",
+        "blocks": [
+         "B40"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 11,
+      "valid_citations": 11
+     },
+     {
+      "unit": "ch1-u04",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 19.5,
+      "input_tokens": 1069,
+      "output_tokens": 655,
+      "concepts": [
+       {
+        "name": "Marketing Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The external factors that influence a company's marketing strategy and operations, including economic, social, technological, legal, and environmental factors.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Internal Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The internal factors within a company that affect its marketing strategy and operations.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Macroenvironment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The broad external factors that influence a company's marketing strategy, including economic, social, technological, legal, and environmental factors.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Microenvironment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The immediate external factors that directly affect a company's marketing strategy, including suppliers, customers, competitors, and intermediaries.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "PESTLE Analysis",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A framework for analyzing the macroenvironment by examining Political, Economic, Social, Technological, Legal, and Environmental factors.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "5Ms of Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The five key elements of a company's marketing operations: Materials, Money, Machinery, Minutes, and Management.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Economic factors significantly impact a company's market prospects by influencing pricing and supply/demand dynamics.",
+        "blocks": [
+         "B1"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Social factors include cultural norms, health consciousness, population trends, and career attitudes that influence marketing strategies.",
+        "blocks": [
+         "B2"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Technological factors encompass innovations and the rate of technological change that affect organizational operations.",
+        "blocks": [
+         "B3"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Legal factors involve changes to legislation affecting employment, industry regulation, licenses, permits, and intellectual property.",
+        "blocks": [
+         "B4"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Environmental factors in PESTLE analysis refer to physical environmental variables such as climate change, pollution, and resource scarcity.",
+        "blocks": [
+         "B5"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 5,
+      "valid_citations": 5
+     },
+     {
+      "unit": "ch1-u05",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 29.4,
+      "input_tokens": 1806,
+      "output_tokens": 897,
+      "concepts": [
+       {
+        "name": "Production Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The production concept assumed that consumers were mostly interested in product availability and price, not necessarily product features. Companies concentrated on high production, low costs, and mass distribution.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Product Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The product concept dominated from the 1920s until the 1950s. Consumers began to favor products that offered quality, performance, and/or innovative features. Companies concentrated on making superior products and improving them over time.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Selling Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The selling concept was the basic premise that consumers and businesses need to be 'coaxed' into buying, and the aim of companies was to sell what they made rather than make what consumers wanted.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The marketing concept was built on the premise that an organization will achieve its goals when it satisfies the needs and wants of the consumer. Firms began to focus on customer needs before developing products, rather than developing products and then trying to 'sell' them to consumers.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Societal Marketing Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The societal marketing concept is simple: Companies make good marketing decisions by considering not only consumers' wants and needs but additionally the balance between those wants and needs and the company's capabilities and society's long-term interests. This means meeting consumers' and businesses' current needs while simultaneously being aware of the environmental impact of marketing decisions on future generations' ability to meet their needs.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "The production concept assumed that consumers were mostly interested in product availability and price, not necessarily product features. As a result, companies concentrated on high production, low costs, and mass distribution.",
+        "blocks": [
+         "B12",
+         "B13"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The product concept dominated from the 1920s until the 1950s. Consumers began to favor products that offered quality, performance, and/or innovative features. Companies concentrated on making superior products and improving them over time.",
+        "blocks": [
+         "B15"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The selling concept was the basic premise that consumers and businesses need to be 'coaxed' into buying, and the aim of companies was to sell what they made rather than make what consumers wanted.",
+        "blocks": [
+         "B20"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The marketing concept was built on the premise that an organization will achieve its goals when it satisfies the needs and wants of the consumer. Firms began to focus on customer needs before developing products, rather than developing products and then trying to 'sell' them to consumers.",
+        "blocks": [
+         "B22"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The societal marketing concept is simple: Companies make good marketing decisions by considering not only consumers' wants and needs but additionally the balance between those wants and needs and the company's capabilities and society's long-term interests. This means meeting consumers' and businesses' current needs while simultaneously being aware of the environmental impact of marketing decisions on future generations' ability to meet their needs.",
+        "blocks": [
+         "B25"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 6,
+      "valid_citations": 6
+     },
+     {
+      "unit": "ch1-u06",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 39.8,
+      "input_tokens": 2165,
+      "output_tokens": 1191,
+      "concepts": [
+       {
+        "name": "Consumer Needs and Wants",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The specific requirements or desires that customers have for products or services, which may be explicitly stated or implicitly understood.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Stated Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Needs that are clearly specified by the customer, such as what they request directly.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Real Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "More specific needs that define the parameters for fulfilling stated needs, representing what the stated needs actually mean.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Unstated Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Needs that customers expect but do not express, such as unspoken expectations for service.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Delight Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Needs that provide a 'wow' factor, enhancing product desirability through unexpected benefits.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Secret Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Needs that customers may not state or realize but can be critical to their product choice.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Value Proposition",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A concise statement of the quantifiable benefits customers can expect from a product or service, serving as a competitive differentiator.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Exchange Process",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The process by which a customer obtains a desired product or service by providing value in return.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The individual or business that purchases a product or service.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Consumer",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The individual who uses the product or service after purchase.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The benefit to the customer relative to the cost of the product or service in the exchange process.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Stated needs are those that are clearly specified by the customer.",
+        "blocks": [
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Real needs are more specific than stated needs and define the parameters for fulfilling the stated need.",
+        "blocks": [
+         "B8"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Unstated needs are expectations that customers have but do not express.",
+        "blocks": [
+         "B9"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Delight needs provide a 'wow' factor that can make products more desirable.",
+        "blocks": [
+         "B10"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Secret needs are unspoken needs that customers may not realize but can be critical to their product choice.",
+        "blocks": [
+         "B11"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing does not create needs but opens consumers' eyes to their wants and guides them to purchase products or services.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "A value proposition identifies the quantifiable benefits customers can expect from a product or service.",
+        "blocks": [
+         "B17"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The exchange process involves a customer obtaining a desired product or service by providing value in return.",
+        "blocks": [
+         "B24"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The customer is the individual or business that purchases a product or service.",
+        "blocks": [
+         "B26"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The consumer is the individual who uses the product or service after purchase.",
+        "blocks": [
+         "B27"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Value is the benefit to the customer relative to the cost of the product or service.",
+        "blocks": [
+         "B29"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 11,
+      "valid_citations": 11
+     },
+     {
+      "unit": "ch1-u07",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 33.5,
+      "input_tokens": 1827,
+      "output_tokens": 1008,
+      "concepts": [
+       {
+        "name": "Customer Relationship Management (CRM)",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The means through which companies track, manage, and analyze customer interactions",
+        "definition_block_ids": [
+         "B6"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Loyalty",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "An ongoing positive relationship between a customer and a business",
+        "definition_block_ids": [
+         "B13"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Retention",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A company's ability to transform new customers into returning customers",
+        "definition_block_ids": [
+         "B14"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Equity",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The potential profit a company earns from all of its customers, both current and potential",
+        "definition_block_ids": [
+         "B23"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Operational CRM",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "CRM software that deals with marketing, sales, and service automation to convert potential customers into actual customers",
+        "definition_block_ids": [
+         "B10"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Analytical CRM",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "CRM software that collects, organizes, and analyzes data to provide insights for understanding market trends and customer needs",
+        "definition_block_ids": [
+         "B11"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Collaborative CRM",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "CRM that enables businesses to share customer data and gain insights into customer behavior through collaboration",
+        "definition_block_ids": [
+         "B12"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Loyalty Program",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A program that rewards customers for purchases with points or incentives to encourage repeat business",
+        "definition_block_ids": [
+         "B21"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Customer relationship management (CRM) is the means through which companies track, manage, and analyze customer interactions.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer loyalty is an ongoing positive relationship between a customer and a business that leads to repeat purchases.",
+        "blocks": [
+         "B13"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer retention refers to a company's ability to transform new customers into returning customers by reducing customer defections.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer equity represents the potential profit a company earns from all of its customers, both current and potential.",
+        "blocks": [
+         "B23"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Operational CRM software automates marketing, sales, and service operations to convert potential customers into actual customers.",
+        "blocks": [
+         "B10"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Analytical CRM software collects, organizes, and analyzes customer data to provide insights for understanding market trends and customer needs.",
+        "blocks": [
+         "B11"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Collaborative CRM enables businesses to share customer data and gain insights into customer behavior through cross-functional collaboration.",
+        "blocks": [
+         "B12"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Loyalty programs reward customers with points for purchases to encourage repeat business and have been shown to increase customer retention.",
+        "blocks": [
+         "B21"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 8,
+      "valid_citations": 8
+     },
+     {
+      "unit": "ch1-u08",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 34.7,
+      "input_tokens": 1782,
+      "output_tokens": 1074,
+      "concepts": [
+       {
+        "name": "Ethical Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Ethical marketing involves companies not only trying to market their products and services but considering how society will benefit from the introduction of those offerings. It's not so much a practice as it is a philosophy that tries to promote fairness, honesty, and a sense of responsibility in all of the marketing done by the company.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Principles of Ethical Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "All marketing should be true, the privacy of the end user is most important, marketing campaigns must adhere to government and lawmaking authority standards, and marketing professionals must be transparent about what they are trying to convey and whom they are approaching.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Importance of Ethical Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Ethics are critical to a company's reputation, particularly when public opinion can go viral in an instant through social media. 56% of US consumers stop buying from companies they believe are unethical, and approximately one-third of consumers will tell others when they perceive a brand to be honest, fair, and responsible.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Dos and Don'ts of Ethical Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Dos: Ensure transparency, respect data privacy, prioritize consumer concerns. Don'ts: Don't overemphasize or exaggerate, don't make false or unverified claims, don't make false comparisons.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Ethical marketing is a philosophy that promotes fairness, honesty, and responsibility in all marketing activities.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Ethical marketing involves companies considering how society will benefit from their product or service offerings.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "56% of US consumers stop purchasing from companies they believe are unethical.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Approximately one-third of consumers will share their perception of a brand being honest, fair, and responsible with others.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "29% of consumers will share their support for ethical companies on social media.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Transparency is key in ethical marketing and marketers should provide maximum information to consumers regarding product usage and safety concerns.",
+        "blocks": [
+         "B18"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketers must respect data privacy, especially in the data-driven world.",
+        "blocks": [
+         "B19"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "42% of consumers expect a response to a company email within 60 minutes.",
+        "blocks": [
+         "B21"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "32% of consumers expect a response to a company email within 30 minutes.",
+        "blocks": [
+         "B21"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Overemphasizing or exaggerating product features and benefits is unethical and referred to as 'puffery'.",
+        "blocks": [
+         "B23"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Making false or unverified claims about products or services is unethical.",
+        "blocks": [
+         "B24"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Making false comparisons with competitors' products is unethical and can lead to legal action under the Lanham Act.",
+        "blocks": [
+         "B25"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 12,
+      "valid_citations": 12
+     }
+    ],
+    "memory": {
+     "ollama": [
+      {
+       "model": "qwen3:4b",
+       "size_gb": 3.23
+      }
+     ],
+     "swap_used": "9046.12M",
+     "system_free_pct": 20
+    }
+   },
+   "lessons": [
+    {
+     "concept": "marketing mix",
+     "status": "valid",
+     "seconds": 13.5,
+     "output_tokens": 459,
+     "lesson": {
+      "title": "Practical Marketing Mix for Early-Stage SaaS",
+      "why_it_matters": "Helps you focus on actionable steps for small teams without complex theory",
+      "explanation": [
+       {
+        "text": "The marketing mix (4Ps) is your toolkit for getting early customers: product, price, place, and promotion. It's not about big brands but your real-world actions.",
+        "grounding": "stated",
+        "evidence": [
+         "E1",
+         "E4"
+        ]
+       },
+       {
+        "text": "For your SaaS, 'place' means where customers find your product (e.g., app stores, websites), not where your team is located. This is critical for early adoption.",
+        "grounding": "stated",
+        "evidence": [
+         "E6"
+        ]
+       },
+       {
+        "text": "Start with promotion: use free trials, social media, and simple email sequences to reach users who need your product. Avoid expensive channels.",
+        "grounding": "interpretation",
+        "evidence": []
+       },
+       {
+        "text": "Price should be low enough to attract early users but not so low that it hurts your business long-term. Focus on value, not discounts.",
+        "grounding": "interpretation",
+        "evidence": []
+       }
+      ],
+      "example": {
+       "text": "Example: If your SaaS helps small businesses track sales, start by promoting it on LinkedIn and Google Ads targeting small business owners with free trial offers (product, price, place, promotion).",
+       "grounding": "interpretation",
+       "evidence": []
+      },
+      "common_mistakes": [],
+      "check_questions": [
+       {
+        "question": "Which 4P helps you get your product to early users?",
+        "answer": "Place",
+        "evidence": [
+         "E6"
+        ]
+       },
+       {
+        "question": "What's a simple promotion for your SaaS?",
+        "answer": "Free trials or targeted social media ads",
+        "evidence": [
+         "E1",
+         "E4"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "concept": "value proposition",
+     "status": "valid",
+     "seconds": 11.4,
+     "output_tokens": 383,
+     "lesson": {
+      "title": "What is a value proposition?",
+      "why_it_matters": "For early-stage SaaS, a clear value proposition helps you focus marketing on what customers actually need, not vague ideas.",
+      "explanation": [
+       {
+        "text": "A value proposition is a promise that clearly states what your product does for customers and why it's better than alternatives.",
+        "grounding": "stated",
+        "evidence": [
+         "E1",
+         "E6"
+        ]
+       },
+       {
+        "text": "It should focus on specific benefits customers get, not just features.",
+        "grounding": "stated",
+        "evidence": [
+         "E4",
+         "E8"
+        ]
+       },
+       {
+        "text": "For early-stage SaaS, keep it simple: say what problem you solve and how you help customers save time/money.",
+        "grounding": "interpretation",
+        "evidence": []
+       }
+      ],
+      "example": {
+       "text": "Example: 'Save 10 hours/week for small teams with automated reporting, no coding needed.'",
+       "grounding": "interpretation",
+       "evidence": []
+      },
+      "common_mistakes": [],
+      "check_questions": [
+       {
+        "question": "What should your value proposition focus on?",
+        "answer": "Specific customer benefits (e.g., time saved, cost reduced), not features or vague promises.",
+        "evidence": [
+         "E4",
+         "E8"
+        ]
+       },
+       {
+        "question": "Why is this important for early-stage SaaS?",
+        "answer": "Early-stage products need to quickly show clear value to attract customers without complex marketing.",
+        "evidence": [
+         "E8"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "concept": "customer relationship management (CRM)",
+     "status": "valid",
+     "seconds": 10.7,
+     "output_tokens": 364,
+     "lesson": {
+      "title": "CRM for Early-Stage SaaS: Simple Customer Tracking",
+      "why_it_matters": "Helps you track real customers early on, avoiding wasted effort on unqualified leads.",
+      "explanation": [
+       {
+        "text": "For early SaaS, focus on tracking actual customer interactions (like emails and calls) to build simple relationships. This is what most CRM tools do (E2).",
+        "grounding": "stated",
+        "evidence": []
+       },
+       {
+        "text": "Your goal is high customer equity—keeping loyal customers who bring repeat value (E3). This is easier than getting new customers (E4).",
+        "grounding": "stated",
+        "evidence": []
+       },
+       {
+        "text": "Start with basic tracking: use CRM to send simple follow-ups (e.g., thank you notes) to improve customer satisfaction (E8).",
+        "grounding": "stated",
+        "evidence": []
+       }
+      ],
+      "example": {
+       "text": "Track emails/calls with a free CRM tool like HubSpot. Send a thank you email after a demo to see if they're interested.",
+       "grounding": "interpretation",
+       "evidence": []
+      },
+      "common_mistakes": [],
+      "check_questions": [
+       {
+        "question": "Do you track real customer interactions (not just leads)?",
+        "answer": "Yes—this is what E2 says CRM does for early SaaS.",
+        "evidence": [
+         "E2"
+        ]
+       },
+       {
+        "question": "Does this help keep customers instead of getting new ones?",
+        "answer": "Yes—E4 says loyal customers are cheaper to keep than new ones.",
+        "evidence": [
+         "E4"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "qwen3:8b": {
+   "extraction": {
+    "units": [
+     {
+      "unit": "ch1-u00",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 140.2,
+      "input_tokens": 2664,
+      "output_tokens": 2398,
+      "concepts": [
+       {
+        "name": "Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The activity, set of institutions, and processes for creating, communicating, delivering, and exchanging offerings that have value for customers, clients, partners, and society at large.",
+        "definition_block_ids": [
+         "B5"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Process",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The series of steps that assist businesses in planning, analyzing, implementing, and adjusting their marketing strategy.",
+        "definition_block_ids": [
+         "B37"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer-Driven Marketing Strategy",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A business's overall 'game plan' to focus its limited resources in order to reach prospective customers and turn them into paying customers, hopefully for the long run.",
+        "definition_block_ids": [
+         "B46"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Market Segmentation",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Identifying potential customer groups and types with certain characteristics in common-i.e., market segmentation. Segmentation requires assigning individuals to predefined categories with predictable behaviors, based on standardized assumptions.",
+        "definition_block_ids": [
+         "B17"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Interested Parties",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Persons or entities that have an interest in the success or failure of a company. These parties can be categorized into two types: internal and external.",
+        "definition_block_ids": [
+         "B24"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Internal Interested Parties",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Entities that reside within the organization and that affect-or are affected by-the actions of the company. These entities include employees, owners, managers, and investors (shareholders).",
+        "definition_block_ids": [
+         "B26"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "External Interested Parties",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Those outside the company, such as customers, creditors, suppliers, distributors, and even society at large.",
+        "definition_block_ids": [
+         "B29"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Utility",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A product's usefulness to customers so that they are convinced enough to make a purchase.",
+        "definition_block_ids": [
+         "B30"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Form Utility",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "How well an organization can increase the value of its product in the customer's eyes by making changes and altering its physical appearance.",
+        "definition_block_ids": [
+         "B32"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Time Utility",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Making products and services available to customers so that they can buy it when it is most convenient for them.",
+        "definition_block_ids": [
+         "B33"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Place Utility",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Making goods or services physically available, convenient, and accessible to customers.",
+        "definition_block_ids": [
+         "B34"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Possession Utility",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Ensuring that a product is relatively easy to acquire.",
+        "definition_block_ids": [
+         "B35"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Profitability",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "When a company's revenue is greater than its expenses.",
+        "definition_block_ids": [
+         "B13"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Research",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Methods of marketing research will be covered in a later chapter, but market research helps a company develop a detailed picture of its customers, including a clear understanding of their wants and needs.",
+        "definition_block_ids": [
+         "B9"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Diversity, Equity, Inclusion, and Belonging (DEIB)",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A multicultural world where diversity, equity, inclusion, and belonging (DEIB) is no longer the 'right' thing to do; rather, it's imperative.",
+        "definition_block_ids": [
+         "B16"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Marketing is the activity, set of institutions, and processes for creating, communicating, delivering, and exchanging offerings that have value for customers, clients, partners, and society at large.",
+        "blocks": [
+         "B5"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing is made up of every process involved in moving a product or service from the organization to the consumer.",
+        "blocks": [
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing can also be defined as the set of activities involved in identifying and anticipating customer needs and then attempting to satisfy those needs profitably.",
+        "blocks": [
+         "B8"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Identifying customer needs is typically where marketing research comes in.",
+        "blocks": [
+         "B9"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Anticipating customer needs involves predicting how products might be changed, adapted, or updated.",
+        "blocks": [
+         "B10"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Satisfying customer needs involves ensuring that consumers are pleased with their product purchase and more likely to make additional purchases.",
+        "blocks": [
+         "B11"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Profitability is when a company's revenue is greater than its expenses.",
+        "blocks": [
+         "B13"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing benefits the organization, its interested parties, and society by driving the consumer economy.",
+        "blocks": [
+         "B36"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The marketing process refers to the series of steps that assist businesses in planning, analyzing, implementing, and adjusting their marketing strategy.",
+        "blocks": [
+         "B37"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The marketing process involves understanding the marketplace and customers, developing a marketing strategy, delivering value, growing customer relations, and capturing value from customers.",
+        "blocks": [
+         "B40"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing strategy refers to a business's overall 'game plan' to focus its limited resources in order to reach prospective customers and turn them into paying customers, hopefully for the long run.",
+        "blocks": [
+         "B46"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Market segmentation involves identifying potential customer groups and types with certain characteristics in common.",
+        "blocks": [
+         "B17"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Interested parties are persons or entities that have an interest in the success or failure of a company.",
+        "blocks": [
+         "B24"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Utility refers to a product's usefulness to customers so that they are convinced enough to make a purchase.",
+        "blocks": [
+         "B30"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Form utility refers to how well an organization can increase the value of its product in the customer's eyes by making changes and altering its physical appearance.",
+        "blocks": [
+         "B32"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Time utility refers to making products and services available to customers so that they can buy it when it is most convenient for them.",
+        "blocks": [
+         "B33"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Place utility refers to making goods or services physically available, convenient, and accessible to customers.",
+        "blocks": [
+         "B34"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Possession utility refers to ensuring that a product is relatively easy to acquire.",
+        "blocks": [
+         "B35"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing research helps a company develop a detailed picture of its customers, including a clear understanding of their wants and needs.",
+        "blocks": [
+         "B9"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Diversity, equity, inclusion, and belonging (DEIB) is imperative in marketing because as the consumer population diversifies, brands have to authentically reflect a wide range of backgrounds and life experiences in order to effectively connect with consumers.",
+        "blocks": [
+         "B16"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 20,
+      "valid_citations": 20
+     },
+     {
+      "unit": "ch1-u01",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 82.4,
+      "input_tokens": 1789,
+      "output_tokens": 1543,
+      "concepts": [
+       {
+        "name": "Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Marketing is about establishing a connection and a relationship with customers, understanding their needs, and creating a value proposition that communicates the benefits of a company's products or services.",
+        "definition_block_ids": [
+         "B0"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Process",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The marketing process is a series of steps that include delivering high customer value, growing profitable customer relations, and capturing value from customers.",
+        "definition_block_ids": [
+         "B1",
+         "B10",
+         "B15"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer-Driven Marketing Strategy",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A customer-driven marketing strategy is a strategy that focuses on understanding and meeting the needs of customers to create value and build relationships.",
+        "definition_block_ids": [
+         "B1"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Customer value is the ratio between the perceived benefits and costs incurred by the customer in acquiring a company's products or services.",
+        "definition_block_ids": [
+         "B2"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Functional Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Functional value is what a product does for the customer in terms of solving a particular want or need.",
+        "definition_block_ids": [
+         "B5"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Monetary Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Monetary value is what a product actually costs relative to its perceived worth.",
+        "definition_block_ids": [
+         "B6"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Social Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Social value is how much owning a product allows the customer to connect with others.",
+        "definition_block_ids": [
+         "B7"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Psychological Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Psychological value is how much a product allows the customer to feel better.",
+        "definition_block_ids": [
+         "B8"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Profitable Customer Relations",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Profitable customer relations are the relationships that a company builds with its customers to ensure repeat purchases and long-term loyalty.",
+        "definition_block_ids": [
+         "B10",
+         "B12",
+         "B14"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Equity",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Customer equity is the total potential profits a company earns from its current and potential customers.",
+        "definition_block_ids": [
+         "B16",
+         "B17"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Place Utility",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Place utility is the value created by making a product available in convenient locations for customers.",
+        "definition_block_ids": [
+         "B35"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "External Interested Parties",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "External interested parties are individuals or groups outside of a company that have an interest in its activities, such as customers, suppliers, and society.",
+        "definition_block_ids": [
+         "B43",
+         "B44",
+         "B45",
+         "B46"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Internal Interested Parties",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Internal interested parties are individuals or groups within a company that have an interest in its activities, such as employees.",
+        "definition_block_ids": [
+         "B43"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Marketing is about establishing a connection and a relationship with customers.",
+        "blocks": [
+         "B0"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer value is the ratio between the perceived benefits and costs incurred by the customer in acquiring a company's products or services.",
+        "blocks": [
+         "B2"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Functional value is what a product does for the customer in terms of solving a particular want or need.",
+        "blocks": [
+         "B5"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Monetary value is what a product actually costs relative to its perceived worth.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Social value is how much owning a product allows the customer to connect with others.",
+        "blocks": [
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Psychological value is how much a product allows the customer to feel better.",
+        "blocks": [
+         "B8"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Profitable customer relations are the relationships that a company builds with its customers to ensure repeat purchases and long-term loyalty.",
+        "blocks": [
+         "B10",
+         "B12",
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer equity is the total potential profits a company earns from its current and potential customers.",
+        "blocks": [
+         "B16",
+         "B17"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Place utility is the value created by making a product available in convenient locations for customers.",
+        "blocks": [
+         "B35"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "External interested parties are individuals or groups outside of a company that have an interest in its activities, such as customers, suppliers, and society.",
+        "blocks": [
+         "B43",
+         "B44",
+         "B45",
+         "B46"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Internal interested parties are individuals or groups within a company that have an interest in its activities, such as employees.",
+        "blocks": [
+         "B43"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 17,
+      "valid_citations": 17
+     },
+     {
+      "unit": "ch1-u02",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 85.7,
+      "input_tokens": 2241,
+      "output_tokens": 1536,
+      "concepts": [
+       {
+        "name": "Marketing Mix",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The tactics a company can use to promote its products or services in the market in order to influence consumers to buy.",
+        "definition_block_ids": [
+         "B0",
+         "B5",
+         "B6"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "4Ps of Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The four elements of the marketing mix: product, price, place, and promotion.",
+        "definition_block_ids": [
+         "B0",
+         "B5",
+         "B6",
+         "B12"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Product",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The good or service that a company provides to its customers.",
+        "definition_block_ids": [
+         "B0",
+         "B5",
+         "B6",
+         "B7"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Price",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The amount consumers pay for a product or service.",
+        "definition_block_ids": [
+         "B0",
+         "B5",
+         "B6",
+         "B21"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Place",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Where the product is purchased.",
+        "definition_block_ids": [
+         "B0",
+         "B5",
+         "B6",
+         "B35"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Promotion",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The strategies a company uses to attract customers, including advertising, public relations, and other communication efforts.",
+        "definition_block_ids": [
+         "B0",
+         "B5",
+         "B6",
+         "B27"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Market Research",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The process of gathering and analyzing information about customers, competitors, and market conditions to inform marketing decisions.",
+        "definition_block_ids": [
+         "B17",
+         "B19",
+         "B20"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The perceived benefits a customer receives from a product or service, which can include functional, monetary, social, and psychological value.",
+        "definition_block_ids": [
+         "B17",
+         "B18",
+         "B19"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Profitability",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The ability of a company to generate profit from its products or services.",
+        "definition_block_ids": [
+         "B22",
+         "B24",
+         "B25"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Promotional Strategies",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The methods a company uses to promote its products or services, including advertising, public relations, and digital marketing.",
+        "definition_block_ids": [
+         "B27",
+         "B29",
+         "B34"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Target Market",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The specific group of consumers that a company aims to reach with its products or services.",
+        "definition_block_ids": [
+         "B29",
+         "B32",
+         "B33",
+         "B34"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Segmentation",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The process of dividing a market into distinct groups of customers with similar needs or characteristics.",
+        "definition_block_ids": [
+         "B17",
+         "B19",
+         "B20"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "The marketing mix is the tactics a company can use to promote its products or services in the market in order to influence consumers to buy.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The 4Ps of marketing are product, price, place, and promotion.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The product is the good or service that a company provides to its customers.",
+        "blocks": [
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The price is the amount consumers pay for a product or service.",
+        "blocks": [
+         "B21"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The place is where the product is purchased.",
+        "blocks": [
+         "B35"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Promotion includes advertising, public relations, and many other promotional strategies.",
+        "blocks": [
+         "B27"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Market research is used to determine what features consumers want in a product.",
+        "blocks": [
+         "B17"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer value includes functional, monetary, social, and psychological value.",
+        "blocks": [
+         "B17",
+         "B18"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Profitability is the ability of a company to generate profit from its products or services.",
+        "blocks": [
+         "B22"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Promotional strategies include advertising, public relations, and digital marketing.",
+        "blocks": [
+         "B27",
+         "B34"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Target market refers to the specific group of consumers that a company aims to reach with its products or services.",
+        "blocks": [
+         "B29"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Customer segmentation is the process of dividing a market into distinct groups of customers with similar needs or characteristics.",
+        "blocks": [
+         "B17"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 14,
+      "valid_citations": 14
+     },
+     {
+      "unit": "ch1-u03",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 77.5,
+      "input_tokens": 2799,
+      "output_tokens": 1309,
+      "concepts": [
+       {
+        "name": "Marketing Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The marketing environment is comprised of both the external and internal factors and forces that influence an organization's decision regarding its marketing activities.",
+        "definition_block_ids": [
+         "B8"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Internal Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The internal environment in marketing refers to those elements within the organization that define the atmosphere within the company's structure.",
+        "definition_block_ids": [
+         "B14"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "External Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The external environment is subdivided into two components: the microenvironment (or task environment) and the macroenvironment (or broad environment).",
+        "definition_block_ids": [
+         "B12"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Microenvironment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The microenvironment consists of five predominant factors: suppliers, market intermediaries, customers, competitors, and the general public.",
+        "definition_block_ids": [
+         "B33"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Macroenvironment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The macroenvironment is composed of political, economic, social, technological, legal, and environmental factors that provide marketers with a comprehensive view of the whole environment from multiple angles.",
+        "definition_block_ids": [
+         "B40"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "PESTLE Analysis",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "PESTLE is an acronym for political, economic, social, technological, legal, and environmental factors that provide marketers with a comprehensive view of the whole environment from multiple angles.",
+        "definition_block_ids": [
+         "B40"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "5Ms of Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The 5Ms of marketing (sometimes also called the 5M framework) is a marketing/management model that defines the elements of a marketing strategy that must be addressed in order to be successful. The five elements include minds, minutes, machinery, materials, and money.",
+        "definition_block_ids": [
+         "B16"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Organizational Culture",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Organizational culture is comprised of the shared values, attitudes, expectations, norms, and practices that guide the actions of all within the company.",
+        "definition_block_ids": [
+         "B22"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Customer value is the perceived worth of a product or service to a customer, encompassing functional, monetary, social, and psychological values.",
+        "definition_block_ids": [
+         "B12"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Mix",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The marketing mix is a framework that includes the 4Ps of marketing: product, price, place, and promotion.",
+        "definition_block_ids": [
+         "B12"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "The marketing environment includes both internal and external factors that influence an organization's marketing decisions.",
+        "blocks": [
+         "B8"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Internal factors of the marketing environment are within the control of the organization.",
+        "blocks": [
+         "B8"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The external environment is divided into microenvironment and macroenvironment.",
+        "blocks": [
+         "B12"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The 5Ms of marketing include minds, minutes, machinery, materials, and money.",
+        "blocks": [
+         "B16"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Organizational culture is defined by shared values, attitudes, expectations, norms, and practices that guide the actions of all within the company.",
+        "blocks": [
+         "B22"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The microenvironment consists of suppliers, market intermediaries, customers, competitors, and the general public.",
+        "blocks": [
+         "B33"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The macroenvironment includes political, economic, social, technological, legal, and environmental factors.",
+        "blocks": [
+         "B40"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "PESTLE analysis is a tool used by companies to assess the external environment and understand current and future influences.",
+        "blocks": [
+         "B40"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Organizational culture can significantly impact marketing efforts by shaping the company's branding, marketing message, and customer perception.",
+        "blocks": [
+         "B26"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "A strong organizational culture can enhance customer loyalty and attract and retain employees.",
+        "blocks": [
+         "B29"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 10,
+      "valid_citations": 10
+     },
+     {
+      "unit": "ch1-u04",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 52.6,
+      "input_tokens": 1155,
+      "output_tokens": 1038,
+      "concepts": [
+       {
+        "name": "Marketing Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Internal Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "External Environment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Microenvironment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Macroenvironment",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "PESTLE Analysis",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Economic Factors",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Social Factors",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Technological Factors",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Legal Factors",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Environmental Factors",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Market Intermediaries",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Segmentation",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Market Research",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Competitive Analysis",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Economic factors play a significant role in a company's prospects in a market, affecting pricing and the supply/demand curve for a product or service.",
+        "blocks": [
+         "B1"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Social factors include elements such as cultural norms, health consciousness, population growth/decline, age distribution, and career attitudes.",
+        "blocks": [
+         "B2"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Technological factors encompass innovations and developments in technology that impact an organization's operations and the rate of technological change.",
+        "blocks": [
+         "B3"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Legal factors include changes to legislation impacting employment, industry regulation, licenses and permits, and intellectual property.",
+        "blocks": [
+         "B4"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Environmental factors in a PESTLE analysis refer to variables affecting the physical environment, such as climate change, pollution, scarcity of raw materials, and companies' carbon footprints.",
+        "blocks": [
+         "B5"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Market intermediaries consist of third-party sellers such as retailers, wholesalers, and other resellers in the distribution channel.",
+        "blocks": [
+         "B13",
+         "B15"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "To fill a gap in the marketplace, one must consider the competition to see what is already available on the market.",
+        "blocks": [
+         "B18",
+         "B19"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The technological domain of the macroenvironment is most likely responsible for cutting-edge innovations.",
+        "blocks": [
+         "B23",
+         "B26"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The social factors domain of the macroenvironment is most likely a relevant data source for segmenting on people's attitudes and interests.",
+        "blocks": [
+         "B29",
+         "B31"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 13,
+      "valid_citations": 13
+     },
+     {
+      "unit": "ch1-u05",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 49.7,
+      "input_tokens": 1890,
+      "output_tokens": 873,
+      "concepts": [
+       {
+        "name": "Production Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The production concept assumes that consumers are mostly interested in product availability and price, not necessarily product features.",
+        "definition_block_ids": [
+         "B12"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Product Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The product concept focuses on making superior products and improving them over time, with consumers favoring products that offer quality, performance, and/or innovative features.",
+        "definition_block_ids": [
+         "B14"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Sales Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The sales concept is based on the premise that consumers and businesses need to be 'coaxed' into buying, and the aim of companies is to sell what they made rather than make what consumers wanted.",
+        "definition_block_ids": [
+         "B19"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The marketing concept is built on the premise that an organization will achieve its goals when it satisfies the needs and wants of the consumer, with firms focusing on customer needs before developing products.",
+        "definition_block_ids": [
+         "B21"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Societal Marketing Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The societal marketing concept is the idea that companies make good marketing decisions by considering not only consumers' wants and needs but also the balance between those wants and needs and the company's capabilities and society's long-term interests.",
+        "definition_block_ids": [
+         "B24"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Evolution",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Marketing has evolved through several concepts, including the production concept, product concept, sales concept, marketing concept, and societal marketing concept, reflecting changes in consumer behavior and business practices.",
+        "definition_block_ids": [
+         "B7",
+         "B10",
+         "B14",
+         "B19"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "The production concept was dominant from just after the Civil War (1861-1865) until the 1920s.",
+        "blocks": [
+         "B13"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The product concept dominated from the 1920s until the 1950s.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The sales concept emerged by the 1950s, with companies focusing on persuading customers to buy through advertising and personal selling.",
+        "blocks": [
+         "B20"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The marketing concept emphasizes satisfying the needs and wants of the consumer to achieve organizational goals.",
+        "blocks": [
+         "B21"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The societal marketing concept considers not only consumers' wants and needs but also the balance between those wants and needs and the company's capabilities and society's long-term interests.",
+        "blocks": [
+         "B24"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 5,
+      "valid_citations": 5
+     },
+     {
+      "unit": "ch1-u06",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 43.0,
+      "input_tokens": 2234,
+      "output_tokens": 694,
+      "concepts": [
+       {
+        "name": "Customer Needs and Wants",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Stated Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Real Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Unstated Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Delight Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Secret Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Value Proposition",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Exchange Process",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Consumer",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Value",
+        "aliases": [],
+        "kind": "concept",
+        "definition": null,
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Marketers must understand what customers really want, not just what they state.",
+        "blocks": [
+         "B12"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketing does not create needs; it opens consumers' eyes to their wants.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "A value proposition is a promise from the company to the customer that highlights the benefits of the product or service.",
+        "blocks": [
+         "B17"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The exchange process involves obtaining a desired product or service by providing something of value in return.",
+        "blocks": [
+         "B24"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "The customer is the individual or business that purchases the product or service, while the consumer is the user of the product or service.",
+        "blocks": [
+         "B27"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Value is the benefit to the customer or consumer relative to the cost of the product or service.",
+        "blocks": [
+         "B29"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 6,
+      "valid_citations": 6
+     },
+     {
+      "unit": "ch1-u07",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 94.9,
+      "input_tokens": 1846,
+      "output_tokens": 1807,
+      "concepts": [
+       {
+        "name": "Customer Relationship Management (CRM)",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A means through which companies track, manage, and analyze customer interactions to improve customer service relationships and retention.",
+        "definition_block_ids": [
+         "B6"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Loyalty",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "An ongoing positive relationship between a customer and a business, which is crucial for repeat purchases.",
+        "definition_block_ids": [
+         "B13"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Retention",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A company's ability to transform new customers into returning customers by reducing customer defections.",
+        "definition_block_ids": [
+         "B14"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Equity",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The potential profit a company earns from all of its customers, both current and potential, and is a core CRM benchmark.",
+        "definition_block_ids": [
+         "B22"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Operational CRM",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "CRM software that deals with marketing, sales, and service automation to assist businesses in converting potential customers into actual customers.",
+        "definition_block_ids": [
+         "B10"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Analytical CRM",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "CRM software focused on data management and analysis to provide insights for strategic decisions.",
+        "definition_block_ids": [
+         "B11"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Collaborative CRM",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "CRM that enables businesses to share customer data and gain insights into customer behavior through collaboration.",
+        "definition_block_ids": [
+         "B12"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Data",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Data collected on existing and prospective customers to enhance their experience through personalized interactions.",
+        "definition_block_ids": [
+         "B16"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Communications",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Automated communication with customers, such as thank you notes, newsletters, and satisfaction surveys.",
+        "definition_block_ids": [
+         "B17"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Needs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Understanding what customers want and need through tracking purchase history, habits, and preferences.",
+        "definition_block_ids": [
+         "B18"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Feedback",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Feedback gathered from customers through surveys and other methods to improve customer experiences.",
+        "definition_block_ids": [
+         "B19"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Loyalty Programs",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Programs that reward customers for purchases and have been shown to increase customer retention.",
+        "definition_block_ids": [
+         "B20"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "CRM Software",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Software systems that track and manage customer interactions, such as Salesforce.",
+        "definition_block_ids": [
+         "B8"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Segmentation",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A method of dividing customers into groups based on shared characteristics to better understand and serve them.",
+        "definition_block_ids": [
+         "B18"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Concept",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A business philosophy that emphasizes understanding and satisfying customer needs through marketing efforts.",
+        "definition_block_ids": [
+         "B18"
+        ],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "CRM helps companies retain customers more easily and at a lower cost than acquiring new ones.",
+        "blocks": [
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software tracks and manages customer interactions, including contact information, service requests, and purchases.",
+        "blocks": [
+         "B7"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can be used to send personalized emails to customers on important dates like birthdays.",
+        "blocks": [
+         "B16"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can be programmed to send thank you notes, newsletters, and satisfaction surveys to customers.",
+        "blocks": [
+         "B17"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can track customer purchase history, habits, and preferences to develop targeted marketing strategies.",
+        "blocks": [
+         "B18"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can gather customer feedback through surveys and other methods to improve customer experiences.",
+        "blocks": [
+         "B19"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can help identify and track members of loyalty programs, which increase customer retention.",
+        "blocks": [
+         "B20"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM is a two-way communication process that allows customers to shape offerings based on their needs.",
+        "blocks": [
+         "B23"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM is not a one-way communication street but a two-way street that fosters open dialogue between customers and businesses.",
+        "blocks": [
+         "B23"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can help businesses create better customer experiences by pooling data from outside companies and organizations.",
+        "blocks": [
+         "B45"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can be used to manage customer loyalty programs, which have been shown to increase customer retention.",
+        "blocks": [
+         "B20"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can help businesses understand customer needs and wants through data analysis.",
+        "blocks": [
+         "B11"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can be used to collect and analyze customer data to make data-driven strategic decisions.",
+        "blocks": [
+         "B11"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can help businesses improve customer satisfaction by personalizing interactions.",
+        "blocks": [
+         "B16"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "CRM software can help businesses reduce customer defections by keeping customers engaged and satisfied.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 15,
+      "valid_citations": 15
+     },
+     {
+      "unit": "ch1-u08",
+      "status": "valid",
+      "repairs": 0,
+      "cache_hit": false,
+      "seconds": 84.9,
+      "input_tokens": 1788,
+      "output_tokens": 1622,
+      "concepts": [
+       {
+        "name": "Ethical Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "A philosophy that promotes fairness, honesty, and responsibility in marketing practices, focusing on societal benefits rather than just product promotion.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Principles of Ethical Marketing",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Guidelines that include truthfulness in marketing, respect for user privacy, adherence to legal standards, and transparency in communication.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Privacy",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The protection of consumer data and ensuring that data collection and usage practices are transparent and consensual.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Transparency",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The practice of providing consumers with clear, accurate, and comprehensive information about products, their usage, and safety concerns.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Concerns",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The prioritization of addressing consumer issues promptly and meaningfully to enhance customer satisfaction and trust.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Value Proposition",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The unique value a company offers to its customers, which is central to marketing strategies and customer engagement.",
+        "definition_block_ids": [],
+        "introduced_here": false,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Experience",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The overall experience a customer has with a company, influenced by factors such as response time and service quality.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Ethical Company Reputation",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The perception of a company's ethical behavior, which significantly impacts its reputation and consumer trust.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Consumer Behavior",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The actions and decisions consumers make when purchasing products or services, influenced by their perception of a company's ethics.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Social Media Influence",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The role of social media in shaping public opinion and influencing consumer behavior, particularly in response to ethical or unethical company practices.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "False Advertising",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The practice of making misleading or unverified claims about products or services, which can lead to legal consequences and damage to a company's reputation.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Legal Compliance",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The adherence to laws, regulations, and standards set by governmental and legal authorities in marketing practices.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Loyalty",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The commitment of customers to a brand, influenced by their perception of the company's ethical practices and overall customer experience.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Marketing Campaigns",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "Strategies and activities designed to promote products or services, with a focus on ethical considerations such as transparency and honesty.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       },
+       {
+        "name": "Customer Feedback",
+        "aliases": [],
+        "kind": "concept",
+        "definition": "The input and opinions provided by customers, which can be used to improve products, services, and overall customer experience.",
+        "definition_block_ids": [],
+        "introduced_here": true,
+        "depends_on": []
+       }
+      ],
+      "claims": [
+       {
+        "text": "Ethical marketing is a philosophy that promotes fairness, honesty, and responsibility in marketing practices, focusing on societal benefits rather than just product promotion.",
+        "blocks": [
+         "B5",
+         "B6"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Ethical marketing involves truthfulness in marketing, respect for user privacy, adherence to legal standards, and transparency in communication.",
+        "blocks": [
+         "B7",
+         "B8",
+         "B9",
+         "B10"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Ethics are critical to a company's reputation, especially in the context of social media where negative public opinion can spread rapidly.",
+        "blocks": [
+         "B12",
+         "B13"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Approximately 56 percent of US consumers stop buying from companies they believe are unethical.",
+        "blocks": [
+         "B14"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketers should ensure transparency by providing consumers with clear, accurate, and comprehensive information about products, their usage, and safety concerns.",
+        "blocks": [
+         "B18"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketers must respect data privacy by collecting and using consumer data transparently and consensually.",
+        "blocks": [
+         "B19"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Marketers should prioritize addressing consumer concerns promptly and meaningfully to enhance customer satisfaction and trust.",
+        "blocks": [
+         "B21"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Consumers expect a response to their inquiries within 60 minutes or 30 minutes, highlighting the importance of prompt customer service.",
+        "blocks": [
+         "B21"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Companies should avoid overemphasizing or exaggerating product features, as this is considered unethical and can lead to negative consequences.",
+        "blocks": [
+         "B23"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "False or unverified claims in advertising can lead to legal consequences, as illustrated by the case of Living Essentials, LLC.",
+        "blocks": [
+         "B24"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "Companies can sue competitors for false advertising claims under the federal Lanham Act, which protects against misleading statements.",
+        "blocks": [
+         "B25"
+        ],
+        "stance": "stated",
+        "conditions": null
+       },
+       {
+        "text": "TOMS Shoes implemented a 'One for One' marketing strategy, where for every product sold, a product or portion of profits is donated to those in need.",
+        "blocks": [
+         "B28",
+         "B29",
+         "B30"
+        ],
+        "stance": "stated",
+        "conditions": null
+       }
+      ],
+      "citations": 19,
+      "valid_citations": 19
+     }
+    ],
+    "memory": {
+     "ollama": [
+      {
+       "model": "qwen3:8b",
+       "size_gb": 5.12
+      }
+     ],
+     "swap_used": "10427.25M",
+     "system_free_pct": 13
+    }
+   },
+   "lessons": [
+    {
+     "concept": "marketing mix",
+     "status": "valid",
+     "seconds": 25.8,
+     "output_tokens": 515,
+     "lesson": {
+      "title": "Marketing Mix for Early-Stage SaaS",
+      "why_it_matters": "Understanding the marketing mix helps you create practical strategies to reach your target audience and drive sales for your SaaS product.",
+      "explanation": [
+       {
+        "text": "The marketing mix is the set of tactics a company uses to promote its products or services. It is made up of four key elements: product, price, place, and promotion (E1).",
+        "grounding": "stated",
+        "evidence": []
+       },
+       {
+        "text": "For your SaaS product, the 'product' refers to the features and value your software offers. The 'price' is how much you charge customers. 'Place' involves making your product available where your target users can access it, and 'promotion' is how you communicate the value of your product to potential customers (E4).",
+        "grounding": "interpretation",
+        "evidence": []
+       },
+       {
+        "text": "The 'place' element of the marketing mix focuses on making your product available to customers. This includes strategies to get your product from your warehouse to where your users can access it, like online platforms or app stores (E6).",
+        "grounding": "stated",
+        "evidence": []
+       },
+       {
+        "text": "The 'promotion' element involves how you reach customers and help them connect with your product. This includes marketing campaigns, content marketing, and social media strategies (E4).",
+        "grounding": "interpretation",
+        "evidence": []
+       }
+      ],
+      "example": {
+       "text": "For your SaaS product, you might focus on 'place' by making your software available on platforms where your target audience is active, such as the App Store or Google Play. You can also use 'promotion' by running targeted ads on LinkedIn or creating helpful blog content to attract potential customers.",
+       "grounding": "interpretation",
+       "evidence": []
+      },
+      "common_mistakes": [],
+      "check_questions": [
+       {
+        "question": "Which element of the marketing mix would you focus on if you wanted to make your SaaS product available on the App Store?",
+        "answer": "Place",
+        "evidence": [
+         "E5",
+         "E6"
+        ]
+       },
+       {
+        "question": "Which element of the marketing mix would you focus on if you wanted to create a marketing campaign to attract users to your SaaS product?",
+        "answer": "Promotion",
+        "evidence": [
+         "E4"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "concept": "value proposition",
+     "status": "valid",
+     "seconds": 25.0,
+     "output_tokens": 496,
+     "lesson": {
+      "title": "Understanding Value Proposition for Your SaaS Product",
+      "why_it_matters": "A strong value proposition helps you clearly communicate why your SaaS product is better than competitors, which is crucial for attracting early customers and growing your business.",
+      "explanation": [
+       {
+        "text": "A value proposition is a promise to customers that explains what your product does for them and why it's better than alternatives. It should highlight the benefits and how your product meets their needs better than competitors.",
+        "grounding": "stated",
+        "evidence": [
+         "E1",
+         "E6"
+        ]
+       },
+       {
+        "text": "Your value proposition must be clear and compelling. It should directly address the benefits your product delivers and why customers should choose you over others.",
+        "grounding": "stated",
+        "evidence": [
+         "E2"
+        ]
+       },
+       {
+        "text": "Value is about the benefits customers receive compared to the cost. For your SaaS product, this means showing how the benefits (like time saved or efficiency) outweigh the cost (like subscription fees).",
+        "grounding": "stated",
+        "evidence": [
+         "E7",
+         "E8"
+        ]
+       },
+       {
+        "text": "Focus on what your product does for the customer (functional value) and how it solves their specific problems. This makes your value proposition more tangible and relatable.",
+        "grounding": "interpretation",
+        "evidence": []
+       }
+      ],
+      "example": {
+       "text": "Example: 'Save 10 hours a week with our project management tool, all for a fraction of the cost of competing solutions.'",
+       "grounding": "interpretation",
+       "evidence": []
+      },
+      "common_mistakes": [],
+      "check_questions": [
+       {
+        "question": "What is the main benefit of your SaaS product for your target customers?",
+        "answer": "Interpretation: This helps you focus on the core value you're offering, which is essential for crafting a clear value proposition.",
+        "evidence": [
+         "E1",
+         "E6"
+        ]
+       },
+       {
+        "question": "How does your product solve a problem better than competitors?",
+        "answer": "Interpretation: This helps you highlight your unique value, which is key for standing out in a competitive market.",
+        "evidence": [
+         "E1",
+         "E6"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "concept": "customer relationship management (CRM)",
+     "status": "valid",
+     "seconds": 22.2,
+     "output_tokens": 452,
+     "lesson": {
+      "title": "CRM for Early-Stage SaaS: Practical Tips",
+      "why_it_matters": "As a software engineer starting a SaaS, understanding CRM helps you build and maintain customer relationships efficiently, which is key to growing your business with limited resources.",
+      "explanation": [
+       {
+        "text": "CRM is about tracking and managing customer data to improve service and retention. It helps you understand your customers better and keep them engaged.",
+        "grounding": "stated",
+        "evidence": [
+         "E2",
+         "E4"
+        ]
+       },
+       {
+        "text": "Good CRM systems can automatically send messages like thank you notes or surveys, which keeps customers informed and involved without much effort.",
+        "grounding": "stated",
+        "evidence": [
+         "E8"
+        ]
+       },
+       {
+        "text": "The main goal of CRM is to increase customer loyalty and equity, which means more profits from your existing customers. Retaining customers is cheaper than acquiring new ones.",
+        "grounding": "stated",
+        "evidence": [
+         "E3",
+         "E4"
+        ]
+       },
+       {
+        "text": "Choose CRM software that fits your needs, whether it's for managing loyalty programs, tracking interactions, or improving communication.",
+        "grounding": "interpretation",
+        "evidence": []
+       }
+      ],
+      "example": {
+       "text": "For example, you can use CRM to track customer emails and calls, send automated thank yous, and gather feedback through surveys to improve your product.",
+       "grounding": "interpretation",
+       "evidence": []
+      },
+      "common_mistakes": [],
+      "check_questions": [
+       {
+        "question": "What is one way CRM can help you as a SaaS founder?",
+        "answer": "CRM can help you track and manage customer interactions, which improves service and retention.",
+        "evidence": [
+         "E2",
+         "E4"
+        ]
+       },
+       {
+        "question": "What is a practical use of CRM in your SaaS business?",
+        "answer": "CRM can be used to automatically send thank you notes or surveys to customers, keeping them engaged with your product.",
+        "evidence": [
+         "E8"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "packs": [
+  {
+   "concept": "marketing mix",
+   "evidence": [
+    {
+     "id": "E1",
+     "text": "The marketing mix is commonly referred to as the tactics a company can use to promote its products or services in the market in order to influence consumers to buy. The marketing mix is also known as the 4Ps: product, price, place, and promotion (see Figure 1.4). Let's look more closely."
+    },
+    {
+     "id": "E2",
+     "text": "Figure 1.4 The Marketing Mix and the 4Ps of Marketing (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+     "id": "E3",
+     "text": "5 . You're a marketer trying to determine which trade shows you might want to include in your marketing mix. Which element of the marketing mix would address this concern?"
+    },
+    {
+     "id": "E4",
+     "text": "Having a great product or service is just the first step in establishing a successful business or building a successful brand. The best product or service in the world won't translate to profits unless people know about it. How do you reach customers and help them connect with your product? That's the role of the marketing mix."
+    },
+    {
+     "id": "E5",
+     "text": "4 . DiJuan, a marketer for a soft drink company, ensures that his company's products are available in numerous locations-vending machines, convenience stores, restaurants, and supermarkets. Which element of the 4Ps is DiJuan addressing?"
+    },
+    {
+     "id": "E6",
+     "text": "One important factor to note about the importance of place in the marketing mix is that it doesn't refer to the location of the company itself but rather to the location of the customers or potential customers. Place deals with strategies the marketer can employ to get those backpacks from their present location-a warehouse, for example-to the location of the customers."
+    },
+    {
+     "id": "E7",
+     "text": "Marketing is made up of every process involved in moving a product or service from your organization to the consumer."
+    },
+    {
+     "id": "E8",
+     "text": "Figure 1.6 The Components of the Marketing Environment (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    }
+   ]
+  },
+  {
+   "concept": "value proposition",
+   "evidence": [
+    {
+     "id": "E1",
+     "text": "A value proposition identifies the quantifiable benefits that customers can expect when they choose to purchase your company's product or service. A value proposition is, in effect, a promise from the company to the customer, and it can serve as a competitive differentiator to motivate customers to purchase your company's products or services. In other words, your value proposition should bring together in a brief, concise statement what your customer wants and/or needs and how your product or service will meet those wants and needs better than your competitors. 40"
+    },
+    {
+     "id": "E2",
+     "text": "The challenge for the marketing team is to succinctly and compellingly articulate a value proposition that speaks directly to the benefits your product or service delivers."
+    },
+    {
+     "id": "E3",
+     "text": "That's a bit abstract, so we thought we'd include a few examples of some good value propositions:"
+    },
+    {
+     "id": "E4",
+     "text": "Functional value: what the product \"does\" for the customer in terms of solving a particular want or need"
+    },
+    {
+     "id": "E5",
+     "text": "3 . Which of the following terms refers to the promised value of a product or service?"
+    },
+    {
+     "id": "E6",
+     "text": "In a nutshell, it's about establishing a connection and a relationship. It's about understanding who your customers are, what their needs and wants are, and how you can best meet those needs and wants. It's about knowing your target market better than your competitors do and creating a strong value proposition for those users-a promise of value that communicates the benefits of your company's products or services. In short, it's what makes your product or service desirable to potential customers, helps them understand why they should buy it, how your company's product or service differs from those of its competitors, and how your offerings are superior to similar offerings from your competitors. 14"
+    },
+    {
+     "id": "E7",
+     "text": "Inherent in the exchange process is what's known as value-the benefit to the customer or consumer relative to the cost in the exchange. In other words, value is the monetary worth of the benefits the customer receives in exchange for the product or service. Let's go back to our backpack example a few sections ago. You may really want that backpack because it keeps your \"stuff\" organized and it's lightweight (the benefits), but if the cost is too high, either in terms of the monetary cost or the time you'd have to spend going to the store to buy it, that backpack won't have value for you. No sale!"
+    },
+    {
+     "id": "E8",
+     "text": "Customers have myriad buying options and alternatives today. Given that, how can a company attract and-even more importantly-retain its customers? The answer is relatively simple: you give them value for their money. By definition, customer value is the ratio between the perceived benefits and costs incurred by the customer in acquiring your products or services."
+    }
+   ]
+  },
+  {
+   "concept": "customer relationship management (CRM)",
+   "evidence": [
+    {
+     "id": "E1",
+     "text": "1 . Customer relationship management is accomplished by all of the following EXCEPT ________."
+    },
+    {
+     "id": "E2",
+     "text": "There are a number of CRM software systems available in the marketplace, and most accomplish the same thing. They basically track and work with data about customers. For example, they link and analyze customer contact information. They store and track contact with company representatives, such as phone calls, emails,"
+    },
+    {
+     "id": "E3",
+     "text": "The goal of successful customer relationship management (CRM) is creating high customer equity-the potential profits a company earns from its current and potential customers. It's a relatively simple concept: increasing customer loyalty results in higher customer equity."
+    },
+    {
+     "id": "E4",
+     "text": "In the final analysis, companies want to accomplish two things: improve customer service relationships and improve customer retention. It is typically easier and less expensive to retain a loyal customer than acquire a new one. One way to accomplish that is through customer relationship management (CRM)-the means through which companies track, manage, and analyze customer interactions. 45"
+    },
+    {
+     "id": "E5",
+     "text": "Managing Customer Loyalty Programs. CRM software can assist you in identifying prospective loyalty"
+    },
+    {
+     "id": "E6",
+     "text": "4 . Which type of customer relationship management (CRM) system would pool data from outside companies and organizations in order to create even better experiences for their customers?"
+    },
+    {
+     "id": "E7",
+     "text": "There are many types of CRM software; however, most CRM software focuses primarily on one of the following major categories:"
+    },
+    {
+     "id": "E8",
+     "text": "Enhanced Customer Communications. CRM software can be programmed to automatically send thank you notes to customers, send newsletters regarding new products, and send customer satisfaction surveys or polls so that you can glean more insight into your customers' levels of satisfaction with your product or service. 51"
+    }
+   ]
+  }
+ ],
+ "extraction_heading_expansion": {
+  "qwen3:4b": {
+   "claims": 74,
+   "heading_only_citations": 0,
+   "support_with_heading_expansion": 0.959
+  },
+  "qwen3:8b": {
+   "claims": 100,
+   "heading_only_citations": 13,
+   "support_with_heading_expansion": 0.89
+  }
+ }
+}

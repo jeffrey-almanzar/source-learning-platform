@@ -1,0 +1,149 @@
+{
+ "doc": "principles-of-marketing",
+ "pdf": "../../../fixtures/golden/principles-of-marketing.pdf",
+ "page_index": 92,
+ "page_types": [
+  "table",
+  "equation_image",
+  "running_header"
+ ],
+ "regions": [
+  {
+   "label": "furniture",
+   "lines": [
+    "L49"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L0-L7"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L8"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L9"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L10-L11"
+   ]
+  },
+  {
+   "label": "table",
+   "lines": [
+    "L12-L35"
+   ],
+   "rows": [
+    [
+     "Person",
+     "Annual Profit Per Customer",
+     "Average Number of Years Retained",
+     "Customer Acquisition Cost"
+    ],
+    [
+     "Millennial parents",
+     "$10,000",
+     "12",
+     "$750"
+    ],
+    [
+     "Millennial singles",
+     "$18,000",
+     "12",
+     "$750"
+    ],
+    [
+     "Working moms",
+     "$22,000",
+     "8",
+     "$1,200"
+    ],
+    [
+     "Gen Z emerging professionals",
+     "$34,000",
+     "2",
+     "$1,600"
+    ]
+   ]
+  },
+  {
+   "label": "caption",
+   "lines": [
+    "L36"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L37"
+   ],
+   "level": 4
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L38"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L39"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L40"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L41"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L42-L43"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L44"
+   ],
+   "level": 4
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L45"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L46-L47"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L48"
+   ],
+   "level": 4
+  }
+ ]
+}

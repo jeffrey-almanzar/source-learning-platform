@@ -1,0 +1,61 @@
+{
+ "dpi": 300,
+ "rows": [
+  {
+   "engine": "internet-archive-text-layer",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan",
+   "accuracy": 0.944,
+   "seconds": null
+  },
+  {
+   "engine": "qwen3-vl-4b",
+   "doc": "principles-of-advertising-1920",
+   "page": 50,
+   "group": "scan",
+   "accuracy": 0.0,
+   "seconds": 199.23
+  },
+  {
+   "engine": "internet-archive-text-layer",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan",
+   "accuracy": 0.991,
+   "seconds": null
+  },
+  {
+   "engine": "qwen3-vl-4b",
+   "doc": "principles-of-advertising-1920",
+   "page": 150,
+   "group": "scan",
+   "accuracy": 0.0,
+   "seconds": 199.75
+  },
+  {
+   "engine": "internet-archive-text-layer",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan",
+   "accuracy": 0.955,
+   "seconds": null
+  },
+  {
+   "engine": "qwen3-vl-4b",
+   "doc": "principles-of-advertising-1920",
+   "page": 266,
+   "group": "scan",
+   "accuracy": 0.0,
+   "seconds": 200.85
+  },
+  {
+   "engine": "qwen3-vl-4b",
+   "doc": "private-book-1",
+   "page": 81,
+   "group": "handwriting",
+   "accuracy": 0.0,
+   "seconds": 207.04
+  }
+ ]
+}

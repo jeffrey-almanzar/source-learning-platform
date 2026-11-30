@@ -1,0 +1,100 @@
+{
+  "doc": "principles-of-marketing",
+  "page_index": 135,
+  "page_types": [
+    "table",
+    "list",
+    "running_header",
+    "running_footer"
+  ],
+  "regions": [
+    {
+      "label": "furniture",
+      "text": "122     3 • Building Your Personal Brand"
+    },
+    {
+      "label": "list_item",
+      "text": "or disagree with this study’s conclusions about generational buying behavior."
+    },
+    {
+      "label": "list_item",
+      "text": "2 . One way consumers evaluate alternatives is by identifying the “bundle of attributes” of a product or service. Assume that you’re in the market for a new smartphone. What would that bundle of attributes look like? In other words, what attributes do you consider important, and how would you rank the importance of these features on a scale of 1 to 5, with 5 being the attribute of greatest importance and 1 being the attribute of lowest importance? Some attributes are already listed, but you can add your own attributes as well. Complete Table 3.2 with your rankings."
+    },
+    {
+      "label": "table",
+      "text": "Attributes Considered Importance of Attribute Storage Battery Life Processing Price Ease of Use Durability Camera Quality",
+      "rows": [
+        [
+          "Attributes Considered",
+          "Importance of Attribute"
+        ],
+        [
+          "Storage",
+          ""
+        ],
+        [
+          "Battery Life",
+          ""
+        ],
+        [
+          "Processing",
+          ""
+        ],
+        [
+          "Price",
+          ""
+        ],
+        [
+          "Ease of Use",
+          ""
+        ],
+        [
+          "Durability",
+          ""
+        ],
+        [
+          "Camera Quality",
+          ""
+        ]
+      ]
+    },
+    {
+      "label": "caption",
+      "text": "Table 3.2 The Bundle of Attributes"
+    },
+    {
+      "label": "list_item",
+      "text": "3 . Delve into McDonald’s, a company mentioned at the beginning of this chapter. Does McDonald’s have an environmental sustainability statement? If so, list evidence showing how McDonald’s carries out this policy."
+    },
+    {
+      "label": "heading",
+      "text": "Building Your Personal Brand",
+      "level": 2
+    },
+    {
+      "label": "body",
+      "text": "Knowing yourself well is essential to helping you identify your personal brand. How would you characterize your personal brand right now? Is it what you want it to be?"
+    },
+    {
+      "label": "body",
+      "text": "There are numerous free tools to help you gain self-awareness. The Careers in Marketing section earlier in this chapter lists numerous resources that you could try. Or you can try this short personality assessment (https://openstax.org/r/humanmetrics) that is similar to the Myers-Briggs Type Indicator. After you complete the assessment, your personality information will be revealed. You’ll learn if you’re extroverted or introverted, thinking or feeling, sensing or intuitive, and judging or perceiving. The results are shown as a four-letter acronym (for example, ENFP or ISTJ), and there are 16 possibilities that could arise."
+    },
+    {
+      "label": "body",
+      "text": "Is the outcome a surprise to you, or is it as expected? Does it help explain some of your friendships, how you approach your studies, or the feelings you have? Keep your personality type in mind as you gain better understanding of yourself and others, and especially as you begin to develop and express your personal brand."
+    },
+    {
+      "label": "heading",
+      "text": "What Do Marketers Do?",
+      "level": 2
+    },
+    {
+      "label": "body",
+      "text": "Have you ever wondered where analysts gather consumer behavior data and how they make sense of it? One way to find out is to ask someone who currently does this job. Using LinkedIn, conduct a search for data analysts in your geographic area and invite one or more to connect with you through the LinkedIn platform."
+    },
+    {
+      "label": "furniture",
+      "text": "Access for free at openstax.org"
+    }
+  ]
+}

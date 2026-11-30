@@ -1,0 +1,53 @@
+{
+  "doc": "principles-of-advertising-1920",
+  "page_index": 150,
+  "page_types": [
+    "scanned",
+    "running_header",
+    "page_number",
+    "list",
+    "quote"
+  ],
+  "regions": [
+    {
+      "label": "furniture",
+      "text": "PRINCIPLES OF ADVERTISING COPY"
+    },
+    {
+      "label": "furniture",
+      "text": "137"
+    },
+    {
+      "label": "body",
+      "text": "Coherence is further aided by keeping one point of view and one form of construction. The mind works according to habit and after it has moved once or twice in a certain groove, it moves more easily in that groove than in some other. A question followed by another question is more coherent than a question followed by an assertion. It is for the sake of coherence that we find so many advertisements that contain only a string of “becauses.” Too many sentences and paragraphs of the same construction become monotonous and therefore ineffective; three or four can be safely used."
+    },
+    {
+      "label": "body",
+      "text": "So great similarity of construction is not essential. It is advisable, however, to keep the same subject throughout. If “you” (the reader) is the subject at the start, “you” should remain the subject until the end. Similarly an advertisement that begins in the first person should keep the first person until there is some logical reason for a change."
+    },
+    {
+      "label": "body",
+      "text": "The final aid to coherence is the use of good connectives. Even when ideas are arranged in logical order and constructed similarly, there is need of connectives to bridge the small gaps between them. These connectives are of four kinds:"
+    },
+    {
+      "label": "list_item",
+      "text": "1. Numerical; as first, second, etc. This type is sometimes useful, but has a mechanical effect and deadens interest."
+    },
+    {
+      "label": "list_item",
+      "text": "2. Conjunctives; as and, but, however, nevertheless, etc. These are most commonly used. The looser conjunctions, and and but, should be avoided as far as possible and more exact connectives employed in their stead."
+    },
+    {
+      "label": "list_item",
+      "text": "3. Demonstratives; as this and that."
+    },
+    {
+      "label": "list_item",
+      "text": "4. Repetitions of words. This last method should be more widely used. It is least mechanical and most emphatic. The following example illustrates its effectiveness:"
+    },
+    {
+      "label": "quote",
+      "text": "The story of every child is a story of growth and change— A change too gradual and subtle for even the watchful eye of a mother to detect, or for memory to recall."
+    }
+  ]
+}

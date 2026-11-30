@@ -1,0 +1,161 @@
+{
+ "doc": "principles-of-marketing",
+ "pdf": "../../../fixtures/golden/principles-of-marketing.pdf",
+ "page_index": 40,
+ "page_types": [
+  "section_start",
+  "list",
+  "figure_caption",
+  "running_header"
+ ],
+ "regions": [
+  {
+   "label": "furniture",
+   "lines": [
+    "L28"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L0"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L1"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L2"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L3"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L4"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L5-L7"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L8"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L9"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L10"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L11"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L12"
+   ],
+   "level": 2
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L13"
+   ],
+   "level": 3
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L14"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L15"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L16"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L17"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L18"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L19"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L20"
+   ],
+   "level": 3
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L21-L24"
+   ]
+  },
+  {
+   "label": "caption",
+   "lines": [
+    "L25"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L26"
+   ],
+   "level": 3
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L27"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+# Shared by the jobs that need the real data stores. CI-only values, not secrets.
+env:
+  MIGRATION_DATABASE_URL: postgres://lp:lp_ci@localhost:5432/lp
+  API_DATABASE_URL: postgres://lp_api:lp_api_ci@localhost:5432/lp
+  AI_DATABASE_URL: postgres://lp_ai:lp_ai_ci@localhost:5432/lp
+  REDIS_URL: redis://localhost:6379
+  S3_ENDPOINT: http://localhost:8333
+  S3_REGION: us-east-1
+  S3_BUCKET: lp-sources
+  S3_ACCESS_KEY_ID: ci_access
+  S3_SECRET_ACCESS_KEY: ci_secret_value
+  S3_FORCE_PATH_STYLE: 'true'
+  AI_API_URL: http://localhost:8000
+  AI_SERVICE_TOKEN: ci-service-token-not-secret
+  CORS_ALLOWED_ORIGINS: http://localhost:4010
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      api: ${{ steps.filter.outputs.api }}
+      web: ${{ steps.filter.outputs.web }}
+      ai: ${{ steps.filter.outputs.ai }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          filters: |
+            api: ['apps/api/**', 'packages/contracts/**', 'pnpm-lock.yaml', '.github/workflows/ci.yml']
+            web: ['apps/web/**', 'pnpm-lock.yaml', '.github/workflows/ci.yml']
+            ai:  ['services/ai/**', 'packages/contracts/**', 'apps/api/drizzle/**', '.github/workflows/ci.yml']
+
+  api:
+    needs: changes
+    if: needs.changes.outputs.api == 'true'
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: lp, POSTGRES_PASSWORD: lp_ci, POSTGRES_DB: lp }
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U lp" --health-interval 5s --health-timeout 3s --health-retries 20
+      redis:
+        image: redis:7.4-alpine
+        ports: ['6379:6379']
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 5s --health-timeout 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - uses: ./.github/actions/storage
+      - run: pnpm --filter @lp/api lint
+      - run: pnpm --filter @lp/api typecheck
+      - run: pnpm --filter @lp/api test
+      - run: pnpm --filter @lp/api build
+      - run: pnpm --filter @lp/api db:migrate
+      - run: pnpm --filter @lp/api test:integration
+
+  web:
+    needs: changes
+    if: needs.changes.outputs.web == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @lp/web test
+      - run: pnpm --filter @lp/web build
+      - run: pnpm --filter @lp/web typecheck
+
+  ai:
+    needs: changes
+    if: needs.changes.outputs.ai == 'true'
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: lp, POSTGRES_PASSWORD: lp_ci, POSTGRES_DB: lp }
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U lp" --health-interval 5s --health-timeout 3s --health-retries 20
+      redis:
+        image: redis:7.4-alpine
+        ports: ['6379:6379']
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 5s --health-timeout 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: { enable-cache: true }
+      # Node is needed for the schema migrations (owned by the API, ADR-027) and the contracts check.
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: uv sync --frozen
+        working-directory: services/ai
+      - run: pnpm --filter @lp/contracts check
+      - uses: ./.github/actions/storage
+      - run: pnpm --filter @lp/api build && pnpm --filter @lp/api db:migrate
+      - working-directory: services/ai
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run mypy
+          uv run pytest
+          # Ollama-backed tests run locally only (no inference server in CI).
+          uv run pytest -m "integration and not ollama"
+      - name: Build CPU image
+        working-directory: services/ai
+        run: docker build -t lp-ai:ci .
+
+  # The Playwright happy path (stubbed AI backend) returns with the learning UI in Phase 6.

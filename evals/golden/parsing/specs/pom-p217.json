@@ -1,0 +1,106 @@
+{
+ "doc": "principles-of-marketing",
+ "pdf": "../../../fixtures/golden/principles-of-marketing.pdf",
+ "page_index": 217,
+ "page_types": [
+  "table",
+  "multi_column_table",
+  "running_header",
+  "running_footer"
+ ],
+ "regions": [
+  {
+   "label": "furniture",
+   "lines": [
+    "L53"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L0-L4"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L5-L8"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L9"
+   ],
+   "level": 3
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L10-L14"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L15-L18"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L19-L25"
+   ]
+  },
+  {
+   "label": "table",
+   "lines": [
+    "L26",
+    "L27",
+    "L28",
+    "L29",
+    "L30-L34",
+    "L35-L38",
+    "L39",
+    "L40",
+    "L41-L44",
+    "L45-L47"
+   ],
+   "rows": [
+    [
+     "",
+     "Strengths",
+     "Weaknesses"
+    ],
+    [
+     "Primary Data",
+     "\u2022 Can be structured to be exactly what is needed \u2022 Under complete control of researchers \u2022 Timely, current data",
+     "\u2022 Expensive to implement \u2022 Takes time to compile \u2022 May not be generalizable beyond specific research question"
+    ],
+    [
+     "Secondary Data",
+     "\u2022 Generally inexpensive or free \u2022 Can be accessed quickly \u2022 Available through a variety of sources",
+     "\u2022 May not match required parameters \u2022 Can be outdated \u2022 Same data accessible by competitors"
+    ]
+   ]
+  },
+  {
+   "label": "caption",
+   "lines": [
+    "L48"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L49-L52"
+   ]
+  },
+  {
+   "label": "furniture",
+   "lines": [
+    "L54"
+   ]
+  }
+ ]
+}

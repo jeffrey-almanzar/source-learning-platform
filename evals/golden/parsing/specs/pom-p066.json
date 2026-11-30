@@ -1,0 +1,76 @@
+{
+ "doc": "principles-of-marketing",
+ "pdf": "../../../fixtures/golden/principles-of-marketing.pdf",
+ "page_index": 66,
+ "page_types": [
+  "sidebar",
+  "list",
+  "footnote_marker",
+  "running_header"
+ ],
+ "regions": [
+  {
+   "label": "furniture",
+   "lines": [
+    "L39"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L0-L1"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L2-L7"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L8-L14"
+   ]
+  },
+  {
+   "label": "list_item",
+   "lines": [
+    "L15-L18"
+   ]
+  },
+  {
+   "label": "sidebar",
+   "lines": [
+    "L37",
+    "L19-L21"
+   ]
+  },
+  {
+   "label": "heading",
+   "lines": [
+    "L22"
+   ],
+   "level": 3
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L23-L27"
+   ]
+  },
+  {
+   "label": "body",
+   "lines": [
+    "L28-L33"
+   ]
+  },
+  {
+   "label": "sidebar",
+   "lines": [
+    "L38",
+    "L34-L36"
+   ]
+  }
+ ]
+}
