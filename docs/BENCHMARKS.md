@@ -163,3 +163,18 @@ The lessons are short (~400–500 tokens) and plausible but thin: check question
 | **Both at once**                  |           **5%** | **11.9 GB** | Docling 2.3× slower (8.6 s vs 3.8 s)          |
 
 Running a layout model and the 8B model together pushes the machine into swap and slows both. The `ml` queue's concurrency of 1 (one model in memory at a time, ARCHITECTURE §6.2) is necessary, not just tidy. The Docker containers use about 0.3 GB, but Docker Desktop's VM is allowed 8 GB; lowering that limit to 4 GB in Docker Desktop's settings would give the models more headroom.
+
+---
+
+## Phase 2: ingesting whole books
+
+**Reproduce:** `make upload FILE=book.pdf SPACE=<id>` with `make up` and `make ai` running; placement check with `cd services/ai && uv run python scripts/check_citations.py <sourceId>`. Full numbers and method: [phases/PHASE_2_INGESTION.md](phases/PHASE_2_INGESTION.md).
+
+| Book                               | Pages |                                  Parse | Embed | Blocks | Box check (50 sampled)                                                       |
+| ---------------------------------- | ----: | -------------------------------------: | ----: | -----: | ---------------------------------------------------------------------------- |
+| Your book                          |   138 |                                  ~60 s |  24 s |  1,416 | 48/50 (both misses: correct boxes)                                           |
+| _Principles of Marketing_          |   707 | ~0.28 s/page (resumed after `kill -9`) | 134 s | 11,120 | 50/50                                                                        |
+| _Entrepreneurship_                 |   631 |                    226 s (0.36 s/page) | 144 s |  7,296 | 50/50                                                                        |
+| _Principles of Advertising_ (scan) |   398 |                    350 s (0.88 s/page) |  47 s |  2,978 | 43/49 (misses: correct boxes; comparison text missing or garbled image text) |
+
+A 400–700-page book takes 6–7 minutes from upload to ready on the M1 Pro.
