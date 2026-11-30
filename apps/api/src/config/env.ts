@@ -41,7 +41,31 @@ export const envSchema = z.object({
     ),
   /** Express `trust proxy`: which hops may set X-Forwarded-For (the web app's rewrites, a load balancer). */
   TRUST_PROXY: z.string().default('loopback, linklocal, uniquelocal'),
-  // Uploads, queue, reconciler and auth settings arrive with the phases that use them (ROADMAP).
+  /** Largest file a user may upload (default 1 GiB: a 600-page scanned book is ~300 MB). */
+  MAX_UPLOAD_BYTES: z.coerce
+    .number()
+    .int()
+    .positive()
+    .default(1024 ** 3),
+  UPLOAD_SESSION_TTL_HOURS: z.coerce.number().int().positive().default(24),
+  /** Short-lived GET URLs for the PDF viewer (ADR-028). */
+  VIEWER_URL_TTL_SECONDS: z.coerce.number().int().min(60).max(3600).default(900),
+
+  /** BullMQ key prefix. Tests use their own so a running local worker never consumes test jobs. */
+  QUEUE_PREFIX: z
+    .string()
+    .regex(/^[a-z0-9-]+$/)
+    .default('bull'),
+  RECONCILER_INTERVAL_MS: z.coerce.number().int().min(1000).default(60_000),
+  /** A running stage with no heartbeat for this long, and no live BullMQ job, is declared lost. */
+  STAGE_HEARTBEAT_TIMEOUT_MS: z.coerce
+    .number()
+    .int()
+    .min(1000)
+    .default(5 * 60_000),
+
+  /** Until real auth (Phase 6, ADR-026) every request acts as this seeded user; refused in production. */
+  DEV_USER_ID: z.uuid().default('00000000-0000-7000-8000-000000000001'),
 });
 
 export type Env = z.infer<typeof envSchema>;

@@ -8,109 +8,94 @@ export type PipelineStage = {
   readonly backoffMs: number;
 };
 
-export const PIPELINE_VERSION = "2026.11.1";
+export const PIPELINE_VERSION = '2026.11.2';
 
 /** Ordered stages per job type. */
 export const PIPELINES: Readonly<Record<JobType, readonly PipelineStage[]>> = {
-  'source': [
+  source: [
     {
-      'name': 'probe',
-      'queue': 'lp-io',
-      'attempts': 3,
-      'backoffMs': 2000
+      name: 'probe',
+      queue: 'lp-io',
+      attempts: 3,
+      backoffMs: 2000,
     },
     {
-      'name': 'parse',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 15000
+      name: 'parse',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 15000,
     },
     {
-      'name': 'segment',
-      'queue': 'lp-io',
-      'attempts': 3,
-      'backoffMs': 2000
+      name: 'segment',
+      queue: 'lp-io',
+      attempts: 3,
+      backoffMs: 2000,
     },
     {
-      'name': 'embed',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 15000
+      name: 'embed',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 15000,
     },
     {
-      'name': 'extract',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
+      name: 'finalize_source',
+      queue: 'lp-io',
+      attempts: 5,
+      backoffMs: 2000,
     },
-    {
-      'name': 'merge_in_book',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
-    },
-    {
-      'name': 'finalize_source',
-      'queue': 'lp-io',
-      'attempts': 5,
-      'backoffMs': 2000
-    }
   ],
-  'curriculum': [
+  curriculum: [
     {
-      'name': 'align',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
+      name: 'align',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 30000,
     },
     {
-      'name': 'relate',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
+      name: 'relate',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 30000,
     },
     {
-      'name': 'plan',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
+      name: 'plan',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 30000,
     },
     {
-      'name': 'synthesize_selected',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
+      name: 'synthesize_selected',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 30000,
     },
     {
-      'name': 'write_first_module',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
+      name: 'write_first_module',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 30000,
     },
     {
-      'name': 'publish',
-      'queue': 'lp-io',
-      'attempts': 5,
-      'backoffMs': 2000
-    }
+      name: 'publish',
+      queue: 'lp-io',
+      attempts: 5,
+      backoffMs: 2000,
+    },
   ],
-  'lesson': [
+  lesson: [
     {
-      'name': 'write_lesson',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
+      name: 'write_lesson',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 30000,
     },
     {
-      'name': 'generate_practice',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
-    }
-  ]
+      name: 'generate_practice',
+      queue: 'lp-ml',
+      attempts: 3,
+      backoffMs: 30000,
+    },
+  ],
 } as const;
 
-export const PIPELINE_QUEUES: readonly string[] = [
-  'lp-io',
-  'lp-ml'
-];
+export const PIPELINE_QUEUES: readonly string[] = ['lp-io', 'lp-ml'];

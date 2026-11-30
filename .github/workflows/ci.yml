@@ -17,6 +17,7 @@ env:
   MIGRATION_DATABASE_URL: postgres://lp:lp_ci@localhost:5432/lp
   API_DATABASE_URL: postgres://lp_api:lp_api_ci@localhost:5432/lp
   AI_DATABASE_URL: postgres://lp_ai:lp_ai_ci@localhost:5432/lp
+  SEED_DEV_USER: 'true'
   REDIS_URL: redis://localhost:6379
   S3_ENDPOINT: http://localhost:8333
   S3_REGION: us-east-1
