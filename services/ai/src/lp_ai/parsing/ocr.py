@@ -29,8 +29,9 @@ class RapidOcrFallback:
         scale = 72 / DPI
         lines = []
         for text, score, box in zip(out.txts, out.scores, out.boxes, strict=True):
-            xs = [p[0] * scale for p in box]
-            ys = [p[1] * scale for p in box]
+            # RapidOCR returns NumPy values; plain floats keep checkpoints JSON-serialisable.
+            xs = [float(p[0]) * scale for p in box]
+            ys = [float(p[1]) * scale for p in box]
             lines.append((min(ys), max(ys), min(xs), max(xs), str(text), float(score)))
         lines.sort()
         items: list[RawItem] = []

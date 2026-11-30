@@ -3,6 +3,7 @@ Runs before any parser so bad inputs fail fast with a clear error (ARCHITECTURE 
 
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Any
 
 import pypdfium2 as pdfium
 
@@ -75,6 +76,29 @@ def inspect_pdf(path: Path) -> PdfFacts:
         return PdfFacts(page_count=len(pdf), pages=pages, outline=outline, metadata=metadata)
     finally:
         pdf.close()
+
+
+def boxes_without_text_layer(
+    path: Path, boxes: list[tuple[int, float, float, float, float]]
+) -> set[int]:
+    """Indexes of boxes (page, x0, y0, x1, y1; top-left origin) with no text-layer characters
+    inside: their text came from OCR of an image, even on a page that has a text layer."""
+    pdf = open_pdf(path)
+    empty: set[int] = set()
+    try:
+        pages: dict[int, tuple[Any, float]] = {}
+        for i, (page_no, x0, y0, x1, y1) in enumerate(boxes):
+            if page_no not in pages:
+                page = pdf[page_no]
+                pages[page_no] = (page.get_textpage(), page.get_height())
+            text, height = pages[page_no]
+            if not text.get_text_bounded(x0, height - y1, x1, height - y0).strip():
+                empty.add(i)
+        for text, _h in pages.values():
+            text.close()
+    finally:
+        pdf.close()
+    return empty
 
 
 def render_page(path: Path, index: int, dpi: int = 300):  # type: ignore[no-untyped-def]

@@ -134,6 +134,39 @@ async def test_parse_resumes_from_batch_checkpoints(tmp_path: Path) -> None:
     assert [b.text for b in second.blocks] == [b.text for b in first.blocks]
 
 
+async def test_image_only_page_is_read_by_ocr(tmp_path: Path) -> None:
+    """A page with no text layer (a scan, a photo of notes) still yields cited text (ADR-011)."""
+    import pypdfium2 as pdfium
+
+    from lp_ai.parsing.docling_parser import DoclingParser
+    from lp_ai.parsing.ocr import RapidOcrFallback
+
+    image = (
+        pdfium.PdfDocument(FIXTURES / "pom-strategic-planning-3p.pdf")[1]
+        .render(scale=200 / 72)
+        .to_pil()
+        .convert("RGB")
+    )
+    pdf = tmp_path / "scan.pdf"
+    image.save(pdf, resolution=200)
+    facts = inspect_pdf(pdf)
+    assert facts.text_layer_pages == 0
+    result = await parse_book(
+        pdf,
+        facts,
+        parser_factory=DoclingParser,
+        ocr_factory=RapidOcrFallback,
+        checkpoint_dir=tmp_path / "ck",
+    )
+    text = " ".join(b.text for b in result.blocks)
+    assert "Objectives and Goals" in text
+    assert all(b.ocr for b in result.blocks)
+    # The fallback engine on its own, too: plain floats, boxes on the page.
+    items = RapidOcrFallback().page_items(pdf, 0)
+    assert items and all(isinstance(i.bbox.x0, float) for i in items if i.bbox)
+    json.dumps([i.bbox.as_json() for i in items if i.bbox])
+
+
 @pytest.mark.ollama
 async def test_end_to_end_with_real_embeddings(harness: Harness) -> None:
     source_id, job_id = harness.new_source(BOOK)

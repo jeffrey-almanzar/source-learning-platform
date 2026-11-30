@@ -7,7 +7,7 @@ OLLAMA_MODELS := qwen3:4b qwen3:8b qwen3-embedding:0.6b qwen3-vl:4b
 
 .DEFAULT_GOAL := help
 .PHONY: help setup env infra up down reset ps logs migrate api ai ai-api ai-worker web models obs \
-        contracts test test-integration lint typecheck check spike-queue
+        contracts test test-integration lint typecheck check spike-queue upload parse
 
 help: ## Show available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-18s\033[0m %s\n", $$1, $$2}'
@@ -91,6 +91,12 @@ typecheck: ## Static type checks
 
 check: lint typecheck test ## Everything CI runs without services
 	pnpm --filter @lp/contracts check
+
+upload: ## Upload a PDF and follow processing: make upload FILE=book.pdf [SPACE=id | SPACE_TITLE="Marketing"]
+	cd apps/api && node scripts/upload.ts $(abspath $(FILE)) $(if $(SPACE),--space $(SPACE)) $(if $(SPACE_TITLE),--space-title "$(SPACE_TITLE)")
+
+parse: ## Parse a local PDF without the stack and print a summary: make parse FILE=book.pdf
+	cd services/ai && uv run python scripts/parse_file.py $(abspath $(FILE))
 
 spike-queue: ## Cross-language queue scenarios, re-run after porting (needs `make infra` + `WORKER_QUEUES=lp-spike make ai-worker`)
 	cd apps/api && node --env-file=../../.env scripts/spikes/queue-producer.ts

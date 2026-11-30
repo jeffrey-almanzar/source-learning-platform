@@ -96,7 +96,9 @@ async def mark_running(conn: AsyncConnection[Any], job_id: UUID, stage: str) -> 
             """
             UPDATE processing_stages
                SET status = 'running', attempt = attempt + 1, progress = 0,
-                   started_at = COALESCE(started_at, now()), heartbeat_at = now(),
+                   -- A new run (manual retry resets attempt to 0) starts its own clock.
+                   started_at = CASE WHEN attempt = 0 THEN now() ELSE COALESCE(started_at, now()) END,
+                   heartbeat_at = now(),
                    error_code = NULL, error_message = NULL
              WHERE job_id = %s AND stage = %s AND status IN ('pending', 'running')
             RETURNING attempt

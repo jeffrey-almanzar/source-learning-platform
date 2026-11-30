@@ -15,7 +15,7 @@ from pathlib import Path
 from lp_ai.parsing import normalize as norm
 from lp_ai.parsing.docling_parser import DocumentParser
 from lp_ai.parsing.ocr import RapidOcrFallback
-from lp_ai.parsing.pdf import PdfFacts
+from lp_ai.parsing.pdf import PdfFacts, boxes_without_text_layer
 from lp_ai.parsing.types import BBox, PageInfo, ParseResult, RawItem
 from lp_ai.pipeline.errors import NO_TEXT, PipelineError
 from lp_ai.worker.blocking import run_blocking
@@ -89,8 +89,21 @@ async def parse_book(
                 checkpoint()
         items.sort(key=lambda i: (i.page,))  # stable: keeps reading order within a page
 
-    # Text from pages without a text layer came from OCR (Docling's, or the fallback above).
+    # Text from pages without a text layer came from OCR (Docling's, or the fallback above), and
+    # so did text inside images on normal pages (a title drawn as a picture): no text-layer
+    # characters under its box. Citations from OCR text are marked as such (ADR-011).
     scanned = {p.index for p in facts.pages if not p.has_text_layer}
+    candidates = [
+        i for i in items if i.page not in scanned and i.bbox and i.text.strip() and not i.ocr
+    ]
+    image_text = await run_blocking(
+        boxes_without_text_layer,
+        pdf,
+        [(i.page, i.bbox.x0, i.bbox.y0, i.bbox.x1, i.bbox.y1) for i in candidates if i.bbox],
+    )
+    for n, item in enumerate(candidates):
+        if n in image_text:
+            item.ocr = True
     for item in items:
         if item.page in scanned:
             item.ocr = True
