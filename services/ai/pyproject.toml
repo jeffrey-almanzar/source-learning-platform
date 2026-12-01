@@ -26,6 +26,8 @@ dependencies = [
     "rapidocr>=3.10",
     "redis>=8.1.0",
     "structlog>=26.1.0",
+    "torch>=2.15",
+    "torchvision>=0.29.2",
     "uvicorn[standard]>=0.54.0",
 ]
 
@@ -46,6 +48,18 @@ dev = [
     "pytest-asyncio>=1.5.0",
     "ruff>=0.17.6",
 ]
+# Linux (CI, the CPU image) uses PyTorch's CPU wheels: the default Linux wheels pull ~15 CUDA
+# packages (several GB). macOS wheels come from PyPI as before (Metal). A CUDA image is a
+# separate build when a GPU host is used (ADR-004).
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
 [tool.uv]
 default-groups = ["dev"]
 
