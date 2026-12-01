@@ -17,6 +17,7 @@ env:
   MIGRATION_DATABASE_URL: postgres://lp:lp_ci@localhost:5432/lp
   API_DATABASE_URL: postgres://lp_api:lp_api_ci@localhost:5432/lp
   AI_DATABASE_URL: postgres://lp_ai:lp_ai_ci@localhost:5432/lp
+  SEED_DEV_USER: 'true'
   REDIS_URL: redis://localhost:6379
   S3_ENDPOINT: http://localhost:8333
   S3_REGION: us-east-1
@@ -116,6 +117,13 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: uv sync --frozen
         working-directory: services/ai
+      # Docling and RapidOCR download their layout and OCR models on first use.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            services/ai/.venv/lib/python3.12/site-packages/rapidocr/models
+          key: parse-models-${{ hashFiles('services/ai/uv.lock') }}
       - run: pnpm --filter @lp/contracts check
       - uses: ./.github/actions/storage
       - run: pnpm --filter @lp/api build && pnpm --filter @lp/api db:migrate

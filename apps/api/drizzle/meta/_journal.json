@@ -8,6 +8,20 @@
       "when": 1795974000000,
       "tag": "0000_extensions_and_roles",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796003835866,
+      "tag": "0001_sources_and_parsing",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796003853650,
+      "tag": "0002_ownership_grants",
+      "breakpoints": true
     }
   ]
 }

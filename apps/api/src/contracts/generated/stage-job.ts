@@ -6,8 +6,6 @@ export type StageName =
   | 'parse'
   | 'segment'
   | 'embed'
-  | 'extract'
-  | 'merge_in_book'
   | 'finalize_source'
   | 'align'
   | 'relate'
@@ -46,4 +44,8 @@ export interface StageJobPayload {
    * W3C trace context, so one trace spans API -> queue -> every stage.
    */
   traceparent?: string;
+  /**
+   * BullMQ priority (1 = highest). Lesson jobs a learner opens jump the queue (ADR-017).
+   */
+  priority?: number;
 }

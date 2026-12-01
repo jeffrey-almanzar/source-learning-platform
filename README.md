@@ -15,7 +15,7 @@ Everything runs locally on a 16 GB MacBook Pro (M1 Pro) with models served by Ol
 
 It's also a portfolio project for backend and AI engineering. It reuses the architecture and patterns of the [Video Intelligence Platform](https://github.com/jeffrey-almanzar/video-Intelligence-platform), and adds the hard new part: merging several 400k-token books into one grounded curriculum with small local models.
 
-> **Status: Phase 1 (foundation and spikes).** The skeleton runs end to end (API, AI service, data stores, health checks, CI config); the parser, model and OCR spikes are next. See the [roadmap](docs/ROADMAP.md).
+> **Status: Phase 2 done (ingestion and parsing).** Books upload, parse into citable blocks with page boxes, and get embedded for search; Phase 3 (extracting concepts and claims) is next. See the [roadmap](docs/ROADMAP.md).
 
 ---
 
@@ -99,7 +99,7 @@ make ai          # Python ai-api + ai-worker, native on the host (Metal access)
 make web         # placeholder page on http://localhost:4010 showing system status
 ```
 
-`make check` runs lint, type checks and unit tests (what CI runs); `make help` lists every command. Host ports are offset from the Video Intelligence Platform's (API 3010, AI 8010, web 4010, Postgres 5433, Redis 6380, S3 8334), so both stacks can run side by side.
+Then `make upload FILE=book.pdf SPACE_TITLE="Marketing"` uploads a PDF and follows its processing, and http://localhost:4010/dev/viewer/<sourceId> shows its pages with the stored block boxes. `make check` runs lint, type checks and unit tests (what CI runs); `make help` lists every command. Host ports are offset from the Video Intelligence Platform's (API 3010, AI 8010, web 4010, Postgres 5433, Redis 6380, S3 8334), so both stacks can run side by side.
 
 ---
 

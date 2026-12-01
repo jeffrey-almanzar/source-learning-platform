@@ -69,6 +69,8 @@ services:
       # Only the user/password parts are used: they define the service login roles (ADR-003).
       API_DATABASE_URL: ${API_DATABASE_URL:?}
       AI_DATABASE_URL: ${AI_DATABASE_URL:?}
+      SEED_DEV_USER: ${SEED_DEV_USER:-false}
+      DEV_USER_ID: ${DEV_USER_ID:-00000000-0000-7000-8000-000000000001}
     depends_on:
       postgres: { condition: service_healthy }
     restart: 'no'

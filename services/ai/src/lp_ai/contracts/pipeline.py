@@ -10,7 +10,7 @@ class PipelineStage:
     backoff_ms: int
 
 
-PIPELINE_VERSION = "2026.11.1"
+PIPELINE_VERSION = "2026.11.2"
 
 # Ordered stages per job type.
 PIPELINES: dict[str, tuple[PipelineStage, ...]] = {
@@ -19,8 +19,6 @@ PIPELINES: dict[str, tuple[PipelineStage, ...]] = {
         PipelineStage(name="parse", queue="lp-ml", attempts=3, backoff_ms=15000),
         PipelineStage(name="segment", queue="lp-io", attempts=3, backoff_ms=2000),
         PipelineStage(name="embed", queue="lp-ml", attempts=3, backoff_ms=15000),
-        PipelineStage(name="extract", queue="lp-ml", attempts=3, backoff_ms=30000),
-        PipelineStage(name="merge_in_book", queue="lp-ml", attempts=3, backoff_ms=30000),
         PipelineStage(name="finalize_source", queue="lp-io", attempts=5, backoff_ms=2000),
     ),
     "curriculum": (

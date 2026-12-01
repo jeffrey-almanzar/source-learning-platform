@@ -23,8 +23,6 @@ export interface ProgressEvent {
     | 'parse'
     | 'segment'
     | 'embed'
-    | 'extract'
-    | 'merge_in_book'
     | 'finalize_source'
     | 'align'
     | 'relate'

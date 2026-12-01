@@ -5,7 +5,8 @@
  *   1. Apply SQL migrations (as the schema owner, MIGRATION_DATABASE_URL).
  *   2. Ensure the service login users exist and belong to their group roles (ADR-003).
  *      User names and passwords are taken from API_DATABASE_URL / AI_DATABASE_URL.
- *   The seeded development user (ADR-026) arrives with the users table in Phase 2.
+ *   3. Optionally seed the development user that owns spaces and sources until real auth
+ *      arrives in Phase 6 (SEED_DEV_USER=true, ADR-026). Never in production.
  */
 import path from 'node:path';
 import { drizzle } from 'drizzle-orm/node-postgres';
@@ -45,11 +46,24 @@ async function ensureLoginRole(url: string | undefined, group: string): Promise<
   console.log(`Login role ${user} -> ${group} (${verb === 'CREATE' ? 'created' : 'updated'})`);
 }
 
+async function seedDevUser(): Promise<void> {
+  if (process.env.SEED_DEV_USER !== 'true' || process.env.NODE_ENV === 'production') return;
+  const id = process.env.DEV_USER_ID ?? '00000000-0000-7000-8000-000000000001';
+  const email = process.env.DEV_USER_EMAIL ?? 'dev@lp.local';
+  await pool.query(
+    `INSERT INTO users (id, email, display_name, role) VALUES ($1, $2, 'Local Developer', 'admin')
+     ON CONFLICT (id) DO NOTHING`,
+    [id, email],
+  );
+  console.log(`Dev user ensured: ${email} (${id})`);
+}
+
 try {
   await migrate(drizzle(pool), { migrationsFolder });
   console.log(`Migrations applied from ${migrationsFolder}`);
   await ensureLoginRole(process.env.API_DATABASE_URL, 'lp_api_rw');
   await ensureLoginRole(process.env.AI_DATABASE_URL, 'lp_ai_rw');
+  await seedDevUser();
 } catch (error) {
   console.error('Database setup failed:', error);
   process.exitCode = 1;

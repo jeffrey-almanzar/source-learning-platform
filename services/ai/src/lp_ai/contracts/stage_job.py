@@ -20,8 +20,6 @@ class StageName(StrEnum):
     parse = 'parse'
     segment = 'segment'
     embed = 'embed'
-    extract = 'extract'
-    merge_in_book = 'merge_in_book'
     finalize_source = 'finalize_source'
     align = 'align'
     relate = 'relate'
@@ -63,5 +61,12 @@ class StageJobPayload(BaseModel):
         str | None,
         Field(
             description='W3C trace context, so one trace spans API -> queue -> every stage.'
+        ),
+    ] = None
+    priority: Annotated[
+        int | None,
+        Field(
+            description='BullMQ priority (1 = highest). Lesson jobs a learner opens jump the queue (ADR-017).',
+            ge=1,
         ),
     ] = None

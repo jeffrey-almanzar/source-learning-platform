@@ -43,6 +43,11 @@
     "traceparent": {
       "description": "W3C trace context, so one trace spans API -> queue -> every stage.",
       "type": "string"
+    },
+    "priority": {
+      "description": "BullMQ priority (1 = highest). Lesson jobs a learner opens jump the queue (ADR-017).",
+      "type": "integer",
+      "minimum": 1
     }
   },
   "$defs": {
@@ -57,8 +62,6 @@
         "parse",
         "segment",
         "embed",
-        "extract",
-        "merge_in_book",
         "finalize_source",
         "align",
         "relate",

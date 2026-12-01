@@ -36,6 +36,7 @@ Architecture approved on 2026-11-29 with all recommended defaults (open decision
 | 026 | Seeded dev user until the frontend phase                                             | Accepted                                         |
 | 027 | Other inherited stack decisions                                                      | Inherited                                        |
 | 028 | In-app PDF viewer (pdf.js) with bounding-box highlights                              | Accepted                                         |
+| 029 | Phase 2 implementation decisions                                                     | Accepted (Phase 2)                               |
 
 ---
 
@@ -322,7 +323,7 @@ Unchanged from the reference unless a phase finds a reason: Drizzle ORM with SQL
 | 6   | **Lesson writing timing** (ADR-017)                              | **First module upfront, rest in background, on-demand priority**                                                                                                                                                                                              | All upfront: +1–2 h before the first lesson                                                                                                                                               |
 | 7   | **Owner-password PDFs** (ADR-024)                                | Process PDFs that open without a password; reject ones that need a password; never remove protection                                                                                                                                                          | Stricter: reject any PDF with permission flags (some of your books may be refused)                                                                                                        |
 | 8   | **Auth timing** (ADR-026)                                        | Seeded dev user until Phase 6                                                                                                                                                                                                                                 | Real auth first delays the pipeline by a few days                                                                                                                                         |
-| 9   | **Project name and location**                                    | **Resolved:** "Source Learning Platform", repository `jeffrey-almanzar/source-learning-platform`, folder `~/Desktop/projects/source-learning-platform`                                                                                                                     | —                                                                                                                                                                                         |
+| 9   | **Project name and location**                                    | **Resolved:** "Source Learning Platform", repository `jeffrey-almanzar/source-learning-platform`, folder `~/Desktop/projects/source-learning-platform`                                                                                                        | —                                                                                                                                                                                         |
 | 10  | **Phase order: Ask before or after practice**                    | Practice and spaced repetition (Phase 7) before Ask (Phase 8): practice is the core learning loop; Ask is largely a port of the reference                                                                                                                     | Ask first gives a useful tool sooner and an early check on retrieval quality                                                                                                              |
 
 ### Questions only you can answer (answered 2026-11-29)
@@ -330,3 +331,18 @@ Unchanged from the reference unless a phase finds a reason: Drizzle ORM with SQL
 - **Born-digital, scanned, or a mix?** **A mix.** OCR is in scope from the first parsing phase, not an edge case: Spike C (OCR) and the per-page text-layer check in `probe` (ARCHITECTURE §5.1) are required, and the parser bake-off page set must include scanned pages from your own books, not only from public-domain scans.
 - **Languages?** **English.** Full-text search uses the `english` configuration by default (the per-source `language` column stays, so other languages remain possible). The English-only golden set (OpenStax) matches, and model checks run on English text only.
 - **Sample pages for the parser bake-off?** **Yes**: you'll provide a book. It goes in `data/private/` (gitignored). Its pages and parser outputs stay local; only aggregate numbers are committed (ADR-024). Pages are sampled to cover the stratified page types in EVALUATION §2.
+
+---
+
+## ADR-029: Phase 2 implementation decisions
+
+Decisions made while building ingestion ([phases/PHASE_2_INGESTION.md](phases/PHASE_2_INGESTION.md)). Each came from a measured problem or a simpler option.
+
+1. **pdfium (pypdfium2) for PDF inspection**, not PyMuPDF (AGPL). Docling already depends on pdfium, so it adds nothing.
+2. **Stage names are text validated against `pipeline.json` per job type**, not one Postgres enum: the three job types have different stage lists, and an enum would need a migration for every new stage.
+3. **Parse checkpoints are page batches (25 pages) in the job's scratch directory.** A `kill -9` after 8 of 29 batches resumed with all 8 reused. A redelivery to a different host would re-parse; acceptable on one machine, revisited for the cloud.
+4. **Printed page labels are derived from the page numbers in running headers and footers** (the dominant offset between printed number and page position) when the PDF has no labels; both OpenStax books have none.
+5. **Text and list items split by a page break are joined when the first part stops mid-sentence and the next page resumes in lowercase**, in addition to the joins Docling makes itself (which are split by character span and rejoined with one box per page).
+6. **Text with no text-layer characters under its box is marked OCR**, even on a page that has a text layer (titles drawn as images).
+7. **Sources are added through a space**; the same file (SHA-256 per user) is attached, never uploaded or processed again (ADR-023). A wrong declared checksum is corrected by `probe`.
+8. **Sections come from PDF bookmarks** (page and y of each destination) when present; Docling missed headings such as "1.7 Ethical Marketing" in Phase 1, so its labels are only the fallback.

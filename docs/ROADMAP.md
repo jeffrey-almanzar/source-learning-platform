@@ -22,7 +22,7 @@ flowchart LR
 
 ---
 
-## Phase 1: Foundation and spikes ✅ (done locally 2026-11-29; CI on a PR pending a GitHub repo)
+## Phase 1: Foundation and spikes ✅ (completed 2026-11-29)
 
 Progress and results: [phases/PHASE_1_FOUNDATION.md](phases/PHASE_1_FOUNDATION.md).
 
@@ -47,7 +47,9 @@ Progress and results: [phases/PHASE_1_FOUNDATION.md](phases/PHASE_1_FOUNDATION.m
 
 ---
 
-## Phase 2: Ingestion and parsing
+## Phase 2: Ingestion and parsing ✅ (completed 2026-11-29)
+
+Details, measurements and exit-criteria results: [phases/PHASE_2_INGESTION.md](phases/PHASE_2_INGESTION.md).
 
 **What:** upload a book, parse it reliably into blocks and sections, and resolve any block to a page and a highlighted region.
 

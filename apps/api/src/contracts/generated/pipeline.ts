@@ -8,7 +8,7 @@ export type PipelineStage = {
   readonly backoffMs: number;
 };
 
-export const PIPELINE_VERSION = "2026.11.1";
+export const PIPELINE_VERSION = "2026.11.2";
 
 /** Ordered stages per job type. */
 export const PIPELINES: Readonly<Record<JobType, readonly PipelineStage[]>> = {
@@ -36,18 +36,6 @@ export const PIPELINES: Readonly<Record<JobType, readonly PipelineStage[]>> = {
       'queue': 'lp-ml',
       'attempts': 3,
       'backoffMs': 15000
-    },
-    {
-      'name': 'extract',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
-    },
-    {
-      'name': 'merge_in_book',
-      'queue': 'lp-ml',
-      'attempts': 3,
-      'backoffMs': 30000
     },
     {
       'name': 'finalize_source',
