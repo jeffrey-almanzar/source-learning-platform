@@ -19,7 +19,15 @@ const { AppModule } = await import('../src/app.module.js');
 const { ReconcilerService } = await import('../src/processing/reconciler.service.js');
 
 const MiB = 1024 * 1024;
-const SOURCE_STAGES = ['probe', 'parse', 'segment', 'embed', 'finalize_source'];
+const SOURCE_STAGES = [
+  'probe',
+  'parse',
+  'segment',
+  'embed',
+  'extract',
+  'merge_in_book',
+  'finalize_source',
+];
 
 /**
  * Spaces, uploads (dedupe, multipart, completion), source jobs and the reconciler, against real
@@ -43,13 +51,18 @@ describe('Spaces, sources and processing (integration)', () => {
     await app.init();
     http = request(app.getHttpServer());
     reconciler = app.get(ReconcilerService);
-    ioQueue = new Queue('lp-io', { connection: { url: process.env.REDIS_URL! }, prefix: 'bull-test' });
+    ioQueue = new Queue('lp-io', {
+      connection: { url: process.env.REDIS_URL! },
+      prefix: 'bull-test',
+    });
   });
 
   afterAll(async () => {
     // Jobs left "running" in the shared dev database would be re-enqueued by a dev API's reconciler.
-    if (created.sources.length) await owner.query('DELETE FROM sources WHERE id = ANY($1)', [created.sources]);
-    if (created.spaces.length) await owner.query('DELETE FROM spaces WHERE id = ANY($1)', [created.spaces]);
+    if (created.sources.length)
+      await owner.query('DELETE FROM sources WHERE id = ANY($1)', [created.sources]);
+    if (created.spaces.length)
+      await owner.query('DELETE FROM spaces WHERE id = ANY($1)', [created.spaces]);
     await ioQueue.obliterate({ force: true }).catch(() => undefined);
     await ioQueue.close();
     await app.close();
@@ -59,7 +72,10 @@ describe('Spaces, sources and processing (integration)', () => {
   async function createSpace(): Promise<string> {
     const res = await http
       .post('/v1/spaces')
-      .send({ title: 'Marketing', profile: { goal: 'Practical marketing for an early-stage SaaS product.' } })
+      .send({
+        title: 'Marketing',
+        profile: { goal: 'Practical marketing for an early-stage SaaS product.' },
+      })
       .expect(201);
     created.spaces.push(res.body.id);
     return res.body.id as string;
@@ -73,7 +89,12 @@ describe('Spaces, sources and processing (integration)', () => {
   async function addSource(spaceId: string, file: { bytes: Buffer; sha256: string }) {
     const res = await http
       .post(`/v1/spaces/${spaceId}/sources`)
-      .send({ filename: 'Book.pdf', sizeBytes: file.bytes.length, contentType: 'application/pdf', sha256: file.sha256 })
+      .send({
+        filename: 'Book.pdf',
+        sizeBytes: file.bytes.length,
+        contentType: 'application/pdf',
+        sha256: file.sha256,
+      })
       .expect(201);
     created.sources.push(res.body.source.id);
     return res.body as {
@@ -84,24 +105,42 @@ describe('Spaces, sources and processing (integration)', () => {
   }
 
   /** Uploads every part straight to storage, as the browser does, and returns the ETags. */
-  async function uploadParts(sourceId: string, bytes: Buffer, partSize: number, totalParts: number) {
+  async function uploadParts(
+    sourceId: string,
+    bytes: Buffer,
+    partSize: number,
+    totalParts: number,
+  ) {
     const numbers = Array.from({ length: totalParts }, (_, i) => i + 1);
-    const signed = await http.post(`/v1/sources/${sourceId}/upload/parts`).send({ partNumbers: numbers }).expect(200);
+    const signed = await http
+      .post(`/v1/sources/${sourceId}/upload/parts`)
+      .send({ partNumbers: numbers })
+      .expect(200);
     return Promise.all(
-      (signed.body.parts as { partNumber: number; url: string }[]).map(async ({ partNumber, url }) => {
-        const chunk = bytes.subarray((partNumber - 1) * partSize, partNumber * partSize);
-        const res = await fetch(url, { method: 'PUT', body: new Uint8Array(chunk) });
-        expect(res.status).toBe(200);
-        return { partNumber, etag: res.headers.get('etag')! };
-      }),
+      (signed.body.parts as { partNumber: number; url: string }[]).map(
+        async ({ partNumber, url }) => {
+          const chunk = bytes.subarray((partNumber - 1) * partSize, partNumber * partSize);
+          const res = await fetch(url, { method: 'PUT', body: new Uint8Array(chunk) });
+          expect(res.status).toBe(200);
+          return { partNumber, etag: res.headers.get('etag')! };
+        },
+      ),
     );
   }
 
   async function uploadedSource(spaceId: string, size = 20 * MiB) {
     const file = fakePdf(size);
     const { source, upload } = await addSource(spaceId, file);
-    const parts = await uploadParts(source.id, file.bytes, upload!.partSizeBytes, upload!.totalParts);
-    const res = await http.post(`/v1/sources/${source.id}/upload/complete`).send({ parts }).expect(202);
+    const parts = await uploadParts(
+      source.id,
+      file.bytes,
+      upload!.partSizeBytes,
+      upload!.totalParts,
+    );
+    const res = await http
+      .post(`/v1/sources/${source.id}/upload/complete`)
+      .send({ parts })
+      .expect(202);
     return { file, sourceId: source.id, jobId: res.body.job.id as string, body: res.body };
   }
 
@@ -134,7 +173,9 @@ describe('Spaces, sources and processing (integration)', () => {
   it('completing twice returns the same job (idempotent)', async () => {
     const spaceId = await createSpace();
     const { sourceId, jobId } = await uploadedSource(spaceId, 6 * MiB);
-    const again = await http.post(`/v1/sources/${sourceId}/upload/complete`).send({ parts: [{ partNumber: 1, etag: 'x' }] });
+    const again = await http
+      .post(`/v1/sources/${sourceId}/upload/complete`)
+      .send({ parts: [{ partNumber: 1, etag: 'x' }] });
     expect(again.status).toBe(200);
     expect(again.body.job.id).toBe(jobId);
   });
@@ -145,7 +186,10 @@ describe('Spaces, sources and processing (integration)', () => {
     const second = await createSpace();
     const res = await addSource(second, file);
     expect(res).toMatchObject({ reused: true, upload: null, source: { id: sourceId } });
-    const { rows } = await owner.query('SELECT count(*)::int AS n FROM processing_jobs WHERE source_id = $1', [sourceId]);
+    const { rows } = await owner.query(
+      'SELECT count(*)::int AS n FROM processing_jobs WHERE source_id = $1',
+      [sourceId],
+    );
     expect(rows[0].n).toBe(1);
   });
 
@@ -153,7 +197,12 @@ describe('Spaces, sources and processing (integration)', () => {
     const spaceId = await createSpace();
     await http
       .post(`/v1/spaces/${spaceId}/sources`)
-      .send({ filename: 'notes.docx', sizeBytes: 10, contentType: 'application/msword', sha256: 'a'.repeat(64) })
+      .send({
+        filename: 'notes.docx',
+        sizeBytes: 10,
+        contentType: 'application/msword',
+        sha256: 'a'.repeat(64),
+      })
       .expect(415);
     await http.get('/v1/sources/01900000-0000-7000-8000-000000000000').expect(404);
     await http.get('/v1/blocks/999999999').expect(404);
