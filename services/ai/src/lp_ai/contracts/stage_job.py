@@ -20,6 +20,8 @@ class StageName(StrEnum):
     parse = 'parse'
     segment = 'segment'
     embed = 'embed'
+    extract = 'extract'
+    merge_in_book = 'merge_in_book'
     finalize_source = 'finalize_source'
     align = 'align'
     relate = 'relate'

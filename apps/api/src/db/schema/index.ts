@@ -88,6 +88,31 @@ export const sectionRole = pgEnum('section_role', [
   'index',
   'bibliography',
 ]);
+export const conceptKind = pgEnum('concept_kind', [
+  'concept',
+  'framework',
+  'technique',
+  'principle',
+  'metric',
+  'term',
+]);
+export const claimType = pgEnum('claim_type', [
+  'definition',
+  'principle',
+  'recommendation',
+  'evidence',
+  'example',
+  'warning',
+  'comparison',
+]);
+export const grounding = pgEnum('grounding', ['stated', 'synthesis', 'interpretation']);
+export const edgeKind = pgEnum('edge_kind', [
+  'prerequisite',
+  'part_of',
+  'example_of',
+  'contrasts_with',
+  'related',
+]);
 
 // ---------------------------------------------------------------- identity (N)
 export const users = pgTable('users', {
@@ -426,5 +451,160 @@ export const sourceChunks = pgTable(
   (t) => [
     uniqueIndex('source_chunks_job_ordinal_idx').on(t.jobId, t.ordinal),
     index('source_chunks_tsv_idx').using('gin', t.tsv),
+  ],
+);
+
+// ---------------------------------------------------------------- knowledge layer, per book (P)
+
+/**
+ * An atomic statement a book makes (CURRICULUM_DESIGN §4.3), written by `extract`. Every claim
+ * cites ≥ 1 block of its own source version (hard gate in finalize_source). `support` is the
+ * verification score (§7.3); weakly supported claims are kept as `interpretation`.
+ */
+export const claims = pgTable(
+  'claims',
+  {
+    id: bigint('id', { mode: 'number' }).primaryKey().generatedAlwaysAsIdentity(),
+    jobId: uuid('job_id')
+      .notNull()
+      .references(() => processingJobs.id, { onDelete: 'cascade' }),
+    sourceId: uuid('source_id')
+      .notNull()
+      .references(() => sources.id, { onDelete: 'cascade' }),
+    /** Analysis unit and position in its extraction: a stable, deterministic order. */
+    unitOrdinal: integer('unit_ordinal').notNull(),
+    ordinal: integer('ordinal').notNull(),
+    text: text('text').notNull(),
+    claimType: claimType('claim_type').notNull(),
+    conditions: text('conditions'),
+    grounding: grounding('grounding').notNull(),
+    support: real('support'),
+    embedding: vector1024('embedding'),
+  },
+  (t) => [
+    uniqueIndex('claims_job_order_idx').on(t.jobId, t.unitOrdinal, t.ordinal),
+    check('claims_grounding', sql`${t.grounding} IN ('stated', 'interpretation')`),
+  ],
+);
+
+export const claimEvidence = pgTable(
+  'claim_evidence',
+  {
+    claimId: bigint('claim_id', { mode: 'number' })
+      .notNull()
+      .references(() => claims.id, { onDelete: 'cascade' }),
+    blockId: bigint('block_id', { mode: 'number' })
+      .notNull()
+      .references(() => sourceBlocks.id, { onDelete: 'cascade' }),
+  },
+  (t) => [
+    primaryKey({ columns: [t.claimId, t.blockId] }),
+    index('claim_evidence_block_idx').on(t.blockId),
+  ],
+);
+
+/** A concept as one book presents it, merged across its chapters by `merge_in_book` (§4.4). */
+export const bookConcepts = pgTable(
+  'book_concepts',
+  {
+    id: uuid('id').primaryKey(),
+    jobId: uuid('job_id')
+      .notNull()
+      .references(() => processingJobs.id, { onDelete: 'cascade' }),
+    sourceId: uuid('source_id')
+      .notNull()
+      .references(() => sources.id, { onDelete: 'cascade' }),
+    name: text('name').notNull(),
+    normalizedName: text('normalized_name').notNull(),
+    aliases: text('aliases')
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    kind: conceptKind('kind').notNull(),
+    salience: real('salience').notNull(),
+    /** Above the salience threshold: enters the knowledge graph (Phase 4). */
+    inGraph: boolean('in_graph').notNull(),
+    /** Where the book introduces it. */
+    firstBlockId: bigint('first_block_id', { mode: 'number' }).references(() => sourceBlocks.id, {
+      onDelete: 'set null',
+    }),
+    mentionCount: integer('mention_count').notNull(),
+    embedding: vector1024('embedding'),
+  },
+  (t) => [index('book_concepts_job_idx').on(t.jobId, t.normalizedName)],
+);
+
+export const bookConceptClaims = pgTable(
+  'book_concept_claims',
+  {
+    bookConceptId: uuid('book_concept_id')
+      .notNull()
+      .references(() => bookConcepts.id, { onDelete: 'cascade' }),
+    claimId: bigint('claim_id', { mode: 'number' })
+      .notNull()
+      .references(() => claims.id, { onDelete: 'cascade' }),
+    role: claimType('role').notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.bookConceptId, t.claimId] }),
+    index('book_concept_claims_claim_idx').on(t.claimId),
+  ],
+);
+
+/** Relations inside one book (§4.4 step 5); the cross-book graph is built from these in Phase 4. */
+export const bookConceptEdges = pgTable(
+  'book_concept_edges',
+  {
+    jobId: uuid('job_id')
+      .notNull()
+      .references(() => processingJobs.id, { onDelete: 'cascade' }),
+    fromId: uuid('from_id')
+      .notNull()
+      .references(() => bookConcepts.id, { onDelete: 'cascade' }),
+    toId: uuid('to_id')
+      .notNull()
+      .references(() => bookConcepts.id, { onDelete: 'cascade' }),
+    kind: edgeKind('kind').notNull(),
+    /** Where the edge came from: 'depends_on' (the text treats `to` as known) or 'adjudicated'. */
+    origin: text('origin').notNull(),
+    weight: real('weight').notNull().default(1),
+  },
+  (t) => [
+    primaryKey({ columns: [t.fromId, t.toId, t.kind] }),
+    check('book_concept_edges_no_self', sql`${t.fromId} <> ${t.toId}`),
+  ],
+);
+
+/**
+ * One row per LLM call, cache hits included (ARCHITECTURE §5.5). Hashes only, never prompt text.
+ * `task` and `provider` make the per-task routing of ADR-007 measurable.
+ */
+export const llmCalls = pgTable(
+  'llm_calls',
+  {
+    id: bigint('id', { mode: 'number' }).primaryKey().generatedAlwaysAsIdentity(),
+    jobId: uuid('job_id').references(() => processingJobs.id, { onDelete: 'cascade' }),
+    stage: text('stage'),
+    task: text('task').notNull(),
+    provider: text('provider').notNull(),
+    model: text('model').notNull(),
+    promptVersion: text('prompt_version').notNull(),
+    cacheKey: text('cache_key').notNull(),
+    cacheHit: boolean('cache_hit').notNull(),
+    inputTokens: integer('input_tokens'),
+    outputTokens: integer('output_tokens'),
+    latencyMs: integer('latency_ms').notNull(),
+    validationStatus: text('validation_status').notNull(),
+    repairAttempts: smallint('repair_attempts').notNull(),
+    error: text('error'),
+    traceId: text('trace_id'),
+    createdAt: createdAt(),
+  },
+  (t) => [
+    index('llm_calls_job_idx').on(t.jobId, t.stage),
+    check(
+      'llm_calls_validation_status',
+      sql`${t.validationStatus} IN ('valid', 'repaired', 'failed')`,
+    ),
   ],
 );

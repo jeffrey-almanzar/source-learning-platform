@@ -57,6 +57,34 @@ async def run(ctx: StageContext) -> StageOutcome:
                 INTERNAL_ERROR,
                 f"integrity check failed: {chunks} chunks, {unembedded} without embeddings",
             )
+        # Hard gate (ROADMAP Phase 3): every claim cites at least one block of its own source
+        # version, and no evidence points into another version.
+        claims = await _count(conn, "SELECT count(*) FROM claims WHERE job_id = %s", ctx.job_id)
+        uncited = await _count(
+            conn,
+            """
+            SELECT count(*) FROM claims c
+             WHERE c.job_id = %s AND NOT EXISTS (
+               SELECT 1 FROM claim_evidence e JOIN source_blocks b ON b.id = e.block_id
+                WHERE e.claim_id = c.id AND b.job_id = c.job_id)
+            """,
+            ctx.job_id,
+        )
+        foreign = await _count(
+            conn,
+            """
+            SELECT count(*) FROM claims c JOIN claim_evidence e ON e.claim_id = c.id
+              JOIN source_blocks b ON b.id = e.block_id
+             WHERE c.job_id = %s AND b.job_id <> c.job_id
+            """,
+            ctx.job_id,
+        )
+        if claims < 1 or uncited or foreign:
+            raise PipelineError(
+                INTERNAL_ERROR,
+                f"integrity check failed: {claims} claims, {uncited} without evidence in this "
+                f"version, {foreign} evidence rows from another version",
+            )
         await conn.execute(
             "UPDATE processing_jobs SET status = 'succeeded', finished_at = now(), updated_at = now() WHERE id = %s AND status = 'running'",
             (ctx.job_id,),

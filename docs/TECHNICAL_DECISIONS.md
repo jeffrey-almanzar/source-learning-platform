@@ -346,3 +346,21 @@ Decisions made while building ingestion ([phases/PHASE_2_INGESTION.md](phases/PH
 6. **Text with no text-layer characters under its box is marked OCR**, even on a page that has a text layer (titles drawn as images).
 7. **Sources are added through a space**; the same file (SHA-256 per user) is attached, never uploaded or processed again (ADR-023). A wrong declared checksum is corrected by `probe`.
 8. **Sections come from PDF bookmarks** (page and y of each destination) when present; Docling missed headings such as "1.7 Ethical Marketing" in Phase 1, so its labels are only the fallback.
+
+## ADR-030: Phase 3 implementation decisions
+
+Decisions made while building extraction ([phases/PHASE_3_EXTRACTION.md](phases/PHASE_3_EXTRACTION.md)).
+
+1. **Every field of the extraction schema is required** (nullable where "none" is a real answer). With schema-constrained decoding, a field with a default is optional, and Qwen3 8B left it out: in the first recorded run every claim came back without `concepts` and every concept without `definition`, so no claim could be linked to a concept. Prompt version `extract-2`.
+2. **End-of-chapter apparatus is not extracted**: Key Terms, summaries, chapter outlines, review, discussion and case questions, suggested resources. It restates the chapter (duplicate claims) or asks the reader questions, and the Key Terms lists are the reference the evaluation scores against, so extracting them would leak the answers.
+3. **Short OCR text on a page that has a text layer is skipped** (fewer than 8 words): text inside illustrations, such as the adverts in the 1920 scan (Phase 2 follow-up).
+4. **A concept's definition becomes a `definition` claim**, cited and support-checked like any claim, instead of a free-text field on the concept.
+5. **A citation of a heading alone is moved to the paragraph under it** (Spike B: 13 of 100 claims cited only a heading).
+6. **The support check runs after all extraction calls**, with the embedding model, once the 8B is unloaded (one model at a time, ADR-008). Supported (cosine ≥ 0.6 and word overlap ≥ 0.3) keeps `stated`; weak becomes `interpretation`; unrelated (cosine < 0.35 or overlap < 0.1) is dropped.
+7. **`extract` persists claims; concept mentions go to an artifact** (`mentions.json`) that `merge_in_book` reads. Claims are the durable, cited unit; mentions are an intermediate.
+8. **A unit whose output never validates is salvaged** from the last schema-valid answer (valid citations kept). Over 20% of units with no usable output fails the stage; a retry re-runs only those units, because the rest are cached.
+9. **`llm_calls` rows are written outside the stage transaction**, so failed attempts are logged too.
+10. **Prerequisite edges point from the prerequisite to the concept that needs it; `part_of` from the part to the whole.**
+11. **Scans that carry someone else's OCR layer are OCR'd again**: a page with a full-page image and only invisible text (pdfium render mode 3) is parsed with Docling's full-page OCR. Detected on 388 of 398 pages of the 1920 scan and on no page of the born-digital books. On the three ground-truth pages, word accuracy went from 0.987 to 0.993 at the same speed (1.3 s/page); `evals/results/parsing/2026-12-01-reocr.json`.
+12. **The whole source job runs in CI on recorded model responses** (`tests/fixtures/llm/source-pipeline.json`, re-recorded with `LP_RECORD_LLM=1`); failure scenarios (broken JSON, citations outside the unit, Ollama going away mid-stage) use a scripted backend.
+13. **Every PDFium call takes Docling's PDFium lock** (`docling.utils.locks.pypdfium2_lock`). PDFium is not thread-safe and the I/O queue runs two stages at once: one book's `probe` next to another's `parse` crashed the worker with SIGBUS (twice, in the Phase 3 runs). Phase 2 never processed two books at the same moment.

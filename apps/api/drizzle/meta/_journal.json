@@ -22,6 +22,20 @@
       "when": 1796003853650,
       "tag": "0002_ownership_grants",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796169750194,
+      "tag": "0003_knowledge_per_book",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796169754724,
+      "tag": "0004_knowledge_grants",
+      "breakpoints": true
     }
   ]
 }

@@ -52,18 +52,25 @@ class DoclingParser:
 
     name = "docling"
 
-    def __init__(self) -> None:
+    def __init__(self, *, full_page_ocr: bool = False) -> None:
+        """`full_page_ocr` ignores the PDF's text layer and OCRs whole pages: for scans whose
+        embedded OCR text is of unknown quality (PageInfo.ocr_text_layer)."""
         from docling.datamodel.base_models import InputFormat
         from docling.datamodel.pipeline_options import (
             OcrMacOptions,
+            OcrMode,
             PdfPipelineOptions,
             RapidOcrOptions,
         )
         from docling.document_converter import DocumentConverter, PdfFormatOption
 
+        mode = OcrMode.FULL_PAGE if full_page_ocr else OcrMode.DEFAULT
         ocr: Any = (
-            OcrMacOptions(lang=["en-US"]) if platform.system() == "Darwin" else RapidOcrOptions()
+            OcrMacOptions(lang=["en-US"], mode=mode)
+            if platform.system() == "Darwin"
+            else RapidOcrOptions(mode=mode)
         )
+        self.name = "docling-full-page-ocr" if full_page_ocr else "docling"
         options = PdfPipelineOptions(ocr_options=ocr)
         self._converter: Any = DocumentConverter(
             format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=options)}

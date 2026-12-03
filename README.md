@@ -15,7 +15,7 @@ Everything runs locally on a 16 GB MacBook Pro (M1 Pro) with models served by Ol
 
 It's also a portfolio project for backend and AI engineering. It reuses the architecture and patterns of the [Video Intelligence Platform](https://github.com/jeffrey-almanzar/video-Intelligence-platform), and adds the hard new part: merging several 400k-token books into one grounded curriculum with small local models.
 
-> **Status: Phase 2 done (ingestion and parsing).** Books upload, parse into citable blocks with page boxes, and get embedded for search; Phase 3 (extracting concepts and claims) is next. See the [roadmap](docs/ROADMAP.md).
+> **Status: Phase 3 done (extraction per book).** Books upload, parse into citable blocks, and are turned into cited claims and book concepts with in-book relations; every claim cites its own source. Phase 4 (merging concepts across books) is next. See the [roadmap](docs/ROADMAP.md) and the [Phase 3 note](docs/phases/PHASE_3_EXTRACTION.md).
 
 ---
 

@@ -91,6 +91,8 @@ A small CLI or web page shows candidate pairs (sampled to include easy, hard and
 | Ask           | Retrieval Recall@k / MRR; answer correctness; faithfulness; refusal accuracy on unanswerable questions                    | Golden QA set (written before Phase 8) | As in the reference        |
 | Systems       | Seconds per page, calls and tokens per book, peak memory, model swaps, time to first lesson                               | —                                      | `llm_calls`, stage metrics |
 
+The extract and in-book merge rows are implemented in `scripts/eval_extraction.py` (Phase 3). Reference Key Terms are read from the bold runs of each chapter's Key Terms section in the PDF; duplicate rate uses the judge on each sampled concept and its nearest neighbour instead of a manual sample. First results: [phases/PHASE_3_EXTRACTION.md §4](phases/PHASE_3_EXTRACTION.md).
+
 ---
 
 ## 5. Comparative judgments

@@ -1,11 +1,15 @@
 """Opening and inspecting PDFs with pdfium (no ML): encryption, pages, labels, outline, metadata.
 Runs before any parser so bad inputs fail fast with a clear error (ARCHITECTURE §5.1)."""
 
+import functools
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
 import pypdfium2 as pdfium
+import pypdfium2.raw as pdfium_c
+from docling.utils.locks import pypdfium2_lock
 
 from lp_ai.parsing.types import OutlineEntry, PageInfo
 from lp_ai.pipeline.errors import SOURCE_CORRUPT, SOURCE_ENCRYPTED, PipelineError
@@ -23,6 +27,19 @@ class PdfFacts:
         return sum(p.has_text_layer for p in self.pages)
 
 
+def serialized[**P, R](fn: Callable[P, R]) -> Callable[P, R]:
+    """PDFium is not thread-safe, and the worker runs stages in threads: two books parsing at
+    once crashed the process (SIGBUS). Every PDFium call here takes the lock Docling takes for
+    its own PDFium calls, so ours and Docling's never overlap."""
+
+    @functools.wraps(fn)
+    def wrapper(*args: P.args, **kwargs: P.kwargs) -> R:
+        with pypdfium2_lock:
+            return fn(*args, **kwargs)
+
+    return wrapper
+
+
 def open_pdf(path: Path) -> pdfium.PdfDocument:
     """Opens a PDF. A file that needs a password is refused, never cracked (ADR-024)."""
     try:
@@ -37,6 +54,32 @@ def open_pdf(path: Path) -> pdfium.PdfDocument:
         raise PipelineError(SOURCE_CORRUPT, f"not a readable PDF: {exc}") from exc
 
 
+#: An image covering at least this share of the page makes it a scanned page.
+SCAN_IMAGE_SHARE = 0.7
+
+
+def has_ocr_text_layer(page: Any) -> bool:
+    """A full-page image with only invisible text on top: a scan someone already OCR'd."""
+    width, height = page.get_size()
+    image_share = 0.0
+    visible = invisible = 0
+    for obj in page.get_objects(
+        filter=[pdfium_c.FPDF_PAGEOBJ_IMAGE, pdfium_c.FPDF_PAGEOBJ_TEXT], max_depth=2
+    ):
+        if obj.type == pdfium_c.FPDF_PAGEOBJ_IMAGE:
+            left, bottom, right, top = obj.get_bounds()
+            image_share = max(image_share, (right - left) * (top - bottom) / (width * height))
+        elif (
+            pdfium_c.FPDFTextObj_GetTextRenderMode(obj.raw)
+            == pdfium_c.FPDF_TEXTRENDERMODE_INVISIBLE
+        ):
+            invisible += 1
+        else:
+            visible += 1
+    return image_share >= SCAN_IMAGE_SHARE and invisible > 0 and visible == 0
+
+
+@serialized
 def inspect_pdf(path: Path) -> PdfFacts:
     pdf = open_pdf(path)
     try:
@@ -45,13 +88,15 @@ def inspect_pdf(path: Path) -> PdfFacts:
             page = pdf[i]
             width, height = page.get_size()
             text = page.get_textpage()
+            chars = text.count_chars()
             pages.append(
                 PageInfo(
                     index=i,
                     width=width,
                     height=height,
                     label=pdf.get_page_label(i) or None,
-                    char_count=text.count_chars(),
+                    char_count=chars,
+                    ocr_text_layer=chars > 0 and has_ocr_text_layer(page),
                 )
             )
             text.close()
@@ -78,6 +123,7 @@ def inspect_pdf(path: Path) -> PdfFacts:
         pdf.close()
 
 
+@serialized
 def boxes_without_text_layer(
     path: Path, boxes: list[tuple[int, float, float, float, float]]
 ) -> set[int]:
@@ -101,6 +147,7 @@ def boxes_without_text_layer(
     return empty
 
 
+@serialized
 def render_page(path: Path, index: int, dpi: int = 300):  # type: ignore[no-untyped-def]
     """Page image for OCR (PIL image)."""
     pdf = open_pdf(path)

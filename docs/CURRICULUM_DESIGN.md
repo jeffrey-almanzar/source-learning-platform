@@ -128,7 +128,7 @@ Validation (code, before anything is persisted):
 - Up to 2 repair turns with the validation errors fed back.
 - Results are cached by `hash(model, prompt_version, unit_text, glossary)` so a crash or retry never repeats a finished unit.
 
-**Volume (measured in Phase 1 Spike B, BENCHMARKS.md):** a 100k-token book gives ~50 units; on Qwen3 8B each takes about 80 s (about 32 s on 4B), so roughly **1–1.2 hours per book** (25–30 minutes on 4B). 8B was chosen for its higher concept recall (ADR-008).
+**Volume:** Spike B estimated ~50 units for a 100k-token book at about 80 s each on Qwen3 8B (32 s on 4B), so 1–1.2 hours per book. **Measured in Phase 3:** a 707-page textbook has 263 units and took ~5.5 hours (78 s per unit); a 138-page book has 40 units and took ~56 minutes. A large textbook is an overnight job on this laptop. 8B was chosen for its higher concept recall (ADR-008).
 
 ### 4.4 Merge within a book (per source; code + small LLM calls)
 
