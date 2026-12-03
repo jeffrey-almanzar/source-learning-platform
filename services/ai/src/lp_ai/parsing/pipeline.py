@@ -48,9 +48,14 @@ async def parse_book(
     batch_pages: int = 25,
     progress: Progress | None = None,
     checkpoint: Checkpoint | None = None,
+    reocr_parser_factory: Callable[[], DocumentParser] | None = None,
 ) -> ParseResult:
+    """`reocr_parser_factory`, when given, parses pages whose text layer is someone else's OCR
+    (PageInfo.ocr_text_layer) with full-page OCR instead of trusting that layer."""
     items: list[RawItem] = []
-    parser: DocumentParser | None = None
+    parsers: dict[bool, DocumentParser] = {}
+    factories = {False: parser_factory, True: reocr_parser_factory or parser_factory}
+    reocr = {p.index for p in facts.pages if p.ocr_text_layer} if reocr_parser_factory else set()
     reused = 0
     try:
         for first in range(0, facts.page_count, batch_pages):
@@ -58,9 +63,19 @@ async def parse_book(
             path = checkpoint_dir / f"batch-{first:05d}.json"
             batch = _load_batch(path)
             if batch is None:
-                if parser is None:
-                    parser = await run_blocking(parser_factory)
-                batch = await run_blocking(parser.parse_pages, pdf, first, last)
+                batch = []
+                # Contiguous runs of pages that need the same parser.
+                start = first
+                for page in range(first, last + 1):
+                    if page == last or (page + 1 in reocr) != (page in reocr):
+                        kind = start in reocr
+                        if kind not in parsers:
+                            parsers[kind] = await run_blocking(factories[kind])
+                        batch += await run_blocking(parsers[kind].parse_pages, pdf, start, page)
+                        start = page + 1
+                for item in batch:
+                    if item.page in reocr:
+                        item.ocr = True
                 _save_batch(path, batch)
             else:
                 reused += 1
@@ -70,7 +85,7 @@ async def parse_book(
             if progress:
                 await progress(90 * (last + 1) / facts.page_count)
     finally:
-        if parser is not None:
+        for parser in parsers.values():
             parser.close()
 
     # Pages the layout pipeline left empty but whose PDF has no text layer either: photographed
@@ -116,7 +131,11 @@ async def parse_book(
         items,
         facts.pages,
         facts,
-        metrics_extra={"batches_reused": reused, "ocr_fallback_pages": ocr_pages},
+        metrics_extra={
+            "batches_reused": reused,
+            "ocr_fallback_pages": ocr_pages,
+            "reocr_pages": len(reocr),
+        },
     )
 
 

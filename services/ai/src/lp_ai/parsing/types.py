@@ -57,6 +57,9 @@ class PageInfo:
     height: float
     label: str | None
     char_count: int  # characters in the PDF's own text layer
+    #: The text layer is invisible OCR text over a full-page scan (a library's or a scanner's
+    #: OCR). Its quality is unknown, so the page is OCR'd again (Spike C: 0.963 -> 0.991).
+    ocr_text_layer: bool = False
 
     @property
     def has_text_layer(self) -> bool:

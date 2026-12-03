@@ -1,0 +1,243 @@
+{
+  "source": "01a22a44-bf44-74e8-aea5-7e5fd6118a4f",
+  "date": "2026-12-03",
+  "pages": 707,
+  "judge": "qwen3:8b",
+  "book_concepts": 1267,
+  "in_graph": 250,
+  "with_definition_claim": 1127,
+  "claims": 2774,
+  "stated_share": 0.932,
+  "recall": {
+    "reference_terms": 741,
+    "recall": 0.85,
+    "recall_in_graph": 0.287,
+    "missed": [
+      "desired object",
+      "interested parties",
+      "internet advertising",
+      "secret needs",
+      "seller",
+      "utility",
+      "strategy",
+      "beliefs",
+      "cognitive dissonance",
+      "consumer market",
+      "family",
+      "learning",
+      "Maslow’s hierarchy of needs",
+      "motivation",
+      "occupation",
+      "perception",
+      "product differentiation",
+      "roles",
+      "selective attention",
+      "selective distortion",
+      "selective retention",
+      "status",
+      "authority",
+      "expertise",
+      "government markets",
+      "influence",
+      "ADAMS",
+      "affinity audience",
+      "causal research",
+      "census",
+      "database",
+      "mechanical observation",
+      "personal observations",
+      "problem definition",
+      "quantify the research",
+      "syndicated data",
+      "business landscape",
+      "risk",
+      "adaptation",
+      "Asian population",
+      "Black population",
+      "company centric",
+      "customer centric",
+      "Hispanic population",
+      "marginalized consumers",
+      "Native American, Alaska Native population",
+      "tokenism",
+      "brand",
+      "nvnin r",
+      "cost of goods sold",
+      "consumer adoption process",
+      "copyrights",
+      "diffusion of innovation",
+      "external sources",
+      "internal sources",
+      "patents",
+      "personal influence",
+      "external value proposition",
+      "intangible",
+      "productivity",
+      "RATER framework of service quality",
+      "odd-even pricing",
+      "profit",
+      "buy one get one (BOGO)",
+      "enter to win",
+      "fear appeals",
+      "feedback loop",
+      "return on customer investment (ROCI)",
+      "aided recall",
+      "all-you-can-afford approach",
+      "attitude tests",
+      "inquiry test",
+      "jury tests",
+      "portfolio tests",
+      "pretesting advertising",
+      "sales test",
+      "blic affablic relablicity ll stratesh stratch",
+      "inder",
+      "urn on",
+      "les test",
+      "theater tests",
+      "unaided recall",
+      "AIDA model",
+      "formula selling",
+      "opportunity win rate",
+      "sales leads",
+      "selling process",
+      "blog",
+      "call center",
+      "direct-response television marketing",
+      "new visitors",
+      "returning visitors",
+      "SERP (Search Engine Results Page)",
+      "session",
+      "administered VMS",
+      "agent",
+      "channel conflict",
+      "channel length",
+      "contractual VMS",
+      "corporate VMS",
+      "final consumer",
+      "multichannel distribution system",
+      "pre-sale service",
+      "total number of orders",
+      "category management",
+      "false or misleading advertising",
+      "keystone pricing",
+      "economic pillar (governance pillar)",
+      "environmental pillar",
+      "mission-driven marketing",
+      "social pillar"
+    ]
+  },
+  "definition_accuracy": {
+    "n": 40,
+    "rate": 0.4,
+    "counts": {
+      "different": 5,
+      "partly": 19,
+      "same": 16
+    },
+    "same_or_partly": 0.875,
+    "recalled_with_definition": 610
+  },
+  "claim_support": {
+    "n": 40,
+    "rate": 0.975,
+    "counts": {
+      "partly": 1,
+      "supported": 39
+    },
+    "by_grounding": {
+      "stated": {
+        "n": 39,
+        "rate": 0.974,
+        "counts": {
+          "partly": 1,
+          "supported": 38
+        }
+      },
+      "interpretation": {
+        "n": 1,
+        "rate": 1.0,
+        "counts": {
+          "supported": 1
+        }
+      }
+    }
+  },
+  "duplicate_rate": {
+    "n": 40,
+    "rate": 0.05,
+    "counts": {
+      "different": 38,
+      "same": 2
+    },
+    "nearest_neighbour_cosine_median": 0.775
+  },
+  "time": {
+    "extract_seconds": 7476.2,
+    "seconds_per_live_unit": 77.8,
+    "merge_seconds": 98.2,
+    "units": 263,
+    "unit_status": {
+      "valid": 93,
+      "cached": 160,
+      "skipped": 9,
+      "repaired": 1
+    }
+  },
+  "pipeline": {
+    "extract": {
+      "grounding": {
+        "stated": 2586,
+        "interpretation": 188
+      },
+      "dropped": {
+        "unsupported": 35,
+        "duplicate_claim": 67
+      },
+      "blocks_excluded": {
+        "apparatus": 1067,
+        "figure_text": 33
+      },
+      "units_skipped": {
+        "no_blocks": 5,
+        "too_little_prose": 4
+      },
+      "llm": {
+        "calls": 254,
+        "failed": 0,
+        "repaired": 1,
+        "cache_hits": 160,
+        "llm_seconds": 7311.6,
+        "repair_rate": 0.0106,
+        "input_tokens": 183254,
+        "output_tokens": 134985,
+        "schema_failure_rate": 0.0
+      }
+    },
+    "merge_in_book": {
+      "llm": {
+        "calls": 19,
+        "failed": 0,
+        "repaired": 0,
+        "cache_hits": 0,
+        "llm_seconds": 80.9,
+        "repair_rate": 0.0,
+        "input_tokens": 5394,
+        "output_tokens": 2781,
+        "schema_failure_rate": 0.0
+      },
+      "defined": 91,
+      "part_of": 10,
+      "seconds": 98.2,
+      "in_graph": 250,
+      "mentions": 2108,
+      "adjudicator": "qwen3:4b",
+      "merged_same": 25,
+      "book_concepts": 1267,
+      "lexical_groups": 1288,
+      "gray_pairs_found": 186,
+      "gray_pairs_judged": 186,
+      "prerequisite_edges": 181,
+      "adjudication_failed_batches": 0
+    }
+  }
+}

@@ -75,7 +75,7 @@ Details, measurements and exit-criteria results: [phases/PHASE_2_INGESTION.md](p
 
 ---
 
-## Phase 3: Extraction (per source)
+## Phase 3: Extraction (per source) ✅ (completed 2026-12-03)
 
 **What:** turn each book into claims and book concepts, every claim cited.
 

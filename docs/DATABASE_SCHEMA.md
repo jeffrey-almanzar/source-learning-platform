@@ -291,6 +291,8 @@ CREATE TABLE claims (
   id           bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   job_id       uuid NOT NULL REFERENCES processing_jobs(id) ON DELETE CASCADE,  -- source job
   source_id    uuid NOT NULL REFERENCES sources(id) ON DELETE CASCADE,
+  unit_ordinal integer NOT NULL,                    -- analysis unit, then position in its
+  ordinal      integer NOT NULL,                    --   extraction: UNIQUE (job_id, unit_ordinal, ordinal)
   text         text NOT NULL,
   claim_type   claim_type NOT NULL,
   conditions   text,                                -- 'for B2B', 'early-stage only'
@@ -316,7 +318,8 @@ CREATE TABLE book_concepts (
   salience         real NOT NULL,
   in_graph         boolean NOT NULL,                -- above the salience threshold
   first_block_id   bigint REFERENCES source_blocks(id),  -- where it is introduced
-  embedding        vector(1024)
+  mention_count    integer NOT NULL,                -- analysis units that mention it
+  embedding        vector(1024)                     -- name + definition (gray-zone matching, align)
 );
 CREATE INDEX book_concepts_job_idx ON book_concepts (job_id, normalized_name);
 
@@ -325,6 +328,20 @@ CREATE TABLE book_concept_claims (
   claim_id         bigint NOT NULL REFERENCES claims(id) ON DELETE CASCADE,
   role             claim_type NOT NULL,
   PRIMARY KEY (book_concept_id, claim_id)
+);
+
+-- Relations inside one book (CURRICULUM_DESIGN §4.4 step 5), inputs to Phase 4's graph.
+-- prerequisite: from = the concept the text treats as known, to = the one that needs it.
+-- part_of:      from = the part (or kind, or special case), to = the whole.
+CREATE TABLE book_concept_edges (
+  job_id   uuid NOT NULL REFERENCES processing_jobs(id) ON DELETE CASCADE,
+  from_id  uuid NOT NULL REFERENCES book_concepts(id) ON DELETE CASCADE,
+  to_id    uuid NOT NULL REFERENCES book_concepts(id) ON DELETE CASCADE,
+  kind     edge_kind NOT NULL,
+  origin   text NOT NULL,                           -- 'depends_on' | 'adjudicated'
+  weight   real NOT NULL DEFAULT 1,                 -- how many mentions said so
+  PRIMARY KEY (from_id, to_id, kind),
+  CHECK (from_id <> to_id)
 );
 
 -- Stable concept identity per space; survives rebuilds (ADR-022)
@@ -547,7 +564,7 @@ CREATE TABLE concept_mastery (                     -- derived; recomputed after 
 ### 3.9 Ask (N) and operations (P)
 
 - `conversations` (space-scoped) and `messages` (role, content, citations jsonb resolved to blocks, grounding label) as in the reference.
-- `llm_calls` as in the reference (task, provider, model, prompt version, tokens, latency, cache hit, status), plus `task` and `provider` columns for routing (ADR-007). Never stores prompt text, only hashes.
+- `llm_calls` as in the reference (task, provider, model, prompt version, tokens, latency, cache hit, status), plus `task` and `provider` columns for routing (ADR-007), and `job_id` + `stage` so a stage's cost is one query. Never stores prompt text, only hashes (`cache_key`). Written outside the stage transaction, so failed attempts are logged too.
 
 ---
 
@@ -583,7 +600,7 @@ WHERE m.curriculum_id = $1
 | Role     | Writes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Reads                                  |
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
 | `lp_api` | users, refresh_tokens, spaces, learner_profiles, plan_edits, sources (create/status), space_sources, upload_sessions, processing_jobs (create/cancel), cards, card_states, reviews, practice_attempts, lesson_progress, concept_mastery, conversations, messages                                                                                                                                                                                                                                                           | everything                             |
-| `lp_ai`  | sources (probe metadata), processing_stages, processing_jobs (status), source_pages, source_sections, source_blocks, source_index_terms, source_chunks, claims, claim_evidence, book_concepts, book_concept_claims, space_concepts, knowledge_graphs, concepts, concept_members, concept_edges, concept_syntheses, synthesis_citations, curricula, modules, lessons, lesson_concepts, lesson_citations, practice_items, practice_item_citations, llm_calls; `spaces.status` and `spaces.active_curriculum_id` in `publish` | what it needs for the pipeline and Q&A |
+| `lp_ai`  | sources (probe metadata), processing_stages, processing_jobs (status), source_pages, source_sections, source_blocks, source_index_terms, source_chunks, claims, claim_evidence, book_concepts, book_concept_claims, book_concept_edges, space_concepts, knowledge_graphs, concepts, concept_members, concept_edges, concept_syntheses, synthesis_citations, curricula, modules, lessons, lesson_concepts, lesson_citations, practice_items, practice_item_citations, llm_calls; `spaces.status` and `spaces.active_curriculum_id` in `publish` | what it needs for the pipeline and Q&A |
 
 Migrations run as a separate one-shot step with a migration role; neither service runs DDL.
 
@@ -595,7 +612,7 @@ Migrations run as a separate one-shot step with a migration role; neither servic
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1     | Extensions only                                                                                                                                                                                        |
 | 2     | users (seeded), spaces, learner_profiles, sources, space_sources, upload_sessions, processing_jobs, processing_stages, source_pages, source_sections, source_blocks, source_index_terms, source_chunks |
-| 3     | claims, claim_evidence, book_concepts, book_concept_claims, llm_calls                                                                                                                                  |
+| 3     | claims, claim_evidence, book_concepts, book_concept_claims, book_concept_edges, llm_calls                                                                                                              |
 | 4     | space_concepts, knowledge_graphs, concepts, concept_members, concept_edges, concept_syntheses, synthesis_citations                                                                                     |
 | 5     | curricula, modules, lessons, lesson_concepts, lesson_citations, practice_items, practice_item_citations, plan_edits                                                                                    |
 | 6     | refresh_tokens (real auth)                                                                                                                                                                             |

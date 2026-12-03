@@ -31,6 +31,7 @@ async def run(ctx: StageContext) -> StageOutcome:
         batch_pages=ctx.settings.parse_batch_pages,
         progress=ctx.progress,
         checkpoint=ctx.checkpoint,
+        reocr_parser_factory=lambda: DoclingParser(full_page_ocr=True),
     )
     # Our normalised output, kept for debugging and re-normalising without re-parsing.
     artifact = json.dumps(

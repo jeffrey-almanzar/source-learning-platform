@@ -1,0 +1,116 @@
+{
+  "source": "private",
+  "date": "2026-12-03",
+  "pages": 138,
+  "judge": "qwen3:8b",
+  "book_concepts": 168,
+  "in_graph": 81,
+  "with_definition_claim": 111,
+  "claims": 397,
+  "stated_share": 0.788,
+  "recall": {
+    "reference_terms": 0,
+    "note": "no Key Terms sections in this source"
+  },
+  "claim_support": {
+    "n": 40,
+    "rate": 0.925,
+    "counts": {
+      "partly": 2,
+      "supported": 37,
+      "unsupported": 1
+    },
+    "by_grounding": {
+      "stated": {
+        "n": 34,
+        "rate": 0.971,
+        "counts": {
+          "supported": 33,
+          "unsupported": 1
+        }
+      },
+      "interpretation": {
+        "n": 6,
+        "rate": 0.667,
+        "counts": {
+          "partly": 2,
+          "supported": 4
+        }
+      }
+    }
+  },
+  "duplicate_rate": {
+    "n": 40,
+    "rate": 0.0,
+    "counts": {
+      "different": 40
+    },
+    "nearest_neighbour_cosine_median": 0.762
+  },
+  "time": {
+    "extract_seconds": 2495.2,
+    "seconds_per_live_unit": 88.2,
+    "merge_seconds": 11.7,
+    "units": 40,
+    "unit_status": {
+      "valid": 28,
+      "cached": 10,
+      "skipped": 2
+    }
+  },
+  "pipeline": {
+    "extract": {
+      "grounding": {
+        "stated": 313,
+        "interpretation": 84
+      },
+      "dropped": {
+        "unsupported": 10,
+        "duplicate_claim": 45
+      },
+      "blocks_excluded": {
+        "figure_text": 2
+      },
+      "units_skipped": {
+        "too_little_prose": 2
+      },
+      "llm": {
+        "calls": 38,
+        "failed": 0,
+        "repaired": 0,
+        "cache_hits": 10,
+        "llm_seconds": 2469.7,
+        "repair_rate": 0.0,
+        "input_tokens": 61514,
+        "output_tokens": 44730,
+        "schema_failure_rate": 0.0
+      }
+    },
+    "merge_in_book": {
+      "llm": {
+        "calls": 2,
+        "failed": 0,
+        "repaired": 0,
+        "cache_hits": 0,
+        "llm_seconds": 8.9,
+        "repair_rate": 0.0,
+        "input_tokens": 479,
+        "output_tokens": 283,
+        "schema_failure_rate": 0.0
+      },
+      "defined": 0,
+      "part_of": 1,
+      "seconds": 11.7,
+      "in_graph": 81,
+      "mentions": 478,
+      "adjudicator": "qwen3:4b",
+      "merged_same": 1,
+      "book_concepts": 168,
+      "lexical_groups": 169,
+      "gray_pairs_found": 15,
+      "gray_pairs_judged": 15,
+      "prerequisite_edges": 16,
+      "adjudication_failed_batches": 0
+    }
+  }
+}

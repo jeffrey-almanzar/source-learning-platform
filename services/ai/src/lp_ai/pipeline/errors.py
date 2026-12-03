@@ -26,6 +26,9 @@ SOURCE_TOO_LARGE = "SOURCE_TOO_LARGE"  # over the page limit
 SOURCE_MISSING = "SOURCE_MISSING"
 NO_TEXT = "NO_TEXT"  # no page produced usable text, even with OCR
 CHECKSUM_CONFLICT = "CHECKSUM_CONFLICT"  # the uploaded bytes match another of the user's sources
+EXTRACTION_EMPTY = "EXTRACTION_EMPTY"  # the model found nothing citable in the whole source
+# Model output problems: a retry re-runs only the units that failed (the rest are cached).
+EXTRACTION_FAILED = "EXTRACTION_FAILED"
 # Infrastructure problems: usually transient.
 STORAGE_ERROR = "STORAGE_ERROR"
 MODEL_UNAVAILABLE = "MODEL_UNAVAILABLE"

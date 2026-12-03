@@ -1,6 +1,6 @@
 {
-  "$comment": "Single source of truth for stage order and queue routing per job type (ADR-005, ADR-019; docs/ARCHITECTURE.md \u00a76). Run `pnpm --filter @lp/contracts generate` after editing. Queues are resource classes: lp-io (deterministic, can run in parallel) and lp-ml (layout/OCR/embedding/LLM models; concurrency 1 locally so models load one at a time, ADR-008). Stages are added in the phase that builds them: the source job gains extract and merge_in_book in Phase 3.",
-  "version": "2026.11.2",
+  "$comment": "Single source of truth for stage order and queue routing per job type (ADR-005, ADR-019; docs/ARCHITECTURE.md §6). Run `pnpm --filter @lp/contracts generate` after editing. Queues are resource classes: lp-io (deterministic, can run in parallel) and lp-ml (layout/OCR/embedding/LLM models; concurrency 1 locally so models load one at a time, ADR-008). Stages are added in the phase that builds them.",
+  "version": "2026.12.1",
   "jobTypes": {
     "source": [
       {
@@ -26,6 +26,18 @@
         "queue": "lp-ml",
         "attempts": 3,
         "backoffMs": 15000
+      },
+      {
+        "name": "extract",
+        "queue": "lp-ml",
+        "attempts": 3,
+        "backoffMs": 30000
+      },
+      {
+        "name": "merge_in_book",
+        "queue": "lp-ml",
+        "attempts": 3,
+        "backoffMs": 30000
       },
       {
         "name": "finalize_source",

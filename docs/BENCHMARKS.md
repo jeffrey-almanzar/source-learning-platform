@@ -178,3 +178,14 @@ Running a layout model and the 8B model together pushes the machine into swap an
 | _Principles of Advertising_ (scan) |   398 |                    350 s (0.88 s/page) |  47 s |  2,978 | 43/49 (misses: correct boxes; comparison text missing or garbled image text) |
 
 A 400–700-page book takes 6–7 minutes from upload to ready on the M1 Pro.
+
+## Phase 3: extracting whole books
+
+**Reproduce:** process a source (`make up`, `make ai`, Ollama running), then `cd services/ai && uv run python scripts/eval_extraction.py <sourceId> ../../evals/results/extraction/DATE-name.json [--private]`. Full numbers and method: [phases/PHASE_3_EXTRACTION.md](phases/PHASE_3_EXTRACTION.md).
+
+| Book                               | Units |  Extract (Qwen3 8B) | Merge | Claims | Concepts (graph) | Recall vs Key Terms | Claim support | Duplicates |
+| ---------------------------------- | ----: | ------------------: | ----: | -----: | ---------------: | ------------------: | ------------: | ---------: |
+| _Principles of Marketing_ (707 pp) |   263 |  ~5.5 h (78 s/unit) |  98 s |  2,774 |      1,267 (250) |                0.85 |         0.975 |       0.05 |
+| Your book (138 pp)                 |    40 | ~56 min (88 s/unit) |  12 s |    397 |         168 (81) |                 n/a |         0.925 |        0.0 |
+
+Definition accuracy on the textbook: 0.40 strict, 0.875 same-or-partly. 0 schema failures; 1 repaired unit in 292.

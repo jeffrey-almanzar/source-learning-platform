@@ -1,5 +1,6 @@
 """The whole source job against real Postgres and S3: probe → parse (Docling) → segment → embed →
-finalize_source, on a 3-page excerpt of an open textbook. Phase 2 exit criteria in miniature."""
+extract → merge_in_book → finalize_source, on a 3-page excerpt of an open textbook. The LLM stages
+replay recorded Ollama responses (tests/fixtures/llm). Phase 2 and 3 exit criteria in miniature."""
 
 import json
 from pathlib import Path
@@ -61,8 +62,46 @@ async def test_source_job_end_to_end(harness: Harness) -> None:
         "parse",
         "segment",
         "embed",
+        "extract",
+        "merge_in_book",
         "finalize_source",
     ]
+
+    # Phase 3: cited claims (hard gate: each has evidence in its own version) and book concepts.
+    claims = one(owner, "SELECT count(*) FROM claims WHERE job_id = %s", job_id)
+    assert claims >= 5
+    assert (
+        one(
+            owner,
+            """
+            SELECT count(*) FROM claims c WHERE c.job_id = %s AND NOT EXISTS (
+              SELECT 1 FROM claim_evidence e JOIN source_blocks b ON b.id = e.block_id
+               WHERE e.claim_id = c.id AND b.job_id = c.job_id)
+            """,
+            job_id,
+        )
+        == 0
+    )
+    assert (
+        one(owner, "SELECT count(*) FROM claims WHERE job_id = %s AND embedding IS NULL", job_id)
+        == 0
+    )
+    concepts = one(owner, "SELECT count(*) FROM book_concepts WHERE job_id = %s", job_id)
+    assert concepts >= 3
+    assert (
+        one(
+            owner,
+            "SELECT count(*) FROM book_concept_claims l JOIN book_concepts k ON k.id = l.book_concept_id WHERE k.job_id = %s",
+            job_id,
+        )
+        >= 3
+    )
+    # Every model call is logged (hashes only), per stage.
+    stages = {
+        r[0]
+        for r in owner.execute("SELECT DISTINCT stage FROM llm_calls WHERE job_id = %s", (job_id,))
+    }
+    assert "extract" in stages
 
     # Analysis units for Phase 3 were stored as an artifact.
     prefix = one(

@@ -28,6 +28,9 @@ from lp_ai.pipeline.subject import JobSubject
 
 DEV_USER = UUID("00000000-0000-7000-8000-000000000001")
 FIXTURES = Path(__file__).parent.parent / "fixtures" / "pdf"
+#: Recorded Ollama responses for the LLM stages (extract, merge_in_book), so the whole source job
+#: runs in CI without an inference server. Re-record with LP_RECORD_LLM=1 and Ollama running.
+LLM_FIXTURE = Path(__file__).parent.parent / "fixtures" / "llm" / "source-pipeline.json"
 
 
 def _owner_dsn() -> str:
@@ -46,6 +49,12 @@ def settings(tmp_path: Path) -> Settings:
         stage_heartbeat_interval_s=0.2,
         queue_prefix="bull-pytest",
         parse_batch_pages=2,  # several batches even for a 3-page fixture
+        analysis_unit_tokens=500,  # several extraction units even for 3 pages
+        llm_backend="replay",
+        llm_replay_fixture=LLM_FIXTURE,
+        llm_record=os.environ.get("LP_RECORD_LLM") == "1",
+        # A fresh cache per test: a hit from an earlier run would hide the replay path.
+        llm_cache_prefix=f"llm-cache-pytest/{uuid7()}",
     )
 
 
